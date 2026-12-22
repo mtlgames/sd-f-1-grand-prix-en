@@ -1,0 +1,6 @@
+# Cold boot, logos, title, Start: title popup menu, Start: MODE SELECT.
+1900 -
+6 start
+200 -
+6 start
+300 -

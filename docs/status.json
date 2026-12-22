@@ -17,8 +17,8 @@
     {
       "phase": 2,
       "name": "Debug tool",
-      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv <args>",
-      "passes": false
+      "check": "python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/sd-f1-gp_en.sfc --warp tools/debug/warp.lua --out work/states --jobs 6 && python -X utf8 -m pytest -q tests/test_debug.py",
+      "passes": true
     },
     {
       "phase": 3,

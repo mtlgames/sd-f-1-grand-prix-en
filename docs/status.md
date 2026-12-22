@@ -2,18 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started (phase 1, recon, done 2026-12-23). `tools/build.py` still only copies the original ROM.
+- **Phase:** 3. Identity build, not started (phase 2, debug tool, done 2026-12-23). `tools/build.py` still only copies the original ROM.
 - **Done:**
   - Phase 0: `rom.sha1`, instructions, decisions D1-D9, glossary rulings, `tools/check.py` + pre-commit hook, MesenCE qa-3 and asar 1.91.
   - Phase 1: `docs/re/` (start at its README) has the encoding, the commentary VM, all text ranges and pointer tables, the LZ format, the
     memory map with free space, and the graphics-text survey. `tests/test_re.py` checks the main claims.
-- **Next (phase 2):** the skill's `references/emulator-qa.md` Debug tool. Write `tools/debug/warp.lua`, `tools/debug/scenes.tsv`. Leads:
-  - Two leftover debug menus are in the ROM (`docs/re/text.md`, part C): a program selector and a MODE / COURSE / PLAYER MACHINE race launcher. Try to start them first.
-  - Menu routes that work: `tools/routes/boot.txt`, then **B** confirms (A does not). From MODE SELECT, `4 b;120 -` repeated: Crash Race goes files, player,
-    round select, shop, race; World GP files, player, qualifying; Time Attack player, mode question, course select, race. Title popup, second row: 2 players
-    (Dog Fight and VS Match added), right column: Best Time, Options.
-  - Screens still unseen, all needed as scenes: race results, class result, podium, file load/copy/erase, name entry, Best Time, 2P field select and pause menu, "did not qualify",
-    the 14 endings, both staff rolls, the "The End" sign, backup-data error.
+  - Phase 2: `tools/debug/` (commands in `AGENTS.md`). `warp.lua` + `scenes.lua` land on 78 scenes by name from a cold boot, each with a savestate and a proof shot in
+    `work/states/`; `textview.py` shows any commentary script in the game's own box. How the game changes screens: `docs/re/scenes.md`.
+- **Next (phase 3):** identity build: unpack then repack with no edits, byte-identical, as a test (skill's `references/pipeline.md` §Identity). Put the command in `docs/status.json`.
+- **Working with scenes:**
+  - **B** confirms (A does not). A new scene's flag proves only which menu is open: look at its shot. `tests/test_debug.py` fails when two shots are the same.
+  - `--var DRIVER=n` (0-13) or `--var CLASS=n` overrides a scene's setup: the 14 driver lines of `end_staff` and the podium winners.
 - **For later phases:**
   - The commentary box is 2 lines of 14 letters: plan a VWF (phase 5). It draws one 8x8 tile per letter into VRAM, so there is room for one.
   - The names are puns on 1994 F1 drivers (Mika Hakkinen as the dog ミカ・バウワー, and so on). No official English names found. A fan page
@@ -25,5 +24,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not verified:**
   - Keyboard input in the Mesen window (unattended run, the test needs desktop focus). Key map in `tools/emu-config/`: arrows, X/Z/S/A = A/B/X/Y, Q/W = L/R, Enter = Start, Right Shift = Select.
   - Dump hash against No-Intro.
-  - Graphics rows marked "sweep" (`docs/re/graphics.md`) have not been seen on screen; free WRAM is a guess; the reader of the driver-name table is not found.
+  - Free WRAM is a guess; the reader of the driver-name table is not found; the shop question in `12D997` looks unused (`docs/re/graphics.md` row 10).
 - **Waiting on the user:** nothing.

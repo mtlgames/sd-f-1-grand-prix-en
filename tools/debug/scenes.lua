@@ -51,7 +51,6 @@ local S = {
   best_time = { go = 0x9C4E, menu = 0xC8A2 },
   best_time_1 = { go = 0x9C4E, menu = 0xC8A2, keys = { [0xC8A2] = presses(150, "4 b") } },
   best_time_2 = { go = 0x9C4E, menu = 0xC8A2, keys = { [0xC8A2] = presses(150, "4 down;45 -", "4 b") } },
-  best_time_3 = { go = 0x9C4E, menu = 0xC8A2, keys = { [0xC8A2] = presses(150, OK, "4 b") } },
   options = { go = 0x9BFF, menu = 0xC7D2 },
   the_end = { go = 0x9C30, menu = 0xC88A },
   sample = { go = 0x9864 },  -- developers' leftover notice, never shown by the game
@@ -105,7 +104,7 @@ local S = {
   podium = { go = 0xA039, set = standings(crash { class = 1 }, 0), menu = 0xC80E },
   podium_b = { go = 0xA039, set = standings(crash { class = 1 }, 5), menu = 0xC80E },
   podium_c = { go = 0xA039, set = standings(crash { class = 1 }, 10), menu = 0xC80E },
-  gp_podium = { go = 0xA36B, set = standings(gp { class = 15 }, 0), menu = 0xC82A },
+  gp_podium = { go = 0xA36B, set = standings(gp { class = 15 }, 3), menu = 0xC82A },
   gp_licence = { go = 0xB452, set = gp { class = 15 } },
   end_class = { go = 0xB1B4, set = crash { class = 3 }, menu = 0xC82C },  -- staff roll in Japanese
   end_first = { go = 0x9FF1, set = standings(crash { class = 3 }, 0), menu = 0xC830, mash = "b", stop = 0xC830 },

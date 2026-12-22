@@ -12,7 +12,7 @@ BANK, TABLE, COUNT, START, END = 0x20000, 0xA800, 352, 0xAAC0, 0xE32F
 # $DED8 on, plus these comments.
 DEAD = ((0xB15C, 0xB1B8), (0xBCA1, 0xBCC2))  # whole scripts no pointer reaches (11th-14th place, "ｱｼﾀﾉ ｹｯｼｮｳｶﾞ ﾀﾉｼﾐﾃﾞｽ")
 FRAGMENTS = {0xB4BF, 0xB4D2,0xB7A3, 0xB7E1, 0xB82D, 0xB867, 0xB8A1, 0xB4E2, 0xB4FB, 0xB633, 0xB655, 0xB66A, 0xB691}
-OPLEN = {0: 1, 1: 1, 2: 2, 3: 3, 4: 1, 5: 2, 6: 3, 7: 1, 8: 3, 9: 1, 10: 3}
+OPLEN = {0: 1, 1: 2,2: 2, 3: 3, 4: 1, 5: 2, 6: 3, 7: 1, 8: 3, 9: 1, 10: 3}
 
 
 def is_fragment(p):

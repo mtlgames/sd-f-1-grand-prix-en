@@ -39,7 +39,7 @@ Offsets are ROM file offsets; `$C2:xxxx` = file `0x02xxxx` (see `memory-map.md`)
 | Op | Args | Meaning |
 |---|---|---|
 | 00 | - | stop, leave the text up |
-| 01 | - | clear the box and stop |
+| 01 | n | clear the box and start script n (n = 1: idle; `$C2:7EAC`). Also stops the caller of a fragment |
 | 02 | n | show face picture n (0-6 one commentator, 7-14 the other, 15+ both; from the compare values, not checked on screen) |
 | 03 | lo hi | play sound `hi lo` (`03 7F nn` = voice sample nn, a spoken word that matches the text after it) |
 | 04 | - | new line (go to cell 14; when already on line 2: clear) |
@@ -54,8 +54,12 @@ Offsets are ROM file offsets; `$C2:xxxx` = file `0x02xxxx` (see `memory-map.md`)
   `$6400` + 16 words per cell (second line `$6500`). Cells 14-15 of each line (`$64E0`, `$65E0`) are not used by text.
   After cell 28 the engine waits 120 frames and clears. The tiles are written one at a time, so a VWF can draw there.
 - Voicing marks `DE`/`DF`, `2C` and `A4` always get +$20, whatever the offset.
+- Variables of op 08: slot 0 or 1 plus the base id of a table: 69 drivers with voice, 83 drivers, 97 items, 105 teams, 119 regions,
+  125 Grand Prix, 145 courses, 226, 237 and 248 whole remarks, 175, 206 and 214 numbers, 191 shop parts. `tools/debug/textview.py --v0 n --v1 n` picks entry n.
+- **To see a script on screen:** `python -X utf8 tools/debug/textview.py ROM --ids 300-310 --sheet`.
 - Dead scripts nothing points to: `$B15C-$B1B7` (11th-14th place), `$BCA1-$BCC1`.
-- Two pointer pairs share bytes: scripts 65/66 (`$B4BF`) end on the byte that is script 67/68's priority (`$B4C3`).
+- Two pointer pairs share bytes: scripts 65/66 (`$B4BF`) end with `01 06`, which are also the first two bytes of scripts 67/68
+  (`$B4C3`: priority 1, then op 06). So 65/66 really go on to script 6; give each its own copy when text moves.
 
 ### B. Screen-text builder - verified (disassembly, all four streams walk to their end code)
 
@@ -64,9 +68,10 @@ Writes tile words to `$7F:0000`, 32 per row. `$01F8` clears first; `$01EB` appen
 `04 lo hi` attribute word ORed into each tile, `05` write $FF end marker and stop. Voicing marks sit on the row above the text
 as spaces, so an English line can drop that row.
 
-- `$4D79` staff roll in Japanese, `$5633` staff roll in English (which ending shows which: not known yet).
-- `$5D54` endings: 14 drivers' lines, laid out as name in columns 2-6 and speech from column 8.
-- `$8C1F` note after a race (guess: the championship result; the code is `$C2:8AEC`).
+- `$4D79` staff roll in Japanese: after a class or the World GP is won (scene `end_class`).
+- `$5633` staff roll in English, then `$5D54`, the 14 drivers' lines, in one scroll: the last ending (scene `end_staff`).
+  Lines are laid out as name in columns 2-6 and speech from column 8.
+- `$8C1F` epilogue text over the sky before that last staff roll (scene `end_note`).
 
 ### C. Terminal printf - verified (disassembly; warning and backup text decoded)
 
@@ -76,7 +81,7 @@ by themselves. Escapes start with a real backslash (`$5C`, table `$00:A4A0`): `\
 Callers: `0023EF`, `004A12` (a task that takes the string's address), `004EC8` (warning), `007065` (sample cassette),
 `03D0EF` (backup errors).
 
-**Leftover debug menus** (text found, not started yet; leads for phase 2): `0x0099D4` "PROGRAM CHECK SELECTOR" with branches
+**Leftover debug menus** (nothing in the game starts them; the launcher runs from list `$01:AAE5`, see `scenes.md`): `0x0099D4` "PROGRAM CHECK SELECTOR" with branches
 0 seqUser, 1 seqSample, 2 seqKaneda, 3 seqMiyoshi, 4 seqMasaaki; `0x00C731` "-MODE CWTDVR, -COURSE, -PLAYER1 MACHINE,
 -PLAYER2 MACHINE", which looks like a race launcher. A pointer list to handlers follows the second.
 

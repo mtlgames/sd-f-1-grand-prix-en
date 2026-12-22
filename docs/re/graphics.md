@@ -3,7 +3,7 @@
 Japanese drawn as tiles. Sources: a menu and race tour, and a static 4bpp sweep of the whole ROM plus all 372 LZ blocks (437
 sheets, read by eye). Most headings (MODE SELECT, PLAYER SELECT, RESULT, RANKING, QUALIFY...) are already English.
 
-"Seen" = seen on screen; "sweep" = found in the block only, its screen not reached yet. Phase 2's warp must reach those.
+"Seen" = seen on screen; "sweep" = found in the block only, its screen not reached. Names in `code style` are warp scenes (`tools/debug/scenes.tsv`).
 
 | # | Japanese | English (draft) | Screen | Source block | Found |
 |---|---|---|---|---|---|
@@ -12,12 +12,12 @@ sheets, read by eye). Most headings (MODE SELECT, PLAYER SELECT, RESULT, RANKING
 | 3 | フジテレビジョン (OFFICIAL) logo | Fuji Television | boot logos | `1005C6`, map `0x100BF5` | seen |
 | 4 | らくらく, わくわく, どきどき; ・ゲームのレベル; ・ボタンのわりふり; アクセル, ブレーキ, アイテム, ブースト, バルカン; ・ぜんデータをけす; よろしいですか?, はい, いいえ; ・ステレオかモノラル; ステレオ, モノラル; ・おんがくをきく; ・タイトルにもどる | level names; what each option does; Accelerate, Brake, Item, Boost, Vulcan; ... | options | tiles `13C280`, map `0x13D284` | seen |
 | 5 | こうそくタイプ, バランスタイプ, かそくタイプ, よくまがれてはやい, よく まがれる, よく すべる, かるいけどよわい, ちゅうくらい, おもいけどつよい | part descriptions | shop | tiles `10E100` (its own small kana set), map `10F8E2` | seen |
-| 6 | いらっしゃいませ, ありがとうございました | Welcome!, Thank you! | shop speech bubble | `10F465` | seen (second one), sweep |
+| 6 | いらっしゃいませ, ありがとうございました | Welcome!, Thank you! | shop speech bubble | `10F465` | seen (`shop_hello`; second one on leaving) |
 | 7 | リタイア | Retire | race pause | `12E8B6` | seen |
-| 8 | 予選落ち | Did not qualify | race | `12D997` | sweep |
-| 9 | 勝, 敗, 分 | Win, Loss, Draw | 2P match score | `12D997` | sweep |
-| 10 | ハンデ なし and lap/handicap labels; ドライバーチェンジ; レース : ; コースチェンジ; フィールドチェンジ; リトライ; おわり; アイテムショップへいきますか?; はい; いいえ | Handicap: None ...; Change Driver; Race: ; Change Course; Change Field; Retry; Quit; Go to the item shop?; Yes; No | 2P and race-end pause menus | `12D997`, tiles from `$C0` | sweep |
-| 11 | おしまい (wooden sign, three copies, one loose) | The End | ending | `05CAC0` | sweep |
+| 8 | 予選落ち | Did not qualify | after qualifying 9th or lower | `12D997` | seen (`grid_out`) |
+| 9 | 勝, 敗, 分 | Win, Loss, Draw | 2P match score | `12D997` | seen (`vs_result`) |
+| 10 | ハンデ なし and lap/handicap labels; ドライバーチェンジ; レース : ; コースチェンジ; フィールドチェンジ; リトライ; おわり; アイテムショップへいきますか?; はい; いいえ | Handicap: None ...; Change Driver; Race: ; Change Course; Change Field; Retry; Quit; Go to the item shop?; Yes; No | 2P setup, race-end menus | `12D997`, tiles from `$C0` | seen (`field`, `vs_setup`, `vs_menu`, `dog_menu`, `time_menu`); the shop question, はい and いいえ (tiles `$150`-`$173`) are probably unused: no sprite layout in `$02:AA00`-`$B400` has them |
+| 11 | おしまい (wooden sign, three copies, one loose) | The End | after おわり in a race-end menu (table `C6B2`) | `05CAC0` | seen (`the_end`: a sign held up at frame 480-520, then the word alone) |
 | 12 | The menu font's kana and block `11DA13`'s kanji | (letters exist) | all | `0082A0`, `11DA13` | text work, see `text.md` |
 
 Already English, no work: `143900` `143F2A` `1446F5` `144FF5` (F-1 Grand Prix splash), `100000` (VIDEO SYSTEM), `14DDA3` (licence line),

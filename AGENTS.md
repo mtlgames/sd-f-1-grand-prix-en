@@ -8,7 +8,9 @@ Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester
 - Build:    `python -X utf8 tools/build.py` -> build/sd-f1-gp_en.sfc (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/sd-f1-gp_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on MODE SELECT)
-- Warp:     not built yet (phase 2): `tools/debug/warp.lua`, `tools/debug/scenes.tsv`; never ask the user to play to a scene
+- Warp:     `python -X utf8 tools/skill.py emu.py build/sd-f1-gp_en.sfc --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='shop_1p'" --frames 900 --sheet` (names: `tools/debug/scenes.tsv`; setups: `tools/debug/scenes.lua`); never ask the user to play to a scene
+- States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/sd-f1-gp_en.sfc --warp tools/debug/warp.lua --out work/states --jobs 6` (state + proof shot of every scene; look at a new scene's shot, the flag proves only the menu)
+- Strings:  `python -X utf8 tools/debug/textview.py build/sd-f1-gp_en.sfc [--ids 2,40-60] --sheet` (shows any commentary script in the game's own box)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

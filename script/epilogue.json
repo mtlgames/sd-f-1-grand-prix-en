@@ -1,0 +1,27 @@
+[
+ {
+  "id": "s028C1F",
+  "at": "028C1F",
+  "head": "[attr 0 12][n][n]",
+  "jp": "[hira]よくぞここまできた。[n][n][hira]こんどは[kata]ホ[hira]゛[kata]ク[hira]がおあいてしよう![n][n][hira]はたして[kata]キミ[hira]はついてくることができるかな?[n][n][hira]             よくやった![n][n][hira]    これで[kata]キミ[hira]は ほんとうの[kata]チャンヒ[hira]゜[kata]オン[hira]だ。[n][n][kata]  ホ[hira]゛[kata]ク[hira]は、てんくうじょうでゆっくりやすむとしよう。[n][n][kata]       キミ[hira]のかつやくをきたいしている[kata]ヨ。[n][n][kata]            アテ[hira]゛[kata]ィオス!!",
+  "above": [
+   "0",
+   null,
+   "0",
+   null,
+   "0",
+   null,
+   "0",
+   null,
+   "0",
+   null,
+   "0",
+   null,
+   "0",
+   null,
+   "0"
+  ],
+  "tail": "[stop]",
+  "en": ""
+ }
+]

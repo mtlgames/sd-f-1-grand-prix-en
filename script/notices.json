@@ -1,0 +1,109 @@
+[
+ {
+  "id": "b00",
+  "ptrs": [
+   0
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]オプション [hira]せってい の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b01",
+  "ptrs": [
+   1
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]ベストタイム(ワールド) [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b02",
+  "ptrs": [
+   2
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]ベストタイム(クラッシュ) [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b03",
+  "ptrs": [
+   3
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]ワールド ファイル1 [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b04",
+  "ptrs": [
+   4
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]ワールド ファイル2 [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b05",
+  "ptrs": [
+   5
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]ワールド ファイル3 [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b06",
+  "ptrs": [
+   6
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]クラッシュ ファイル1 [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b07",
+  "ptrs": [
+   7
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]クラッシュ ファイル2 [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b08",
+  "ptrs": [
+   8
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが [kata]クラッシュ ファイル3 [hira]の[n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "b09",
+  "ptrs": [
+   9
+  ],
+  "jp": "[clear][at 5 4][colour 0]<BACK UP DATA ERROR !!>[n][n]-----------------------[n][n]                       [n][n] ざんねんですが ...        [n][n] [kata]バックアップデータ [hira]が こわれています。[n][n]                       [n][n] こわれた [kata]データ[hira]を しょきかしました。[n][n]                       [n][n]-----------------------[n][n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "n0070AA",
+  "at": "0070AA",
+  "jp": "[clear][at 5 4][colour 0]<SAMPLE CASSETTE>      [n][n]-----------------------[n][n] この [kata]カセット[hira]は はんばい そくしんよう [n][n]です.                   [n][n] この [kata]カセット[hira]を むだんで かいへん  [n][n]ふくせい することは ほうりつで きんし  [n][n]されています.                [n][n]-----------------------[n][n][n](C)VIDEO SYSTEM CO.,LTD.[n][n][hide][end]",
+  "en": ""
+ },
+ {
+  "id": "n004EFD",
+  "at": "004EFD",
+  "jp": "[clear][at 5 4][colour 0]        WARNING       [n][n]----------------------[n][n]  THIS GAME IS FOR USE[n][n]IN JAPAN ONLY.        [n][n] NOT DESIGNED FOR YOUR[n][n]SUPER FAMICOM OR SUPER[n][n]NES.                  [n][n]----------------------[n][n] VIDEO SYSTEM CO.,LTD.[n][n][hide][end]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "n0099D4",
+  "at": "0099D4",
+  "jp": "[clear][at 4 4][colour 0] PROGRAM CHECK SELECTOR [n][n]       - BRANCH NUMBER  [n][n][n]       0 seqUser        [n][n]       1 seqSample      [n][n]       2 seqKaneda      [n][n]       3 seqMiyoshi     [n][n]       4 seqMasaaki     [n][n][hide][end]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "n00C731",
+  "at": "00C731",
+  "jp": "[clear][at 4 2][colour 0]      -MODE    ~5CWTDVRd~9LPK[n][n]      -COURSE  ~13 1c~ 20~3d[n][n]      -PLAYER1 MACHINE[n][n]      -PLAYER2 MACHINE[n][n][hide][end]",
+  "keep": true,
+  "en": ""
+ }
+]

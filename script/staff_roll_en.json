@@ -1,0 +1,342 @@
+[
+ {
+  "id": "s025633",
+  "at": "025633",
+  "head": "",
+  "jp": "[attr 0 12] SD F-1 PROJECT TEAM [n][n][n]   Project Reader    ",
+  "above": [
+   null,
+   null,
+   null,
+   "0"
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025666",
+  "at": "025666",
+  "head": "",
+  "jp": "[attr 0 8]     T.HOSOKAWA      ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025686",
+  "at": "025686",
+  "head": "",
+  "jp": "[attr 0 12]  Character Designer ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0256A0",
+  "at": "0256A0",
+  "head": "",
+  "jp": "[attr 0 8]          [18][19][n]  Hitoshi [1A][1B] NAKAMURA  [n]          [1C][1D]",
+  "above": [
+   null,
+   null,
+   null
+  ],
+  "tail": "[n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0256D7",
+  "at": "0256D7",
+  "head": "",
+  "jp": "[attr 0 12]    Map Designer     ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0256F2",
+  "at": "0256F2",
+  "head": "",
+  "jp": "[attr 0 8]   HIDEHIKO MOTONO   ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025712",
+  "at": "025712",
+  "head": "",
+  "jp": "[attr 0 12]      Designer       ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s02572C",
+  "at": "02572C",
+  "head": "",
+  "jp": "[attr 0 8]     SHOKO SUGA      [n]    ERIKO KUBOTA     [n]      R.TANAKA       [n]   TOMOAKI NAKAHARA  [n]    KUNCHI GENKIKA   [n]      OH! KAWARA     [n]     HIKI Yoshiki    [n]    Takumi Matsui    [n]      K YAMOYA       ",
+  "above": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0257FC",
+  "at": "0257FC",
+  "head": "",
+  "jp": "[attr 0 12]       SYSTEM        [n]         and         [n]   RACE PROGRAMMER   ",
+  "above": [
+   null,
+   null,
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025842",
+  "at": "025842",
+  "head": "",
+  "jp": "[attr 0 8]   HOMEOBOX \"KNT.\"   [n] YUKIO KINGU KANEDA  [n]\"KIN CHAN SAN SENPAI\"",
+  "above": [
+   null,
+   null,
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s02588D",
+  "at": "02588D",
+  "head": "",
+  "jp": "[attr 0 12]    Sub Programmer   ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0258A7",
+  "at": "0258A7",
+  "head": "",
+  "jp": "[attr 0 8]  Masaaki            [n]       \"AZ-1\"        [n]           Kawaguchi [n][n]       AG+MM2        ",
+  "above": [
+   null,
+   null,
+   null,
+   null,
+   "0"
+  ],
+  "tail": "[n][n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s02590B",
+  "at": "02590B",
+  "head": "",
+  "jp": "[attr 0 12]       Sound         ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025925",
+  "at": "025925",
+  "head": "",
+  "jp": "[attr 0 8]    Naoki Itamura    [n]          P          ",
+  "above": [
+   null,
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s02595B",
+  "at": "02595B",
+  "head": "",
+  "jp": "[attr 0 12]  Sound Programmer   ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025975",
+  "at": "025975",
+  "head": "",
+  "jp": "[attr 0 8]      H.Soyama       [n]        DAVE         ",
+  "above": [
+   null,
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0259AA",
+  "at": "0259AA",
+  "head": "",
+  "jp": "[attr 0 12]      Publicity      ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0259C4",
+  "at": "0259C4",
+  "head": "",
+  "jp": "[attr 0 8]    YUKIHIKO SATO    [n]      K.SHIOMI       ",
+  "above": [
+   null,
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s0259FA",
+  "at": "0259FA",
+  "head": "",
+  "jp": "[attr 0 12]   Package Designer  ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025A14",
+  "at": "025A14",
+  "head": "",
+  "jp": "[attr 0 8]    MASAAKI KOBARA   [n]    (DIC Co.,Ltd.)   ",
+  "above": [
+   null,
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025A49",
+  "at": "025A49",
+  "head": "",
+  "jp": "[attr 0 12]    Special Thanks   ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025A63",
+  "at": "025A63",
+  "head": "",
+  "jp": "[attr 0 8]    FUJI TELEVISION  ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025A83",
+  "at": "025A83",
+  "head": "",
+  "jp": "[attr 0 12]       Produce       ",
+  "above": [
+   null
+  ],
+  "tail": "[n][n]",
+  "keep": true,
+  "en": ""
+ },
+ {
+  "id": "s025A9D",
+  "at": "025A9D",
+  "head": "",
+  "jp": "[attr 0 8]      K.FURUKAWA     [n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n][n]         1995        [n] VIDEO SYSTEM Co.,Ltd.",
+  "above": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "0",
+   null
+  ],
+  "tail": "[n][n][n][n][n][n][n][n][n][n][n][n][n][n][stop]",
+  "keep": true,
+  "en": ""
+ }
+]

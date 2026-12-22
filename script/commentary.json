@@ -1,0 +1,3341 @@
+[
+ {
+  "id": "c000",
+  "ptrs": [
+   0
+  ],
+  "at": "02AAC0",
+  "priority": 0,
+  "jp": "[end]",
+  "en": ""
+ },
+ {
+  "id": "c001",
+  "ptrs": [
+   1
+  ],
+  "at": "02AAC2",
+  "priority": 255,
+  "jp": "[face 16][face 0][face 8][mouth 0 0][hira][clear][end]",
+  "en": ""
+ },
+ {
+  "id": "c002",
+  "ptrs": [
+   2
+  ],
+  "at": "02AAD1",
+  "priority": 1,
+  "jp": "[mouth 10 11][hira]おっと、ここで[wait 20][hira]「[kata]レース[hira]のてつじん」が[n]なぐりこみかー[kata]ッ!![wait 60][mouth 0 0][face 11][hira][mouth 2 3]いや、たいへんなことに[n]なりました。[wait 40][hira]おうじゃけっていせん[n][kata]「ワールドラウンド」[hira]が[wait 60][hira]ひらかれる もようです![wait 20][mouth 0 0][face 0][mouth 8 9][hira]ひきつづきじっきょうを[n]おつたえします![wait 60][mouth 0 0][face 8][mouth 0 1][hira]かいせつもよろしくおねがいします。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c003",
+  "ptrs": [
+   3
+  ],
+  "at": "02ABA3",
+  "priority": 1,
+  "jp": "[face 8][face 2][wait 2][face 10][face 3][wait 2][face 2][mouth 10 11][hira]おっと、あれはなんだ![wait 30][mouth 0 0][end]",
+  "en": ""
+ },
+ {
+  "id": "c004",
+  "ptrs": [
+   4
+  ],
+  "at": "02ABCA",
+  "priority": 1,
+  "jp": "[mouth 10 11][hira]なんと!そらから しろが[n]おりてきました![wait 60][hira]あ!ひとかげがみえます!あれは いったい・・・?![wait 60][mouth 0 0][face 11][end]",
+  "en": ""
+ },
+ {
+  "id": "c005",
+  "ptrs": [
+   5
+  ],
+  "at": "02AC0F",
+  "priority": 1,
+  "jp": "[mouth 10 11][hira]よそうも しなかったことがおこりました![wait 60][hira]なんと!でんせつの[n][kata]レーサー[hira]があらわれました![wait 60][mouth 0 0][face 11][hira][mouth 2 3]これはすごいことですよ![wait 60][hira]しんの[kata]チャンピオン[hira]は[n][hira]いったい だれか?![wait 40][hira]さいしゅうけっせん の[n][kata]スタート[hira]ですね![wait 40][mouth 0 0][face 0][mouth 10 11][hira]おもしろくなってきましたね![wait 60][hira]ひきつづきじっきょうを[n]おつたえします![wait 60][mouth 0 0][face 8][mouth 0 1][hira]じつに たのしみです![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c006",
+  "ptrs": [
+   6
+  ],
+  "at": "02AD03",
+  "priority": 1,
+  "jp": "[face 0][wait 2][face 3][wait 2][face 0][mouth 8 9][hira]それでは、ひょうしょうの[n]もようをおおくりします。[wait 60][hira]ぜんせんしゅうりょう[n]しました。[wait 60][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c007",
+  "ptrs": [
+   7
+  ],
+  "at": "02AD4C",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]これで、ひょうしょう[n]ちゅうけいをおわります。[wait 40][hira]いまみやさん、[n]ありがとうございました[wait 40][mouth 0 0][face 8][mouth 0 1][hira]ありがとうございました[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c008",
+  "ptrs": [
+   8
+  ],
+  "at": "02ADA5",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]ゆうしょうしゃ は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c009",
+  "ptrs": [
+   9
+  ],
+  "at": "02ADC7",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい2い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c010",
+  "ptrs": [
+   10
+  ],
+  "at": "02ADE7",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい3い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c011",
+  "ptrs": [
+   11
+  ],
+  "at": "02AE07",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい4い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c012",
+  "ptrs": [
+   12
+  ],
+  "at": "02AE27",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい5い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c013",
+  "ptrs": [
+   13
+  ],
+  "at": "02AE47",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい6い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c014",
+  "ptrs": [
+   14
+  ],
+  "at": "02AE67",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい7い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c015",
+  "ptrs": [
+   15
+  ],
+  "at": "02AE87",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい8い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c016",
+  "ptrs": [
+   16
+  ],
+  "at": "02AEA7",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n][hira]だい9い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c017",
+  "ptrs": [
+   17
+  ],
+  "at": "02AEC7",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n]だい10い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c018",
+  "ptrs": [
+   18
+  ],
+  "at": "02AEE5",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n]だい11い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c019",
+  "ptrs": [
+   19
+  ],
+  "at": "02AF03",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n]だい12い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c020",
+  "ptrs": [
+   20
+  ],
+  "at": "02AF21",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n]だい13い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c021",
+  "ptrs": [
+   21
+  ],
+  "at": "02AF3F",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]こんかいの そうごう[n]だい14い は[wait 40][end]",
+  "en": ""
+ },
+ {
+  "id": "c022",
+  "ptrs": [
+   22
+  ],
+  "at": "02AF5D",
+  "priority": 1,
+  "jp": "[mouth 0 1][hira]やりましたね。[wait 30][hira]こんどは かれがおわれる[hira]たちばに なりますからね、[wait 60][hira]がんばってほしいものです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c023",
+  "ptrs": [
+   23
+  ],
+  "at": "02AFA8",
+  "priority": 1,
+  "jp": "[mouth 0 1][hira]たいしたものです。[wait 40][hira]これからのかつやくが[n][hira]きたいできますね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c024",
+  "ptrs": [
+   24
+  ],
+  "at": "02AFDB",
+  "priority": 1,
+  "jp": "[mouth 0 1][hira]このちょうしで[n][hira]がんばってほしいですね[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c025",
+  "ptrs": [
+   25
+  ],
+  "at": "02B000",
+  "priority": 1,
+  "jp": "[mouth 0 1][hira]こんかいは ざんねん[n][hira]でしたね。[wait 60][hira]つぎの[kata]レース[hira]に[n][hira]きたいしましょう。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c026",
+  "ptrs": [
+   26
+  ],
+  "at": "02B040",
+  "priority": 1,
+  "jp": "[mouth 0 1][hira]いいはしりでしたね。[n]かんどうしました。[wait 60][hira]これでしんの[kata]チャンピオン[hira]になったわけです。[wait 60][hira]ほんとうにおめでとう。[wait 40][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c027",
+  "ptrs": [
+   27
+  ],
+  "at": "02B095",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい2いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c028",
+  "ptrs": [
+   28
+  ],
+  "at": "02B0AB",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい3いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c029",
+  "ptrs": [
+   29
+  ],
+  "at": "02B0C1",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい4いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c030",
+  "ptrs": [
+   30
+  ],
+  "at": "02B0D7",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい5いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c031",
+  "ptrs": [
+   31
+  ],
+  "at": "02B0ED",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい6いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c032",
+  "ptrs": [
+   32
+  ],
+  "at": "02B103",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい7いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c033",
+  "ptrs": [
+   33
+  ],
+  "at": "02B119",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい8いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c034",
+  "ptrs": [
+   34
+  ],
+  "at": "02B12F",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい9いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c035",
+  "ptrs": [
+   35
+  ],
+  "at": "02B145",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい10いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "cB15C",
+  "ptrs": [],
+  "at": "02B15C",
+  "dead": true,
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい11いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "cB173",
+  "ptrs": [],
+  "at": "02B173",
+  "dead": true,
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい12いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "cB18A",
+  "ptrs": [],
+  "at": "02B18A",
+  "dead": true,
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい13いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "cB1A1",
+  "ptrs": [],
+  "at": "02B1A1",
+  "dead": true,
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうごう だい14いは[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c036",
+  "ptrs": [
+   36
+  ],
+  "at": "02B1B8",
+  "priority": 1,
+  "jp": "[hira][mouth 0 1]これにめげずがんばって もらいたいですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c037",
+  "ptrs": [
+   37
+  ],
+  "at": "02B1DD",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]ミカ バウワー[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c038",
+  "ptrs": [
+   38
+  ],
+  "at": "02B1FB",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]ウルフ シュバルツ[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c039",
+  "ptrs": [
+   39
+  ],
+  "at": "02B21B",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]ジャン ギャロップ[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c040",
+  "ptrs": [
+   40
+  ],
+  "at": "02B23D",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]デビー バーディ[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c041",
+  "ptrs": [
+   41
+  ],
+  "at": "02B25F",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]チュウ カミカゼ[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c042",
+  "ptrs": [
+   42
+  ],
+  "at": "02B27E",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]バリー レパード[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c043",
+  "ptrs": [
+   43
+  ],
+  "at": "02B29F",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]J.J ビット[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c044",
+  "ptrs": [
+   44
+  ],
+  "at": "02B2BD",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]ガーティ バニー[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c045",
+  "ptrs": [
+   45
+  ],
+  "at": "02B2DD",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]エド アルバン[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c046",
+  "ptrs": [
+   46
+  ],
+  "at": "02B2FC",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]アンディ ベアー[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c047",
+  "ptrs": [
+   47
+  ],
+  "at": "02B31C",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]プリンス フェニクス[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c048",
+  "ptrs": [
+   48
+  ],
+  "at": "02B33D",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]プロフェッサー アラン[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c049",
+  "ptrs": [
+   49
+  ],
+  "at": "02B35F",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]キング レオン[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c050",
+  "ptrs": [
+   50
+  ],
+  "at": "02B37D",
+  "priority": 1,
+  "jp": "[kata][mouth 8 9]サー ナカジー[hira]です。[wait 30][mouth 0 0][face 8][end]",
+  "en": ""
+ },
+ {
+  "id": "c051",
+  "ptrs": [
+   51
+  ],
+  "at": "02B39B",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]ミカ バウワー、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c052",
+  "ptrs": [
+   52
+  ],
+  "at": "02B3AE",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]ウルフ シュバルツ、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c053",
+  "ptrs": [
+   53
+  ],
+  "at": "02B3C3",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]ジャン ギャロップ、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c054",
+  "ptrs": [
+   54
+  ],
+  "at": "02B3DA",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]デビー バーディ、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c055",
+  "ptrs": [
+   55
+  ],
+  "at": "02B3F1",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]チュウ カミカゼ、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c056",
+  "ptrs": [
+   56
+  ],
+  "at": "02B405",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]バリー レパード、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c057",
+  "ptrs": [
+   57
+  ],
+  "at": "02B41B",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]J.J ビット、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c058",
+  "ptrs": [
+   58
+  ],
+  "at": "02B42E",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]ガーティ バニー、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c059",
+  "ptrs": [
+   59
+  ],
+  "at": "02B443",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]エド アルバン、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c060",
+  "ptrs": [
+   60
+  ],
+  "at": "02B457",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]アンディ ベアー、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c061",
+  "ptrs": [
+   61
+  ],
+  "at": "02B46C",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]プリンス フェニクス、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c062",
+  "ptrs": [
+   62
+  ],
+  "at": "02B482",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]プロフェッサー アラン、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c063",
+  "ptrs": [
+   63
+  ],
+  "at": "02B499",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]キング レオン、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c064",
+  "ptrs": [
+   64
+  ],
+  "at": "02B4AC",
+  "priority": 1,
+  "jp": "[kata][mouth 0 1]サー ナカジー、[wait 20][end]",
+  "en": ""
+ },
+ {
+  "id": "c065",
+  "ptrs": [
+   65,
+   66
+  ],
+  "at": "02B4BF",
+  "jp": "です。[goto 6]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c067",
+  "ptrs": [
+   67,
+   68,
+   235
+  ],
+  "at": "02B4C3",
+  "priority": 1,
+  "jp": "[hira]わかりました。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c236",
+  "ptrs": [
+   236
+  ],
+  "at": "02B4D2",
+  "jp": "[mouth 1 0][hira]こんにちは![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c237",
+  "ptrs": [
+   237
+  ],
+  "at": "02B4E2",
+  "jp": "[mouth 0 1][hira]あっと、[n][hira]おしいですね。[wait 60][ret]",
+  "en": ""
+ },
+ {
+  "id": "c238",
+  "ptrs": [
+   238
+  ],
+  "at": "02B4FB",
+  "jp": "[mouth 0 1][voice 85][hira]ちょっと、[n][hira]ふちゅういでしたね。[wait 60][ret]",
+  "en": ""
+ },
+ {
+  "id": "c239",
+  "ptrs": [
+   239
+  ],
+  "at": "02B51B",
+  "priority": 1,
+  "jp": "[mouth 0 1][voice 94][hira]そうですね、[n][voice 95][hira]うまい[kata]スタート[hira]でした。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c240",
+  "ptrs": [
+   240
+  ],
+  "at": "02B549",
+  "priority": 1,
+  "jp": "[mouth 1 0][voice 98][hira]よろしく[n][hira]おねがいします。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c241",
+  "ptrs": [
+   241
+  ],
+  "at": "02B568",
+  "priority": 1,
+  "jp": "[mouth 1 0][voice 96][hira]やりますね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c242",
+  "ptrs": [
+   242
+  ],
+  "at": "02B57C",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]そうですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c243",
+  "ptrs": [
+   243
+  ],
+  "at": "02B58E",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]わかりました。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c244",
+  "ptrs": [
+   244
+  ],
+  "at": "02B5A0",
+  "priority": 1,
+  "jp": "[mouth 9 8][hira]そうですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c245",
+  "ptrs": [
+   245
+  ],
+  "at": "02B5B2",
+  "priority": 5,
+  "jp": "[mouth 8 9][hira]いじょう、[kata]レース[hira]けっかを[n]おおくりしました。[wait 60][voice 45][hira]いまみやさん、かわいさん、[n][voice 46][hira]ありがとうございました[wait 60][mouth 0 1][voice 105][hira]ありがとうございました[wait 60][mouth 17 18][hira]ありがとうございました[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c246",
+  "ptrs": [
+   246
+  ],
+  "at": "02B633",
+  "jp": "[mouth 1 0][hira]じょうきょうをだかい[n]するのによいとおもいますよ。[ret]",
+  "en": ""
+ },
+ {
+  "id": "c247",
+  "ptrs": [
+   247
+  ],
+  "at": "02B655",
+  "jp": "[mouth 1 0][hira]むずかしいせんたくですね[ret]",
+  "en": ""
+ },
+ {
+  "id": "c248",
+  "ptrs": [
+   248
+  ],
+  "at": "02B66A",
+  "jp": "[voice 20][hira]どうやら[wait 10][hira]たいしたえいきょうは[n][hira]ないようです。[ret]",
+  "en": ""
+ },
+ {
+  "id": "c249",
+  "ptrs": [
+   249
+  ],
+  "at": "02B691",
+  "jp": "[wait 10][voice 21][hira]かなりの [kata]ダメージ[hira]を[n][hira]うけています。[ret]",
+  "en": ""
+ },
+ {
+  "id": "c250",
+  "ptrs": [
+   250
+  ],
+  "at": "02B6B7",
+  "priority": 4,
+  "jp": "[kata]スローダウン [hira]しています。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c290",
+  "ptrs": [
+   290
+  ],
+  "at": "02B6D0",
+  "priority": 1,
+  "jp": "[mouth 9 8][hira]いよいよ[n][kata]シーズン[hira]が[wait 40][kata]スタート[hira]しますね![wait 60][mouth 1 0][hira]いやー、これから[wait 40][hira]だれが ゆうしょうするか[hira]たのしみですね。[wait 60][mouth 9 8][hira]さあ、[n][hira]よせん[kata]スタート[hira]です!![wait 240][goto 224]",
+  "en": ""
+ },
+ {
+  "id": "c291",
+  "ptrs": [
+   291
+  ],
+  "at": "02B74E",
+  "priority": 1,
+  "jp": "[mouth 9 8][hira]さあ、[n][hira]よせん[kata]スタート[hira]です!![wait 240][goto 224]",
+  "en": ""
+ },
+ {
+  "id": "c224",
+  "ptrs": [
+   224
+  ],
+  "at": "02B772",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]いまみやさん、[wait 40][kata]コース[hira]については[n][hira]どうですか?[wait 120][var 0 226][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c226",
+  "ptrs": [
+   226
+  ],
+  "at": "02B7A3",
+  "jp": "[mouth 0 1][hira]ここは[kata]スピード[hira]を いじ[hira]しなければいけません![wait 60][hira]けっこう きついですよ。[wait 60][ret]",
+  "en": ""
+ },
+ {
+  "id": "c227",
+  "ptrs": [
+   227
+  ],
+  "at": "02B7E1",
+  "jp": "[mouth 0 1][hira]こうそく[kata]コース[hira]ですからね。[wait 60][hira]いかに そくどを[n][hira]おとさないか が[wait 40][kata]ポイント[hira]に なります。[wait 60][ret]",
+  "en": ""
+ },
+ {
+  "id": "c228",
+  "ptrs": [
+   228
+  ],
+  "at": "02B82D",
+  "jp": "[mouth 0 1][hira]ちゅうそく[kata]コース[hira]ですからね[wait 60][hira]きをぬくと[n][kata]イタイ[hira]めに あいますよ。[wait 60][ret]",
+  "en": ""
+ },
+ {
+  "id": "c229",
+  "ptrs": [
+   229
+  ],
+  "at": "02B867",
+  "jp": "[mouth 0 1][kata]テクニカルコース[hira]ですからね[wait 60][kata]ライン[hira]どりが[n][hira]じゅうよう ですよ。[wait 60][ret]",
+  "en": ""
+ },
+ {
+  "id": "c230",
+  "ptrs": [
+   230
+  ],
+  "at": "02B8A1",
+  "jp": "[mouth 0 1][kata]カベ[hira]に[hira]かこまれた[n][kata]コース[hira]です。[wait 60][kata]マシーン[hira]への[kata]ダメージ[hira]が[hira]しんぱい です。[wait 60][ret]",
+  "en": ""
+ },
+ {
+  "id": "c231",
+  "ptrs": [
+   231
+  ],
+  "at": "02B8F0",
+  "priority": 1,
+  "jp": "[mouth 0 1][kata]コオリ[hira]という [hira]とくに、[n][hira]すべりやすい[kata]コース[wait 40][hira]ですからね。[wait 60][kata]マシーンコントロール [hira]が[n][hira]じゅうようです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c232",
+  "ptrs": [
+   232
+  ],
+  "at": "02B94C",
+  "priority": 1,
+  "jp": "[mouth 0 1][hira]この[kata]コース[hira]は[hira]とちゅうで[wait 40][hira]ろめんじょうきょう が[n][hira]かわります。[wait 60][hira]すなちで あしを[n][hira]とられないよう[wait 40][hira]きをつけなければなりません[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c233",
+  "ptrs": [
+   233
+  ],
+  "at": "02B9B4",
+  "priority": 1,
+  "jp": "[mouth 0 1][hira]この[kata]コース[hira]は へたをすると[wait 40][kata]コース[hira]から らっかして[n][hira]しまいますからね。[wait 60][hira]きがぬけません![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c292",
+  "ptrs": [
+   292
+  ],
+  "at": "02BA00",
+  "priority": 1,
+  "jp": "[mouth 1 0][hira]なかなか いいですよ![wait 120][mouth 8 9][hira]さあ、[n][kata]ラストラップ [hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c293",
+  "ptrs": [
+   293
+  ],
+  "at": "02BA35",
+  "priority": 1,
+  "jp": "[face 0][hira]まずまず ですよ。[wait 120][mouth 8 9][hira]さあ、[n][kata]ラストラップ [hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c294",
+  "ptrs": [
+   294
+  ],
+  "at": "02BA69",
+  "priority": 1,
+  "jp": "[face 3][hira]ん、ちょっと[kata]ミス[hira]が[n][hira]おおいようです![wait 120][mouth 8 9][hira]さあ、[n][kata]ラストラップ [hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c295",
+  "ptrs": [
+   295
+  ],
+  "at": "02BAAE",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]さあ、[n][kata]ラストラップ [hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c296",
+  "ptrs": [
+   296
+  ],
+  "at": "02BACF",
+  "priority": 1,
+  "jp": "[mouth 1 0][hira]きたいしましょう![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c297",
+  "ptrs": [
+   297
+  ],
+  "at": "02BAE3",
+  "priority": 1,
+  "jp": "[face 8][hira]よせんを おわって、[wait 40][kata][var 0 83][kata]、[n][var 1 214][hira]い でした。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c298",
+  "ptrs": [
+   298
+  ],
+  "at": "02BB11",
+  "priority": 1,
+  "jp": "[face 8][hira]よせんを おわって、[wait 40][kata][var 0 83][kata]、[n][var 1 214][hira]い でした。[wait 60][mouth 1 0][hira]いやー、やりましたね![wait 60][hira]けっしょう が[n][hira]たのしみです![wait 120][goto 223]",
+  "en": ""
+ },
+ {
+  "id": "c299",
+  "ptrs": [
+   299
+  ],
+  "at": "02BB6B",
+  "priority": 1,
+  "jp": "[face 8][hira]よせんを おわって、[wait 40][kata][var 0 83][kata]、[n][var 1 214][hira]い でした。[wait 60][face 0][hira]まずまずの[n][hira]けっかですね。[wait 40][hira]けっしょう での[n][hira]がんばりに[wait 40][hira]きたい しましょう![wait 120][goto 223]",
+  "en": ""
+ },
+ {
+  "id": "c300",
+  "ptrs": [
+   300
+  ],
+  "at": "02BBDB",
+  "priority": 1,
+  "jp": "[face 8][hira]よせんを おわって、[wait 40][kata][var 0 83][kata]、[n][var 1 214][hira]い でした。[wait 60][face 0][hira]おしい けっかですね。[wait 60]けっしょうでの[n][hira]がんばりに[wait 40][hira]きたい しましょう![wait 120][goto 223]",
+  "en": ""
+ },
+ {
+  "id": "c301",
+  "ptrs": [
+   301
+  ],
+  "at": "02BC40",
+  "priority": 1,
+  "jp": "[face 8][hira]よせんを おわって、[wait 40][kata][var 0 83][kata]、[n][hira]よせんおち でした。[wait 60][face 3][hira]ざんねん な[n][hira]けっかですね。[wait 60][hira]じかいに[n][hira]きたい しましょう![wait 60][goto 223]",
+  "en": ""
+ },
+ {
+  "id": "cBCA1",
+  "ptrs": [],
+  "at": "02BCA1",
+  "dead": true,
+  "priority": 1,
+  "jp": "[face 3][hira]あしたの けっしょうが[n][hira]たのしみです。[wait 60][goto 223]",
+  "en": ""
+ },
+ {
+  "id": "c223",
+  "ptrs": [
+   223
+  ],
+  "at": "02BCC3",
+  "priority": 1,
+  "jp": "[mouth 9 8][hira]これで、[wait 20][hira]よせんちゅうけい を[n][hira]おわります。[wait 120][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c302",
+  "ptrs": [
+   302
+  ],
+  "at": "02BCEC",
+  "priority": 1,
+  "jp": "[mouth 9 8][kata]ブラジルGP[wait 30][voice 13][voice 49][voice 14][hira]だい1せん の[n][hira]もようを おつたえします。[wait 40][voice 35][hira]じっきょうは[n][hira]わたし、みやけ と、[wait 5][voice 36][hira]かいせつの[n][hira]いまみやさん です。[wait 60][goto 240]",
+  "en": ""
+ },
+ {
+  "id": "c303",
+  "ptrs": [
+   303
+  ],
+  "at": "02BD5F",
+  "priority": 1,
+  "jp": "[mouth 9 8][kata][var 0 125][wait 30][voice 13][hira]だい[var 0 175][voice 14][hira]せん の[n][hira]もようを おつたえします。[wait 40][voice 35][hira]じっきょうは いつもの[n][hira]わたし、みやけ と、[wait 5][voice 36][hira]かいせつの[n][hira]いまみやさん です。[wait 60][goto 240]",
+  "en": ""
+ },
+ {
+  "id": "c304",
+  "ptrs": [
+   304
+  ],
+  "at": "02BDD4",
+  "priority": 1,
+  "jp": "[mouth 9 8][kata]オーストラリアGP[wait 30][voice 68][voice 14][hira]さいしゅうせん の[n][hira]もようを おつたえします。[wait 40][voice 35][hira]じっきょうは いつもの[n][hira]わたし、みやけ と、[wait 5][voice 36][hira]かいせつの[n][hira]いまみやさん です。[wait 60][goto 240]",
+  "en": ""
+ },
+ {
+  "id": "c305",
+  "ptrs": [
+   305
+  ],
+  "at": "02BE4B",
+  "priority": 1,
+  "jp": "[mouth 9 8][hira]さあ、いまみやさん![wait 40][hira]さっそく ですが[n][kata][var 0 83][hira] が、[wait 30][kata]ポール[hira]を とっています。[wait 60][mouth 1 0][hira]いや、きのうの[n][kata][var 0 83][hira] は、[wait 30][hira]なかなか よかったですよ。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c314",
+  "ptrs": [
+   314
+  ],
+  "at": "02BEC1",
+  "priority": 1,
+  "jp": "[mouth 10 11][kata]クラッシュ・レース、[wait 40][kata][var 0 119][kata]ラウンド[hira]に[n][hira]やってまいりました![wait 60][mouth 9 8][voice 35][hira]じっきょうは わたし、[n][hira]みやけと、[wait 5][voice 36][hira]かいせつの[n][hira]いまみやさん です。[wait 60][goto 240]",
+  "en": ""
+ },
+ {
+  "id": "c315",
+  "ptrs": [
+   315
+  ],
+  "at": "02BF34",
+  "priority": 1,
+  "jp": "[mouth 9 8][hira]さあ、[wait 10][n][kata][var 0 145][wait 30][hira]です。[wait 40][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c316",
+  "ptrs": [
+   316
+  ],
+  "at": "02BF54",
+  "priority": 1,
+  "jp": "[mouth 10 11][voice 13][hira]だい[var 0 175][voice 14][hira]せんは、ここ[wait 30][kata][var 1 145][hira] から[wait 30]おおくりします。[wait 30][mouth 9 8][hira]いまみやさん[wait 30][voice 3][hira]よろしくおねがいします。[wait 30][mouth 1 0][voice 98][hira]よろしくおねがいします。[wait 60][goto 1]",
+  "run_on": 26,
+  "en": ""
+ },
+ {
+  "id": "c317",
+  "ptrs": [
+   317
+  ],
+  "at": "02BFAD",
+  "jp": "[mouth 1 0][voice 98][hira]よろしくおねがいします。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c318",
+  "ptrs": [
+   318
+  ],
+  "at": "02BFC7",
+  "priority": 1,
+  "jp": "[mouth 10 11][voice 68][voice 14][hira]さいしゅうせんは、ここ[wait 20][kata][var 0 145][hira]から[wait 40]おおくりします。[wait 30][mouth 9 8][voice 3][hira]いまみやさん、[wait 30][hira]いよいよ[n][hira]さいしゅうせん ですね。[wait 40][mouth 1 0][hira]そうですね。[wait 30][voice 93][hira]はくねつした[kata]レース[hira]を[n][hira]きたい しましょう![wait 60][goto 1]",
+  "run_on": 55,
+  "en": ""
+ },
+ {
+  "id": "c319",
+  "ptrs": [
+   319
+  ],
+  "at": "02C024",
+  "jp": "[mouth 1 0][hira]そうですね。[wait 30][voice 93][hira]はくねつした[kata]レース[hira]を[n][hira]きたい しましょう![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c310",
+  "ptrs": [
+   310
+  ],
+  "at": "02C05B",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][face 0][voice 37][hira]まもなく[kata]スタート[hira]です。[wait 20][voice 38][voice 39][voice 40][kata]シグナル[hira]がともって、[wait 5][kata]グリーン[hira]に かわっていく![wait 40][mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c311",
+  "ptrs": [
+   311
+  ],
+  "at": "02C0D8",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][face 0][voice 37][hira]まもなく[kata]スタート[hira]です。[wait 20][hira]さあ、[n][voice 38][voice 39][voice 40][kata]レッドシグナル[hira]が[hira]ともる[wait 5][kata]グリーンシグナル[n][hira]に かわった![wait 40][mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c312",
+  "ptrs": [
+   312
+  ],
+  "at": "02C165",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][face 0][voice 37][hira]まもなく[kata]スタート[hira]です。[wait 20][voice 38][voice 39][voice 40][kata]レッドシグナル![wait 5][hira]そして[kata]グリーンシグナル![wait 60][mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c222",
+  "ptrs": [
+   222
+  ],
+  "at": "02C1DD",
+  "priority": 1,
+  "jp": "[mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c313",
+  "ptrs": [
+   313
+  ],
+  "at": "02C207",
+  "priority": 1,
+  "jp": "[mouth 8 9][face 0][kata][var 0 125][n][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c263",
+  "ptrs": [
+   263
+  ],
+  "at": "02C230",
+  "priority": 4,
+  "jp": "[clear][mouth 10 11][face 2][voice 15][hira]おっと、[kata][var 0 69][voice 16][hira] が、[n][voice 6][kata]コース[hira]を はずした!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c264",
+  "ptrs": [
+   264
+  ],
+  "at": "02C26B",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][voice 15][hira]おっと、[kata][var 0 69][hira] が、[n][voice 17][kata]スピン [hira]しています。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c265",
+  "ptrs": [
+   265
+  ],
+  "at": "02C2A1",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][voice 15][hira]おっと、[kata][var 0 69][hira] が、[n][voice 18][kata]クラッシュ [hira]だ!![wait 60][var 1 237][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c266",
+  "ptrs": [
+   266
+  ],
+  "at": "02C2D9",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][voice 19][kata]セッショク [hira]だ!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c267",
+  "ptrs": [
+   267
+  ],
+  "at": "02C2F6",
+  "priority": 1,
+  "jp": "[mouth 2 3][kata][var 0 83][voice 88]、ダメージ[hira]は[n][hira]どうでしょうか!![wait 60][mouth 8 9][kata][var 0 69]、[var 1 248][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c268",
+  "ptrs": [
+   268
+  ],
+  "at": "02C32E",
+  "priority": 4,
+  "jp": "[clear][mouth 17 18][voice 108][hira]みやけさん、[n][kata][var 0 105][kata]、[wait 5][voice 109][kata]コース[hira]から[n][hira]らっかしたもようです![wait 90][mouth 2 3][kata][var 0 69][n][voice 48][hira]ですね![wait 60][mouth 2 3][voice 89][hira]これはいけませんね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c269",
+  "ptrs": [
+   269
+  ],
+  "at": "02C39A",
+  "priority": 1,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 22][kata]ピット・イン [hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c270",
+  "ptrs": [
+   270
+  ],
+  "at": "02C3C3",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][face 2][voice 15][hira]おっと、[n][voice 23][kata]ギャクソウ[hira]を はじめた![wait 60][mouth 2 3][voice 89][hira]これはいけませんね、[n][hira]きけんこうい です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c271",
+  "ptrs": [
+   271
+  ],
+  "at": "02C414",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][face 2][voice 24][kata]アット、[hira]ここで[n][kata][var 0 69][voice 25][hira]、[kata]リタイア[hira] だ![wait 60][voice 2][hira]どうしたんだ![n][kata][var 0 69][hira]![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c272",
+  "ptrs": [
+   272
+  ],
+  "at": "02C468",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][face 2][kata][var 0 69][hira] の[kata]マシーン[hira]が[n][voice 25][hira]とまってしまった![wait 60][mouth 2 3][hira]いやー、[voice 90][kata]ザンネン[voice 91][hira]な[n][hira]けっかですね![wait 60][mouth 0 1][voice 92][voice 93][hira]じかいにきたいしましょう![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c273",
+  "ptrs": [
+   273
+  ],
+  "at": "02C4E0",
+  "priority": 6,
+  "jp": "[clear][mouth 8 9][hira]さいしょに[n][hira]とびだしたのは、[wait 40][kata][var 0 69][voice 26][hira] です。[wait 60][goto 239]",
+  "en": ""
+ },
+ {
+  "id": "c274",
+  "ptrs": [
+   274
+  ],
+  "at": "02C512",
+  "priority": 6,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 26][hira]いい[kata]スタート[hira]をきりましたね![wait 60][goto 239]",
+  "en": ""
+ },
+ {
+  "id": "c275",
+  "ptrs": [
+   275
+  ],
+  "at": "02C540",
+  "priority": 6,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][hira]、[n][voice 26][hira]こう[kata]スタート[hira]を きりました![wait 60][goto 239]",
+  "en": ""
+ },
+ {
+  "id": "c306",
+  "ptrs": [
+   306
+  ],
+  "at": "02C56E",
+  "priority": 3,
+  "jp": "[clear][mouth 9 8][hira]ここで、[wait 30][hira]ちょくぜんの[kata]レポート[hira]を[n][hira]あげてもらいましょう。[wait 40][voice 10][voice 4][hira]かわいさん、[n][hira]おねがいします。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c307",
+  "ptrs": [
+   307
+  ],
+  "at": "02C5C5",
+  "priority": 3,
+  "jp": "[clear][mouth 8 9][voice 10][kata]ピットレポート[hira]の[n][hira]かわいさん、[wait 40][voice 4][hira]いまのじょうきょうを[n][hira]おしえてください。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c308",
+  "ptrs": [
+   308
+  ],
+  "at": "02C60C",
+  "priority": 3,
+  "jp": "[clear][mouth 8 9][voice 10][kata]ピットレポート[hira]の[n][hira]かわいさん、[wait 40][voice 4][hira]いまのじょうきょうを[n][hira]おしえてください。[wait 60][mouth 17 18][voice 110][hira]こんかい[n][kata][var 0 105][voice 111][hira] は[wait 10][kata][var 1 191][voice 113][hira] を[wait 5][voice 114][hira]へんこう している[n]もようです。[wait 60][mouth 2 3][kata][var 0 69][n][voice 48][hira]ですね![wait 60][goto 225]",
+  "en": ""
+ },
+ {
+  "id": "c309",
+  "ptrs": [
+   309
+  ],
+  "at": "02C6B1",
+  "priority": 3,
+  "jp": "[clear][mouth 8 9][voice 10][kata]ピットレポート[hira]の[n][hira]かわいさん、[wait 40][voice 4][hira]いまのじょうきょうを[n][hira]おしえてください。[wait 60][mouth 17 18][voice 106][hira]かく[kata]チーム[voice 107][hira]、とくに かわった[hira]へんこうは ないようです。[wait 60][mouth 17 18][voice 116][kata]ピット[hira]からは[n][hira]いじょうです。[wait 60][mouth 9 8][voice 46][kata]ピットレポート[hira]の[n][hira]かわいさん でした。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c225",
+  "ptrs": [
+   225
+  ],
+  "at": "02C774",
+  "priority": 3,
+  "jp": "[clear][mouth 17 18][voice 116][kata]ピット[hira]からは[n][hira]いじょうです。[wait 60][mouth 9 8][voice 46][kata]ピットレポート[hira]の[n][hira]かわいさん でした。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c320",
+  "ptrs": [
+   320
+  ],
+  "at": "02C7C1",
+  "priority": 3,
+  "jp": "[clear][mouth 17 18][voice 108][hira]みやけさん?[wait 30][voice 117][hira]どうやら[kata][var 0 69][voice 111][hira] は[n][kata][var 1 191][hira]を[wait 10][voice 118][hira]かえているよう です。[wait 60][end]",
+  "en": ""
+ },
+ {
+  "id": "c321",
+  "ptrs": [
+   321
+  ],
+  "at": "02C80F",
+  "priority": 3,
+  "jp": "[clear][mouth 17 18][kata][var 0 191][hira] を[n][hira]しよう しています。[wait 60][voice 116][kata]ピット[hira]からは[n][hira]いじょう です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c322",
+  "ptrs": [
+   322
+  ],
+  "at": "02C851",
+  "priority": 3,
+  "jp": "[clear][mouth 9 8][voice 46][kata]ピット[hira]からは[n][hira]かわいさん でした。[wait 60][hira]どうですか?[n][hira]いまみやさん![n][wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c234",
+  "ptrs": [
+   234
+  ],
+  "at": "02C892",
+  "priority": 3,
+  "jp": "[clear][mouth 1 0][hira]いやー、[kata][var 0 83][kata]、[wait 10][voice 99][hira]しょうぶを かけて[n][hira]きましたね。[wait 60][voice 100][hira]たのしみです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c326",
+  "ptrs": [
+   326
+  ],
+  "at": "02C8D8",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、ここで[kata][var 0 83][n][kata]ブースト [hira]をつかった!![wait 60][goto 234]",
+  "en": ""
+ },
+ {
+  "id": "c327",
+  "ptrs": [
+   327
+  ],
+  "at": "02C907",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][kata][var 0 83][hira] が、[n][kata]ブースト [hira]だ!![wait 60][goto 241]",
+  "en": ""
+ },
+ {
+  "id": "c323",
+  "ptrs": [
+   323
+  ],
+  "at": "02C92F",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira][voice 15]おっと、ここで[n][kata][var 0 69][wait 20][kata][var 1 97][n][voice 41]アイテム[hira]を つかった![wait 60][mouth 1 0][voice 84][hira]きょうこうさくに[n][hira]でましたね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c324",
+  "ptrs": [
+   324
+  ],
+  "at": "02C986",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][voice 15][hira]おっと、[kata][var 0 69][wait 20][kata][var 1 97][n][voice 41][kata]アイテム[hira]を つかった!![wait 60][mouth 1 0][hira]じょうきょうをだかいする[hira]のに、よいとおもいますよ。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c325",
+  "ptrs": [
+   325
+  ],
+  "at": "02C9E4",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][voice 15][hira]おっと、[kata][var 0 69][wait 20][kata][var 1 97][n][voice 41][kata]アイテム[hira]を つかった!![wait 60][mouth 1 0][voice 96][hira]やりますね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c332",
+  "ptrs": [
+   332
+  ],
+  "at": "02CA2D",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]ホーミング・ミサイル[hira]に[kata]ヒット[hira]した!![wait 30][face 0][hira]いたいですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c333",
+  "ptrs": [
+   333
+  ],
+  "at": "02CA7C",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]マグネット[hira]に[kata]ヒット[hira]した!![wait 30][face 0][hira]いたいですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c334",
+  "ptrs": [
+   334
+  ],
+  "at": "02CAC6",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]バクダン[hira]に[kata]ヒット[hira]した!![wait 30][face 0][hira]いたいですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c335",
+  "ptrs": [
+   335
+  ],
+  "at": "02CB10",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]オイル[hira]に[kata]ヒット[hira]した!![wait 30][face 0][hira]いたいですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c336",
+  "ptrs": [
+   336
+  ],
+  "at": "02CB57",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]3ウェイ・ミサイル[hira]に[kata]ヒット[hira]した!![wait 30][face 0][hira]いたいですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c337",
+  "ptrs": [
+   337
+  ],
+  "at": "02CBA4",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]ホーミング・ミサイル[hira]にあたってしまった![wait 30][face 0][hira]これはいけません![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c338",
+  "ptrs": [
+   338
+  ],
+  "at": "02CBF0",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]マグネット[hira]にあたってしまった![wait 30][face 0][hira]これはいけません![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c339",
+  "ptrs": [
+   339
+  ],
+  "at": "02CC37",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]バクダン[hira]にあたってしまった![wait 30][face 0][hira]これはいけません![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c340",
+  "ptrs": [
+   340
+  ],
+  "at": "02CC7E",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]オイル[hira]にあたってしまった![wait 30][face 0][hira]これはいけません![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c341",
+  "ptrs": [
+   341
+  ],
+  "at": "02CCC2",
+  "priority": 1,
+  "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]3ウェイ・ミサイル[hira]にあたってしまった![wait 30][face 0][hira]これはいけません![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c276",
+  "ptrs": [
+   276
+  ],
+  "at": "02CD0C",
+  "priority": 3,
+  "jp": "[clear][mouth 8 9][voice 5][kata]オープニングラップ[hira]を[n][hira]せいしたのは、[wait 60][kata][var 0 69][voice 48][hira] です。[wait 60][mouth 0 1][voice 94][hira]そうですね。[n][voice 97][hira]なかなかいいですよ!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c277",
+  "ptrs": [
+   277
+  ],
+  "at": "02CD6E",
+  "priority": 3,
+  "jp": "[clear][mouth 8 9][voice 31][hira]げんざい、[voice 8][kata]3ラップ[hira]めに[n][hira]はいっています![wait 60][kata][var 0 69][voice 31][hira]、げんざい[n][var 1 206][voice 32][hira]ばんて です。[wait 60][voice 31][voice 7][hira]げんざいも はくねつした[kata]バトル[hira]が[wait 30][hira]つづいています![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c278",
+  "ptrs": [
+   278
+  ],
+  "at": "02CDFB",
+  "priority": 3,
+  "jp": "[clear][mouth 8 9][voice 31][hira]げんざい、[voice 9][kata]4ラップ[hira]めに[hira]はいっています![wait 60][kata][var 0 69][hira]、げんざい[n][var 1 206][voice 32][hira]ばんて です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c279",
+  "ptrs": [
+   279
+  ],
+  "at": "02CE51",
+  "priority": 3,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][voice 31][hira]、げんざい[n][var 1 206][voice 32][hira]ばんて です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c280",
+  "ptrs": [
+   280
+  ],
+  "at": "02CE80",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][voice 27][hira]いよいよ、[n][voice 28][kata]ファイナルラップ[hira]です!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c281",
+  "ptrs": [
+   281
+  ],
+  "at": "02CEAC",
+  "priority": 5,
+  "jp": "[clear][mouth 10 11][hira]さあ![n][voice 28][kata]ファイナルラップ[hira]です![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c282",
+  "ptrs": [
+   282
+  ],
+  "at": "02CED2",
+  "priority": 3,
+  "jp": "[clear][mouth 10 11][voice 29][hira]ここで[n][kata][var 0 69][voice 30][hira]が いった![wait 40][mouth 0 1][voice 96][hira]やりますね!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c283",
+  "ptrs": [
+   283
+  ],
+  "at": "02CF0B",
+  "priority": 3,
+  "jp": "[clear][mouth 10 11][voice 29][hira]ここで[n][kata][var 0 69][voice 30][hira]が いった![wait 5][kata][var 0 69][voice 30][hira]が いった![wait 40][mouth 0 1][voice 97][hira]なかなかいいですよ!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c284",
+  "ptrs": [
+   284
+  ],
+  "at": "02CF5E",
+  "priority": 3,
+  "jp": "[clear][mouth 10 11][voice 29][hira]ここで[n][kata][var 0 69][voice 30][hira]が いった![wait 5][kata][var 0 69][voice 30][hira]が いった![wait 40][mouth 0 1][voice 86][hira]まずまずですよ!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c285",
+  "ptrs": [
+   285
+  ],
+  "at": "02CFB1",
+  "priority": 1,
+  "jp": "[mouth 8 9][voice 15][hira]おっと、[kata][var 0 69][kata]、[n][var 1 206][voice 32][hira]い です。[wait 40][kata][var 0 69][kata]、[n][voice 12][hira]じゅんいをあげています![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c286",
+  "ptrs": [
+   286
+  ],
+  "at": "02CFFE",
+  "priority": 3,
+  "jp": "[clear][mouth 10 11][kata][var 0 69][kata]、[wait 5][kata][var 1 69][hira] を[n][voice 33][hira]かわした!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c287",
+  "ptrs": [
+   287
+  ],
+  "at": "02D02B",
+  "priority": 1,
+  "jp": "[mouth 8 9][voice 31][hira]げんざい、[kata][var 0 69][kata]、[n][var 1 206][voice 32][hira]い です![wait 40][kata][var 0 69][hira]、[n][voice 11][hira]じゅんいをさげましたね![wait 40][mouth 0 1][hira]ちょっと[kata]ザンネン[hira]ですね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c288",
+  "ptrs": [
+   288
+  ],
+  "at": "02D097",
+  "priority": 1,
+  "jp": "[mouth 10 11][voice 34][hira]すごい[kata]バトル[hira]だ!![wait 40][voice 34][hira]すごい[kata]バトル[hira]だ!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c289",
+  "ptrs": [
+   289
+  ],
+  "at": "02D0D1",
+  "priority": 1,
+  "jp": "[mouth 10 11][hira]なんという[kata]タイム[hira]か!![wait 60][mouth 2 3][hira]もう、[n][kata]メチャクチャ[hira]はやいですね![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c328",
+  "ptrs": [
+   328
+  ],
+  "at": "02D10D",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]いい てんき ですね。[wait 60][mouth 0 1][hira]そうですね。[wait 30][hira]ぜっこうの[n][kata]レース[hira]びより です![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c329",
+  "ptrs": [
+   329
+  ],
+  "at": "02D151",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]いまみやさん。[wait 30][hira]なかなか[n][hira]いい れーす をしてますね。[wait 60][mouth 0 1][hira]なかなか、いいですよ。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c330",
+  "ptrs": [
+   330
+  ],
+  "at": "02D192",
+  "priority": 1,
+  "jp": "[mouth 8 9][kata]レース[hira]はおもしろいてんかいに[hira]なっています![wait 60][mouth 3 3][hira].....。[wait 30][mouth 8 9][hira]どうですか?[n][hira]いまみやさん。[wait 30][mouth 3 3][hira]........。[wait 30][mouth 8 9][hira]いまみや...さん?[wait 30][mouth 3 3][hira]..........。[wait 30][mouth 8 8][hira]???[wait 30][mouth 3 3][hira]..........ぐう。[wait 30][mouth 10 11][hira]いまみやさん!!![wait 20][mouth 2 3][wait 30][mouth 0 1][hira]そうですね ぜっこうの[n][kata]レース[hira]びより です![wait 60][mouth 8 9][hira]...ねないでください。[wait 30][mouth 0 1][hira]...もうしわけありません。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c331",
+  "ptrs": [
+   331
+  ],
+  "at": "02D2A2",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]かわい さん!![wait 30][kata]ピット[hira]のほうで うごき[hira]があったでしょうか?[wait 60][mouth 8 9][hira]かわい さん!?[wait 120][mouth 8 9][hira]かわい さん...[n][hira]いないようですねー[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c342",
+  "ptrs": [
+   342
+  ],
+  "at": "02D309",
+  "priority": 1,
+  "jp": "[mouth 8 9][hira]いまみやさん、どうですか[wait 30][hira]これまで みてきた[n][hira]わけですが。[n][wait 60][mouth 0 1][face 8][hira]そうですね、[n][hira]かんぞう しました。[wait 60][mouth 10 9][face 1][hira]えっ・・?[n][hira]かんぞう ですか・・?[wait 40][mouth 3 2][face 9][hira]・・いえ、かんどうです、[n][hira]かんどう。[wait 60][mouth 8 9][face 3][hira]・・・だいなしですね。[wait 30][face 3][hira]・・・ですね。[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c343",
+  "ptrs": [
+   343
+  ],
+  "at": "02D3C6",
+  "priority": 1,
+  "jp": "[mouth 8 9][face 0][hira]きょうも よいてんきです![wait 30][mouth 0 1][face 8][hira]きのうも[n][hira]よいてんきでしたね。[wait 60][mouth 0 1][face 8][hira]よいてんきだけじゃなく、[hira]あめの[kata]レース[hira]も みたい・・・[wait 40][mouth 8 9][face 1][hira]それはいわないやくそくです[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c344",
+  "ptrs": [
+   344
+  ],
+  "at": "02D445",
+  "priority": 1,
+  "jp": "[mouth 0 1][face 8][hira]みやけさん、[kata]アンディー[hira]の[n][hira]あだなを しっていますか?[wait 60][mouth 8 9][face 0][hira]いえ、[n][hira]なんというんでしょう?[wait 60][mouth 0 1][face 8][hira]「こわしや[kata]アンディー[hira]」[n][hira]です。[wait 60][mouth 8 9][face 0][hira]おっかない ですね[wait 30][mouth 0 1][face 8][hira]ぶっつけられると、[n][hira]あの きょたい ですから。[wait 60][mouth 8 9][face 0][hira]しんじゃいますか。[wait 30][mouth 0 1][face 8][hira]だいじょうぶ、[n][hira]だれでもよけられます。[wait 40][hira]どんくさいから。[wait 60][mouth 8 9][face 1][hira]ばくだんはつげん[n][hira]ですよぉー。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c345",
+  "ptrs": [
+   345
+  ],
+  "at": "02D559",
+  "priority": 1,
+  "jp": "[mouth 0 1][face 8][hira]みやけさん、[kata]ウルフ[hira]の[n][hira]あだなを しっていますか?[wait 60][mouth 8 9][face 0][hira]いえ、[n][hira]なんというんでしょう?[wait 60][face 3][face 9][hira]・・・いえ、やめときます。[wait 30][mouth 8 9][face 3][hira]あとがこわいですからね。[wait 30][face 3][face 8][hira]わすれましょう。[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c346",
+  "ptrs": [
+   346
+  ],
+  "at": "02D5E4",
+  "priority": 1,
+  "jp": "[mouth 0 1][face 8][hira]みやけさん、[kata]チュウ[hira]の[n][hira]あだなを しっていますか?[wait 60][mouth 8 9][face 0][hira]しっていますが、なにか?[wait 30][face 3][face 8][hira]・・・ちぇっ。[wait 30][mouth 10 11][face 3][hira]それでは[kata]レース[hira]の[n][hira]つづきを どうぞっ![wait 60][mouth 0 3][face 8][hira]・・・ちぇーーっ。[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c347",
+  "ptrs": [
+   347
+  ],
+  "at": "02D677",
+  "priority": 1,
+  "jp": "[mouth 0 1][face 8][hira]みやけさん、[kata]ガーティー[hira]の[n][hira]あだなを しっていますか?[wait 60][mouth 8 9][face 0][hira]いえ、[n][hira]なんというんでしょう?[wait 60][mouth 0 1][face 8][hira]・・・ひ・み・つ。[wait 30][mouth 10 9][face 3][hira]・・・!!!!![wait 30][mouth 0 1][face 11][hira]それでは じっきょうを[n][hira]つづけましょう。[wait 60][face 9][face 0][hira]・・・ちぇー。[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c348",
+  "ptrs": [
+   348
+  ],
+  "at": "02D71F",
+  "priority": 1,
+  "jp": "[mouth 8 9][face 0][hira]いまみやさん、[kata]デビー[hira]の[n][hira]あだなを しっていますか?[wait 60][mouth 0 1][face 8][hira]うーん、なんだっけな。[wait 30][mouth 8 9][face 0][hira]あててみてください。[wait 30][mouth 0 1][face 8][hira]うーん・・・[wait 30][mouth 0 1][face 9][hira]・・・・・・・[n][kata]ムッツリ・スケベッチ?[wait 30][face 11][face 1][hira]・・・・・・・・[wait 30][mouth 10 9][face 3][hira]さあ、[kata]レース[hira]は[n][hira]どうなっているのかーーっ![wait 60][face 3][face 8][hira]「あかい[kata]ホッペ[hira]の[n][kata]ニク[hira]い[kata]ヤツ[hira]」かな・・・[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c349",
+  "ptrs": [
+   349
+  ],
+  "at": "02D817",
+  "priority": 1,
+  "jp": "[mouth 0 1][face 8][hira]みやけさん「てんくうのしろ」[hira]って しってますか?[wait 60][mouth 8 9][face 0][hira]RPGみたいですね。[wait 30][mouth 0 1][face 8][hira]そこには[hira]でんせつ[hira]の[kata]レーサー[hira]がすんでいるそうですよ[wait 60][mouth 10 11][face 0][hira]しんじられません。[wait 30][mouth 0 1][face 8][hira]その しろ には[n][kata]サーキットコース[hira]が[wait 30][hira]あるのだそうです。[wait 30][mouth 10 11][face 0][hira]それはすごい。まさに[n][kata]レース[hira]のでんどうですか[wait 60][mouth 0 1][face 8][hira]いちどいってみたいです。[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c350",
+  "ptrs": [
+   350
+  ],
+  "at": "02D90F",
+  "priority": 1,
+  "jp": "[mouth 0 1][face 8][hira]みやけさん、[n][hira]みやけさん、きいてます?[wait 30][mouth 10 9][face 0][hira]あ、はいはい。なんでしょう。[wait 30][mouth 0 1][face 8][hira]じつはですね、わたし、[n][hira]あのひとをみたのですが。[wait 60][mouth 8 9][face 0][kata]エ?[wait 30][mouth 0 1][face 8][hira]あの[kata]マボロシ[hira]の・・。[wait 30][mouth 8 9][face 0][hira]えっ?! ほんとうですか?[wait 30][mouth 0 1][face 8][hira]はい。もう ものすごい[n][kata]スピード[hira]で・・・[wait 30][mouth 8 9][face 0][hira]しんじられない[n][hira]できごとですね。[wait 30][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c351",
+  "ptrs": [
+   351
+  ],
+  "at": "02D9FC",
+  "priority": 1,
+  "jp": "[mouth 8 9][face 0][hira]いまみやさん、[n][hira]わたしも かれをみました。[wait 30][mouth 0 1][face 8][hira]あなたもですか。[n][hira]はやかったでしょう。[wait 30][mouth 8 9][face 0][hira]もう [kata]カットビ[hira]でした。[wait 30][mouth 0 1][face 8][kata]レース[hira]にさんか[n][hira]しないんでしょうか。[wait 30][mouth 8 9][face 0][hira]してほしいですね。ぜひ。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c251",
+  "ptrs": [
+   251
+  ],
+  "at": "02DA9B",
+  "priority": 1,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 42][voice 43][hira]いま、[kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69][kata]、[n][voice 44][hira]ゆうしょう です!![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c252",
+  "ptrs": [
+   252
+  ],
+  "at": "02DAEA",
+  "priority": 1,
+  "jp": "[clear][mouth 8 9][voice 42][voice 43][kata]チェッカー[hira]が ふられた![wait 40][kata][var 0 83][kata]、[n][hira]はつゆうしょう [hira]です。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c253",
+  "ptrs": [
+   253
+  ],
+  "at": "02DB2B",
+  "priority": 1,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 44][hira]ゆうしょう です。[wait 60][hira]つうさん[var 1 175][hira]しょうめを[n]あげました。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c254",
+  "ptrs": [
+   254
+  ],
+  "at": "02DB6B",
+  "priority": 1,
+  "jp": "[clear][mouth 8 9][voice 42][voice 43][hira]いま、[n][kata]チェッカー[hira]を うけました![wait 60][kata][var 0 69]、[n][var 1 206][voice 32][hira]いです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c255",
+  "ptrs": [
+   255
+  ],
+  "at": "02DBAC",
+  "priority": 4,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 42][voice 43][hira]いま、[kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69][kata]、[n][voice 44][hira]ゆうしょう です!![wait 60][mouth 0 1][hira][voice 101][voice 91][voice 102]いや、[n]すばらしいけっかですね。[wait 60]よく やりました![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c256",
+  "ptrs": [
+   256
+  ],
+  "at": "02DC29",
+  "priority": 4,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 43][kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69]、[n][var 1 206][voice 32][hira]いです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c257",
+  "ptrs": [
+   257
+  ],
+  "at": "02DC69",
+  "priority": 4,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 43][kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69]、[n][var 1 206][voice 32][hira]いです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c258",
+  "ptrs": [
+   258
+  ],
+  "at": "02DCA9",
+  "priority": 4,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 43][kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69]、[n][var 1 206][voice 32][hira]いです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c259",
+  "ptrs": [
+   259
+  ],
+  "at": "02DCE9",
+  "priority": 5,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 42][voice 43][hira]いま、[kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69][kata]、[n][voice 44][hira]ゆうしょう です!![wait 60][mouth 0 1][voice 101][voice 91][voice 102][hira]いや、[n]すばらしいけっかですね。[wait 60]よく やりました![wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c260",
+  "ptrs": [
+   260
+  ],
+  "at": "02DD66",
+  "priority": 5,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 43][kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69]、[n][var 1 206][voice 32][hira]いです。[wait 60][mouth 0 1][voice 103][voice 102][hira]いや、[wait 10][hira]もうひといきでしたが、[n][hira]よく やりました![wait 60][hira]このちょうしで[wait 30][hira]がんばってほしい[n]ものです。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c261",
+  "ptrs": [
+   261
+  ],
+  "at": "02DDF9",
+  "priority": 5,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 43][kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69]、[n][var 1 206][voice 32][hira]いです。[wait 60][mouth 0 1][voice 104][voice 91][hira]まずまずの[n][hira]けっか でしたね。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c262",
+  "ptrs": [
+   262
+  ],
+  "at": "02DE5C",
+  "priority": 5,
+  "jp": "[clear][mouth 8 9][kata][var 0 69][kata]、[n][voice 43][kata]チェッカー[hira]をうけました[wait 30][kata][var 0 69]、[n][var 1 206][voice 32][hira]いです。[wait 60][mouth 0 1][voice 90][voice 91][hira]いや、[wait 10][hira]ざんねんな[n][hira]けっかでしたね。[wait 60][hira]じかいにきたいしましょう。[wait 60][goto 1]",
+  "en": ""
+ },
+ {
+  "id": "c069",
+  "ptrs": [
+   69
+  ],
+  "at": "02DED8",
+  "jp": "[voice 69]ミカ[ret]",
+  "run_on": 3,
+  "en": ""
+ },
+ {
+  "id": "c083",
+  "ptrs": [
+   83
+  ],
+  "at": "02DEDB",
+  "jp": "ミカ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c070",
+  "ptrs": [
+   70
+  ],
+  "at": "02DEDE",
+  "jp": "[voice 70]ウルフ[ret]",
+  "run_on": 4,
+  "en": ""
+ },
+ {
+  "id": "c084",
+  "ptrs": [
+   84
+  ],
+  "at": "02DEE1",
+  "jp": "ウルフ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c072",
+  "ptrs": [
+   72
+  ],
+  "at": "02DEE5",
+  "jp": "[voice 71]デビー[ret]",
+  "run_on": 6,
+  "en": ""
+ },
+ {
+  "id": "c086",
+  "ptrs": [
+   86
+  ],
+  "at": "02DEE8",
+  "jp": "デビー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c071",
+  "ptrs": [
+   71
+  ],
+  "at": "02DEEE",
+  "jp": "[voice 72]ジャン[ret]",
+  "run_on": 5,
+  "en": ""
+ },
+ {
+  "id": "c085",
+  "ptrs": [
+   85
+  ],
+  "at": "02DEF1",
+  "jp": "ジャン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c076",
+  "ptrs": [
+   76
+  ],
+  "at": "02DEF6",
+  "jp": "[voice 73]ガーティ[ret]",
+  "run_on": 6,
+  "en": ""
+ },
+ {
+  "id": "c090",
+  "ptrs": [
+   90
+  ],
+  "at": "02DEF9",
+  "jp": "ガーティ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c074",
+  "ptrs": [
+   74
+  ],
+  "at": "02DEFF",
+  "jp": "[voice 74]バリー[ret]",
+  "run_on": 5,
+  "en": ""
+ },
+ {
+  "id": "c088",
+  "ptrs": [
+   88
+  ],
+  "at": "02DF02",
+  "jp": "バリー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c073",
+  "ptrs": [
+   73
+  ],
+  "at": "02DF07",
+  "jp": "[voice 75]チュウ[ret]",
+  "run_on": 4,
+  "en": ""
+ },
+ {
+  "id": "c087",
+  "ptrs": [
+   87
+  ],
+  "at": "02DF0A",
+  "jp": "チュウ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c077",
+  "ptrs": [
+   77
+  ],
+  "at": "02DF0E",
+  "jp": "[voice 76]エド[ret]",
+  "run_on": 4,
+  "en": ""
+ },
+ {
+  "id": "c091",
+  "ptrs": [
+   91
+  ],
+  "at": "02DF11",
+  "jp": "エド[ret]",
+  "en": ""
+ },
+ {
+  "id": "c078",
+  "ptrs": [
+   78
+  ],
+  "at": "02DF15",
+  "jp": "[voice 77]アンディ[ret]",
+  "run_on": 6,
+  "en": ""
+ },
+ {
+  "id": "c092",
+  "ptrs": [
+   92
+  ],
+  "at": "02DF18",
+  "jp": "アンディ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c075",
+  "ptrs": [
+   75
+  ],
+  "at": "02DF1E",
+  "jp": "[voice 78]J.J.[ret]",
+  "run_on": 5,
+  "en": ""
+ },
+ {
+  "id": "c089",
+  "ptrs": [
+   89
+  ],
+  "at": "02DF21",
+  "jp": "J.J.[ret]",
+  "en": ""
+ },
+ {
+  "id": "c082",
+  "ptrs": [
+   82
+  ],
+  "at": "02DF26",
+  "jp": "[voice 79]ナカジー[ret]",
+  "run_on": 6,
+  "en": ""
+ },
+ {
+  "id": "c096",
+  "ptrs": [
+   96
+  ],
+  "at": "02DF29",
+  "jp": "ナカジー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c081",
+  "ptrs": [
+   81
+  ],
+  "at": "02DF2F",
+  "jp": "[voice 80]レオン[ret]",
+  "run_on": 4,
+  "en": ""
+ },
+ {
+  "id": "c095",
+  "ptrs": [
+   95
+  ],
+  "at": "02DF32",
+  "jp": "レオン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c080",
+  "ptrs": [
+   80
+  ],
+  "at": "02DF36",
+  "jp": "[voice 81]アラン[ret]",
+  "run_on": 4,
+  "en": ""
+ },
+ {
+  "id": "c094",
+  "ptrs": [
+   94
+  ],
+  "at": "02DF39",
+  "jp": "アラン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c079",
+  "ptrs": [
+   79
+  ],
+  "at": "02DF3D",
+  "jp": "[voice 82]フェニクス[ret]",
+  "run_on": 6,
+  "en": ""
+ },
+ {
+  "id": "c093",
+  "ptrs": [
+   93
+  ],
+  "at": "02DF40",
+  "jp": "フェニクス[ret]",
+  "en": ""
+ },
+ {
+  "id": "c097",
+  "ptrs": [
+   97
+  ],
+  "at": "02DF46",
+  "jp": "ホーミング・ミサイル[ret]",
+  "en": ""
+ },
+ {
+  "id": "c104",
+  "ptrs": [
+   104
+  ],
+  "at": "02DF52",
+  "jp": "マグネット[ret]",
+  "en": ""
+ },
+ {
+  "id": "c100",
+  "ptrs": [
+   100
+  ],
+  "at": "02DF59",
+  "jp": "バクダン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c099",
+  "ptrs": [
+   99
+  ],
+  "at": "02DF60",
+  "jp": "オイル[ret]",
+  "en": ""
+ },
+ {
+  "id": "c098",
+  "ptrs": [
+   98
+  ],
+  "at": "02DF64",
+  "jp": "3ウェイ・ミサイル[ret]",
+  "en": ""
+ },
+ {
+  "id": "c103",
+  "ptrs": [
+   103
+  ],
+  "at": "02DF6E",
+  "jp": "スプリング[ret]",
+  "en": ""
+ },
+ {
+  "id": "c102",
+  "ptrs": [
+   102
+  ],
+  "at": "02DF76",
+  "jp": "タイム・ストッパー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c101",
+  "ptrs": [
+   101
+  ],
+  "at": "02DF81",
+  "jp": "ムテキ・スター[ret]",
+  "en": ""
+ },
+ {
+  "id": "c106",
+  "ptrs": [
+   106,
+   111
+  ],
+  "at": "02DF89",
+  "jp": "[voice 122]ベネトン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c107",
+  "ptrs": [
+   107,
+   112
+  ],
+  "at": "02DF92",
+  "jp": "[voice 123]フェラーリ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c105",
+  "ptrs": [
+   105,
+   115
+  ],
+  "at": "02DF9B",
+  "jp": "[voice 124]マクラーレン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c109",
+  "ptrs": [
+   109,
+   118
+  ],
+  "at": "02DFA5",
+  "jp": "[voice 125]ティレル[ret]",
+  "en": ""
+ },
+ {
+  "id": "c108",
+  "ptrs": [
+   108,
+   116,
+   117
+  ],
+  "at": "02DFAD",
+  "jp": "[voice 126]ウイリアムズ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c114",
+  "ptrs": [
+   114
+  ],
+  "at": "02DFB8",
+  "jp": "[voice 127]ザウバー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c110",
+  "ptrs": [
+   110,
+   113
+  ],
+  "at": "02DFC2",
+  "jp": "[voice 128]ジョーダン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c119",
+  "ptrs": [
+   119
+  ],
+  "at": "02DFCD",
+  "jp": "アメリカ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c120",
+  "ptrs": [
+   120
+  ],
+  "at": "02DFD2",
+  "jp": "アジア[ret]",
+  "en": ""
+ },
+ {
+  "id": "c121",
+  "ptrs": [
+   121
+  ],
+  "at": "02DFD7",
+  "jp": "ヨーロッパ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c122",
+  "ptrs": [
+   122
+  ],
+  "at": "02DFDE",
+  "jp": "アフリカ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c123",
+  "ptrs": [
+   123
+  ],
+  "at": "02DFE3",
+  "jp": "ワールド[ret]",
+  "en": ""
+ },
+ {
+  "id": "c124",
+  "ptrs": [
+   124
+  ],
+  "at": "02DFE9",
+  "jp": "パラダイス[ret]",
+  "en": ""
+ },
+ {
+  "id": "c145",
+  "ptrs": [
+   145
+  ],
+  "at": "02DFF1",
+  "jp": "デイトナ・オーバル[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c146",
+  "ptrs": [
+   146
+  ],
+  "at": "02E001",
+  "jp": "グランドキャニオン[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c147",
+  "ptrs": [
+   147
+  ],
+  "at": "02E011",
+  "jp": "ニューヨークシティー[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c148",
+  "ptrs": [
+   148
+  ],
+  "at": "02E020",
+  "jp": "カリフォルニア・パーク[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c149",
+  "ptrs": [
+   149
+  ],
+  "at": "02E031",
+  "jp": "フェニックス[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c150",
+  "ptrs": [
+   150
+  ],
+  "at": "02E03C",
+  "jp": "ホンコンシティー[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c151",
+  "ptrs": [
+   151
+  ],
+  "at": "02E049",
+  "jp": "バンリノチョウジョウ1[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c152",
+  "ptrs": [
+   152
+  ],
+  "at": "02E05B",
+  "jp": "フジサーキット[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c153",
+  "ptrs": [
+   153
+  ],
+  "at": "02E068",
+  "jp": "バンリノチョウジョウ2[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c154",
+  "ptrs": [
+   154
+  ],
+  "at": "02E07A",
+  "jp": "スズカ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c155",
+  "ptrs": [
+   155
+  ],
+  "at": "02E083",
+  "jp": "モンツァ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c156",
+  "ptrs": [
+   156
+  ],
+  "at": "02E08C",
+  "jp": "エーゲカイ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c157",
+  "ptrs": [
+   157
+  ],
+  "at": "02E097",
+  "jp": "エストリル[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c158",
+  "ptrs": [
+   158
+  ],
+  "at": "02E0A1",
+  "jp": "リレハンメル・パーク[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c159",
+  "ptrs": [
+   159
+  ],
+  "at": "02E0B1",
+  "jp": "エトナカザン[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c160",
+  "ptrs": [
+   160
+  ],
+  "at": "02E0BD",
+  "jp": "サバンナ1[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c161",
+  "ptrs": [
+   161
+  ],
+  "at": "02E0C8",
+  "jp": "キャラミ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c162",
+  "ptrs": [
+   162
+  ],
+  "at": "02E0D1",
+  "jp": "サバンナ2[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c163",
+  "ptrs": [
+   163
+  ],
+  "at": "02E0DC",
+  "jp": "サハラ・デザート[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c164",
+  "ptrs": [
+   164
+  ],
+  "at": "02E0EB",
+  "jp": "キリマンジャロ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c165",
+  "ptrs": [
+   165
+  ],
+  "at": "02E0F8",
+  "jp": "ゴビ・デザート[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c166",
+  "ptrs": [
+   166
+  ],
+  "at": "02E108",
+  "jp": "サウス・ポール[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c167",
+  "ptrs": [
+   167
+  ],
+  "at": "02E115",
+  "jp": "チチュウカイ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c168",
+  "ptrs": [
+   168
+  ],
+  "at": "02E120",
+  "jp": "キラウェアカザン[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c169",
+  "ptrs": [
+   169
+  ],
+  "at": "02E12E",
+  "jp": "モナコ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c170",
+  "ptrs": [
+   170
+  ],
+  "at": "02E136",
+  "jp": "スカイ[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c171",
+  "ptrs": [
+   171
+  ],
+  "at": "02E13E",
+  "jp": "ミルキー・ウェイ1[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c172",
+  "ptrs": [
+   172
+  ],
+  "at": "02E14C",
+  "jp": "スカイ・キャッスル1[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c173",
+  "ptrs": [
+   173
+  ],
+  "at": "02E15B",
+  "jp": "ミルキー・ウェイ2[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c174",
+  "ptrs": [
+   174
+  ],
+  "at": "02E169",
+  "jp": "スカイ・キャッスル2[n]コース[ret]",
+  "en": ""
+ },
+ {
+  "id": "c125",
+  "ptrs": [
+   125
+  ],
+  "at": "02E178",
+  "jp": "ブラジルGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c126",
+  "ptrs": [
+   126
+  ],
+  "at": "02E181",
+  "jp": "アルゼンチンGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c127",
+  "ptrs": [
+   127
+  ],
+  "at": "02E18B",
+  "jp": "サンマリノGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c128",
+  "ptrs": [
+   128
+  ],
+  "at": "02E193",
+  "jp": "スペインGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c129",
+  "ptrs": [
+   129
+  ],
+  "at": "02E19B",
+  "jp": "モナコGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c130",
+  "ptrs": [
+   130
+  ],
+  "at": "02E1A1",
+  "jp": "カナダGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c131",
+  "ptrs": [
+   131
+  ],
+  "at": "02E1A8",
+  "jp": "フランスGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c132",
+  "ptrs": [
+   132
+  ],
+  "at": "02E1AF",
+  "jp": "イギリスGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c133",
+  "ptrs": [
+   133
+  ],
+  "at": "02E1B7",
+  "jp": "ドイツGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c134",
+  "ptrs": [
+   134
+  ],
+  "at": "02E1BE",
+  "jp": "ベルギーGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c135",
+  "ptrs": [
+   135
+  ],
+  "at": "02E1C7",
+  "jp": "イタリアGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c136",
+  "ptrs": [
+   136
+  ],
+  "at": "02E1CE",
+  "jp": "ポルトガルGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c137",
+  "ptrs": [
+   137
+  ],
+  "at": "02E1D8",
+  "jp": "ヨーロッパGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c138",
+  "ptrs": [
+   138
+  ],
+  "at": "02E1E1",
+  "jp": "パシフィックGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c139",
+  "ptrs": [
+   139
+  ],
+  "at": "02E1EB",
+  "jp": "ニホンGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c140",
+  "ptrs": [
+   140
+  ],
+  "at": "02E1F1",
+  "jp": "オーストラリアGP[ret]",
+  "en": ""
+ },
+ {
+  "id": "c141",
+  "ptrs": [
+   141
+  ],
+  "at": "02E1FB",
+  "jp": "アメリカ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c142",
+  "ptrs": [
+   142
+  ],
+  "at": "02E200",
+  "jp": "ミナミアフリカ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c143",
+  "ptrs": [
+   143
+  ],
+  "at": "02E208",
+  "jp": "フジサーキット[ret]",
+  "en": ""
+ },
+ {
+  "id": "c144",
+  "ptrs": [
+   144
+  ],
+  "at": "02E211",
+  "jp": "デイトナ・オーバル[ret]",
+  "en": ""
+ },
+ {
+  "id": "c175",
+  "ptrs": [
+   175
+  ],
+  "at": "02E21D",
+  "jp": "[voice 49]1[ret]",
+  "en": ""
+ },
+ {
+  "id": "c176",
+  "ptrs": [
+   176
+  ],
+  "at": "02E222",
+  "jp": "[voice 51]2[ret]",
+  "en": ""
+ },
+ {
+  "id": "c177",
+  "ptrs": [
+   177
+  ],
+  "at": "02E227",
+  "jp": "[voice 52]3[ret]",
+  "en": ""
+ },
+ {
+  "id": "c178",
+  "ptrs": [
+   178
+  ],
+  "at": "02E22C",
+  "jp": "[voice 53]4[ret]",
+  "en": ""
+ },
+ {
+  "id": "c179",
+  "ptrs": [
+   179
+  ],
+  "at": "02E231",
+  "jp": "[voice 54]5[ret]",
+  "en": ""
+ },
+ {
+  "id": "c180",
+  "ptrs": [
+   180
+  ],
+  "at": "02E236",
+  "jp": "[voice 55]6[ret]",
+  "en": ""
+ },
+ {
+  "id": "c181",
+  "ptrs": [
+   181
+  ],
+  "at": "02E23B",
+  "jp": "[voice 56]7[ret]",
+  "en": ""
+ },
+ {
+  "id": "c182",
+  "ptrs": [
+   182
+  ],
+  "at": "02E240",
+  "jp": "[voice 57]8[ret]",
+  "en": ""
+ },
+ {
+  "id": "c183",
+  "ptrs": [
+   183
+  ],
+  "at": "02E245",
+  "jp": "[voice 59]9[ret]",
+  "en": ""
+ },
+ {
+  "id": "c184",
+  "ptrs": [
+   184
+  ],
+  "at": "02E24A",
+  "jp": "[voice 60]10[ret]",
+  "en": ""
+ },
+ {
+  "id": "c185",
+  "ptrs": [
+   185
+  ],
+  "at": "02E250",
+  "jp": "[voice 62]11[ret]",
+  "en": ""
+ },
+ {
+  "id": "c186",
+  "ptrs": [
+   186
+  ],
+  "at": "02E256",
+  "jp": "[voice 64]12[ret]",
+  "en": ""
+ },
+ {
+  "id": "c187",
+  "ptrs": [
+   187
+  ],
+  "at": "02E25C",
+  "jp": "[voice 65]13[ret]",
+  "en": ""
+ },
+ {
+  "id": "c188",
+  "ptrs": [
+   188
+  ],
+  "at": "02E262",
+  "jp": "[voice 66]14[ret]",
+  "en": ""
+ },
+ {
+  "id": "c189",
+  "ptrs": [
+   189
+  ],
+  "at": "02E268",
+  "jp": "[voice 67]15[ret]",
+  "en": ""
+ },
+ {
+  "id": "c190",
+  "ptrs": [
+   190
+  ],
+  "at": "02E26E",
+  "jp": "[voice 68]サイシュウ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c191",
+  "ptrs": [
+   191
+  ],
+  "at": "02E277",
+  "jp": "[voice 112]エンジン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c192",
+  "ptrs": [
+   192
+  ],
+  "at": "02E280",
+  "jp": "[voice 119]タイヤ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c193",
+  "ptrs": [
+   193
+  ],
+  "at": "02E287",
+  "jp": "[voice 120]シャシー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c194",
+  "ptrs": [
+   194
+  ],
+  "at": "02E28F",
+  "jp": "v8スーパーエンジン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c195",
+  "ptrs": [
+   195
+  ],
+  "at": "02E29C",
+  "jp": "v10スーパーエンジン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c196",
+  "ptrs": [
+   196
+  ],
+  "at": "02E2AA",
+  "jp": "v12スーパーエンジン[ret]",
+  "en": ""
+ },
+ {
+  "id": "c197",
+  "ptrs": [
+   197
+  ],
+  "at": "02E2B8",
+  "jp": "スペシャルタイヤ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c198",
+  "ptrs": [
+   198
+  ],
+  "at": "02E2C2",
+  "jp": "スーパータイヤ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c199",
+  "ptrs": [
+   199
+  ],
+  "at": "02E2CB",
+  "jp": "ドリフトタイヤ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c200",
+  "ptrs": [
+   200
+  ],
+  "at": "02E2D4",
+  "jp": "ライトシャシー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c201",
+  "ptrs": [
+   201
+  ],
+  "at": "02E2DC",
+  "jp": "ミドルシャシー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c202",
+  "ptrs": [
+   202
+  ],
+  "at": "02E2E5",
+  "jp": "ヘビーシャシー[ret]",
+  "en": ""
+ },
+ {
+  "id": "c203",
+  "ptrs": [
+   203
+  ],
+  "at": "02E2EE",
+  "jp": "サスペンション[ret]",
+  "en": ""
+ },
+ {
+  "id": "c204",
+  "ptrs": [
+   204
+  ],
+  "at": "02E2F7",
+  "jp": "ミッション[ret]",
+  "en": ""
+ },
+ {
+  "id": "c205",
+  "ptrs": [
+   205
+  ],
+  "at": "02E2FD",
+  "jp": "スペックアップ[ret]",
+  "en": ""
+ },
+ {
+  "id": "c206",
+  "ptrs": [
+   206
+  ],
+  "at": "02E307",
+  "jp": "[voice 50]1[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c214",
+  "ptrs": [
+   214
+  ],
+  "at": "02E30A",
+  "jp": "1[ret]",
+  "en": ""
+ },
+ {
+  "id": "c207",
+  "ptrs": [
+   207
+  ],
+  "at": "02E30C",
+  "jp": "[voice 51]2[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c215",
+  "ptrs": [
+   215
+  ],
+  "at": "02E30F",
+  "jp": "2[ret]",
+  "en": ""
+ },
+ {
+  "id": "c208",
+  "ptrs": [
+   208
+  ],
+  "at": "02E311",
+  "jp": "[voice 52]3[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c216",
+  "ptrs": [
+   216
+  ],
+  "at": "02E314",
+  "jp": "3[ret]",
+  "en": ""
+ },
+ {
+  "id": "c209",
+  "ptrs": [
+   209
+  ],
+  "at": "02E316",
+  "jp": "[voice 53]4[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c217",
+  "ptrs": [
+   217
+  ],
+  "at": "02E319",
+  "jp": "4[ret]",
+  "en": ""
+ },
+ {
+  "id": "c210",
+  "ptrs": [
+   210
+  ],
+  "at": "02E31B",
+  "jp": "[voice 54]5[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c218",
+  "ptrs": [
+   218
+  ],
+  "at": "02E31E",
+  "jp": "5[ret]",
+  "en": ""
+ },
+ {
+  "id": "c211",
+  "ptrs": [
+   211
+  ],
+  "at": "02E320",
+  "jp": "[voice 55]6[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c219",
+  "ptrs": [
+   219
+  ],
+  "at": "02E323",
+  "jp": "6[ret]",
+  "en": ""
+ },
+ {
+  "id": "c212",
+  "ptrs": [
+   212
+  ],
+  "at": "02E325",
+  "jp": "[voice 56]7[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c220",
+  "ptrs": [
+   220
+  ],
+  "at": "02E328",
+  "jp": "7[ret]",
+  "en": ""
+ },
+ {
+  "id": "c213",
+  "ptrs": [
+   213
+  ],
+  "at": "02E32A",
+  "jp": "[voice 58]8[ret]",
+  "run_on": 2,
+  "en": ""
+ },
+ {
+  "id": "c221",
+  "ptrs": [
+   221
+  ],
+  "at": "02E32D",
+  "jp": "8[ret]",
+  "en": ""
+ }
+]

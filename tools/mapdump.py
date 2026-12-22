@@ -3,6 +3,7 @@
     python -X utf8 tools/mapdump.py FILE.bin.. [--at HEX] [--w 32]    print every row that holds letters or kana
 """
 import argparse
+import unicodedata
 
 
 # Block $11DA13 replaces tiles $00-$3F of the font on the course and round select screens (read off the tiles).
@@ -18,7 +19,10 @@ def tile_char(t):
     if 0x80 < t < 0xC0:  # katakana: JIS X 0201 - $20 ($BE/$BF = dakuten/handakuten)
         return bytes([t + 0x20]).decode("cp932")
     if 0xC0 < t <= 0xFF and t - 0x20 >= 0xA1:  # hiragana: JIS X 0201 + $20
-        return "".join(chr(ord(c) - 0x60) for c in __import__("unicodedata").normalize("NFKC", bytes([t - 0x20]).decode("cp932")))
+        half = bytes([t - 0x20]).decode("cp932")
+        if t < 0xC6 or t == 0xD0 or t > 0xFD:  # 。「」、・ー and the voicing marks are the same in both sets
+            return half
+        return chr(ord(unicodedata.normalize("NFKC", half)) - 0x60)
     return None
 
 

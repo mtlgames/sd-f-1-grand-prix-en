@@ -24,7 +24,7 @@ Progress: [docs/status.md](docs/status.md).
 
 | Path | What it is |
 |---|---|
-| `script/` | Every text block: original Japanese and English (not extracted yet). Translation fixes go here. |
+| `script/` | Every text block: original Japanese and English (not translated yet). Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |

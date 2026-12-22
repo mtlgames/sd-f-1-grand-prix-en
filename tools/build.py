@@ -1,10 +1,11 @@
-"""build.py: check the dump, take it apart, put it back together as build/sd-f1-gp_en.sfc.
+"""build.py: check the dump, take it apart, put it back together with the text of script/ as build/sd-f1-gp_en.sfc.
 
-No edits exist yet, so the output is the original ROM (tests/test_identity.py)."""
+A line without English keeps its Japanese; with no English at all the output is the original ROM (tests/test_extract.py)."""
 from pathlib import Path
 
 import check_rom
 import repack
+import textfmt
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "SD F-1 Grand Prix (Japan).sfc"
@@ -13,7 +14,9 @@ OUT = ROOT / "build" / "sd-f1-gp_en.sfc"
 
 def build():
     rom = ROM.read_bytes()
-    return repack.repack(rom, repack.unpack(rom))
+    parts = repack.unpack(rom)
+    textfmt.insert(parts, textfmt.load())
+    return repack.repack(rom, parts)
 
 
 if __name__ == "__main__":

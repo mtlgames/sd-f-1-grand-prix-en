@@ -10,3 +10,6 @@ One line each: the skill file it belongs in, then the fact.
 - `references/pipeline.md` Identity: an LZ packer may forbid overlapping copies (runs then double 2, 4, 8) and write a too-dear short match as that many literals, skipping past them; that looks like lazy matching but isn't. List the spots where the original wrote a literal although a copy existed.
 - `tools/hooks` tests: pytest puts a bytes parameter in the test name and Windows refuses names over 32767 characters; use `ids=len`.
 - `references/pipeline.md` Recon: padding can be the bank's own number (01 in bank 1, 07 in bank 7), not 00/FF; look for long runs of any byte.
+- `references/pipeline.md` Extract: `rom[x:][:2]` copies the rest of the ROM (2 MB) on every read; inside a loop over pointers it turned a 1-second extraction into minutes. Slice `rom[x:x+2]`.
+- `references/pipeline.md` Extract: never `assert a == b` on whole ROMs or blocks in pytest: on a mismatch it spends minutes describing the difference. Compare a list of differing offsets.
+- `references/pipeline.md` Extract: a round trip also passes with wrong letters (two table entries swapped or overwriting each other): read a sample of every file by eye.

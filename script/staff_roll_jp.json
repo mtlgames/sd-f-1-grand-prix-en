@@ -1,0 +1,300 @@
+[
+ {
+  "id": "s024D79",
+  "at": "024D79",
+  "head": "",
+  "jp": "     SD F-1 プロジェクト チーム  [n][n][n]   プロジェクト リーダー   ",
+  "above": [
+   "[attr 0 8]24",
+   null,
+   null,
+   "17"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s024DD4",
+  "at": "024DD4",
+  "head": "",
+  "jp": "[hira][attr 0 4]              ほそかわ てつろう",
+  "above": [
+   null
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s024DF4",
+  "at": "024DF4",
+  "head": "",
+  "jp": "   キャラクター デザイン   ",
+  "above": [
+   "[attr 0 8]17"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s024E1B",
+  "at": "024E1B",
+  "head": "",
+  "jp": "[attr 0 4][ofs 32 32]                  [18][19][n][ofs 32 32]             なかむら [1A][1B] ひとし  [n][ofs 32 32]                  [1C][1D]",
+  "above": [
+   null,
+   null,
+   null
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s024E6C",
+  "at": "024E6C",
+  "head": "",
+  "jp": "   マップ デザイン  ",
+  "above": [
+   "[attr 0 8]13"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s024E8B",
+  "at": "024E8B",
+  "head": "",
+  "jp": "[hira]               もとの ひでひこ ",
+  "above": [
+   "[attr 0 4]24"
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s024EC5",
+  "at": "024EC5",
+  "head": "",
+  "jp": "   デザイン  ",
+  "above": [
+   "[attr 0 8]9"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s024EDC",
+  "at": "024EDC",
+  "head": "",
+  "jp": "[hira]                すが しょうこ[n][hira]               くぼた えりこ [n][hira]               たなか りか[n][hira]              なかはら ともあき[n][hira]               やすだ げんきか?[n][hira]                おおかわら[n][hira]                ひき よっちゃん[n][hira]               まつい たくみ[n][hira]                やまもとや",
+  "above": [
+   "[attr 0 4]23",
+   "23",
+   null,
+   null,
+   "24",
+   null,
+   null,
+   null,
+   null
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s025018",
+  "at": "025018",
+  "head": "",
+  "jp": "   システム/レースプログラマー ",
+  "above": [
+   "[attr 0 8]18"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s025041",
+  "at": "025041",
+  "head": "",
+  "jp": "[hira]               かねだ ゆきお",
+  "above": [
+   "[attr 0 4]22"
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s025077",
+  "at": "025077",
+  "head": "",
+  "jp": "   サブ プログラマー",
+  "above": [
+   "[attr 0 8]12"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s025094",
+  "at": "025094",
+  "head": "",
+  "jp": "[hira]               かわぐち     [n]                \"RX-R\"[n][hira]                   まさあき[n][hira]                えじ えむえむに",
+  "above": [
+   "[attr 0 4]23",
+   null,
+   null,
+   "24"
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s025134",
+  "at": "025134",
+  "head": "",
+  "jp": "   サウンド",
+  "above": [
+   "[attr 0 8]7"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s025147",
+  "at": "025147",
+  "head": "",
+  "jp": "[hira][attr 0 4]              いたむら なおき[n][hira]                  ぴ",
+  "above": [
+   null,
+   "19"
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s025191",
+  "at": "025191",
+  "head": "",
+  "jp": "   サウンド プログラマー",
+  "above": [
+   "[attr 0 8]11"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s0251AF",
+  "at": "0251AF",
+  "head": "",
+  "jp": "[hira][attr 0 4]                 ひら[n][hira]                 でぃぶ",
+  "above": [
+   null,
+   "20"
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s0251F8",
+  "at": "0251F8",
+  "head": "",
+  "jp": "   パブリシティ",
+  "above": [
+   "[attr 0 8]5"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s02520B",
+  "at": "02520B",
+  "head": "",
+  "jp": "[hira][attr 0 4]               さとう ゆきひこ[n][hira]               しおみ かずお",
+  "above": [
+   null,
+   "21"
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s02525B",
+  "at": "02525B",
+  "head": "",
+  "jp": "   パッケージ デザイナー",
+  "above": [
+   "[attr 0 8]11"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s025279",
+  "at": "025279",
+  "head": "",
+  "jp": "[hira]               こばら まさあき[n][hira]                (DIC Co.,Ltd.)",
+  "above": [
+   "[attr 0 4]17",
+   null
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s0252CD",
+  "at": "0252CD",
+  "head": "",
+  "jp": "   スペシャル サンクス",
+  "above": [
+   "[attr 0 8]13"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s0252EC",
+  "at": "0252EC",
+  "head": "",
+  "jp": "              フジ テレビジョン",
+  "above": [
+   "[attr 0 4]23"
+  ],
+  "tail": "[n][n][n]",
+  "en": ""
+ },
+ {
+  "id": "s025321",
+  "at": "025321",
+  "head": "",
+  "jp": "   プロデュース",
+  "above": [
+   "[attr 0 8]9"
+  ],
+  "tail": "[n]",
+  "en": ""
+ },
+ {
+  "id": "s025338",
+  "at": "025338",
+  "head": "",
+  "jp": "[hira]              ふるかわ  こうじ[n][n][n][n][n][n][n][n][n][n][n][n][n][n] (C)1995  VIDEO SYSTEM Co.,Ltd.",
+  "above": [
+   "[attr 0 4]23",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "0"
+  ],
+  "tail": "[n][n][n][n][n][n][n][n][n][n][stop]",
+  "en": ""
+ }
+]

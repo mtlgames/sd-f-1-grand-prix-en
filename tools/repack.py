@@ -24,7 +24,7 @@ def split_table(rom, table, count, start, end):
     bank = table & ~0xFFFF
     ids = {}
     for i in range(count):
-        ids.setdefault(bank | int.from_bytes(rom[table + 2 * i :][:2], "little"), []).append(i)
+        ids.setdefault(bank | int.from_bytes(rom[table + 2 * i : table + 2 * i + 2], "little"), []).append(i)
     cuts = sorted(ids)
     assert cuts[0] == start and cuts[-1] < end, f"table {table:06X}: a pointer leaves the text range"
     return [(ids[a], rom[a:b]) for a, b in zip(cuts, cuts[1:] + [end])]
@@ -47,6 +47,8 @@ def repack(rom, parts):
     for at, (end, data) in parts["blocks"].items():
         # shortcut: a block must fit its old slot, move it and its callers when an English picture packs larger
         _put(out, at, end, lz.compress(data), "LZ block")
+    for at, (end, data) in parts.get("texts", {}).items():  # text without a pointer table (textfmt.insert)
+        _put(out, at, end, data, "text")
     for name, entries in parts["tables"].items():
         table, count, start, end = TABLES[name]
         pointers, text = {}, b""

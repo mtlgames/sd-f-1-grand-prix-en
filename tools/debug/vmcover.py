@@ -11,7 +11,8 @@ BANK, TABLE, COUNT, START, END = 0x20000, 0xA800, 352, 0xAAC0, 0xE32F
 # Called by op 08, no priority byte, ended by op 09 (or by 01, which stops the caller too): names and numbers from
 # $DED8 on, plus these comments.
 DEAD = ((0xB15C, 0xB1B8), (0xBCA1, 0xBCC2))  # whole scripts no pointer reaches (11th-14th place, "ｱｼﾀﾉ ｹｯｼｮｳｶﾞ ﾀﾉｼﾐﾃﾞｽ")
-FRAGMENTS = {0xB4BF, 0xB4D2,0xB7A3, 0xB7E1, 0xB82D, 0xB867, 0xB8A1, 0xB4E2, 0xB4FB, 0xB633, 0xB655, 0xB66A, 0xB691}
+# $BFAD/$C024 (317/319) are the second halves of 316/318: started as scripts they would read priority 10, `01 00` and stop.
+FRAGMENTS = {0xB4BF, 0xB4D2,0xB7A3, 0xB7E1, 0xB82D, 0xB867, 0xB8A1, 0xB4E2, 0xB4FB, 0xB633, 0xB655, 0xB66A, 0xB691, 0xBFAD, 0xC024}
 OPLEN = {0: 1, 1: 2,2: 2, 3: 3, 4: 1, 5: 2, 6: 3, 7: 1, 8: 3, 9: 1, 10: 3}
 
 
@@ -20,7 +21,8 @@ def is_fragment(p):
 
 
 def pointers(rom):
-    return [int.from_bytes(rom[BANK + TABLE + 2 * i :][:2], "little") for i in range(COUNT)]
+    table = rom[BANK + TABLE : BANK + TABLE + 2 * COUNT]
+    return [int.from_bytes(table[2 * i : 2 * i + 2], "little") for i in range(COUNT)]
 
 
 def script(rom, p):

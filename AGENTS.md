@@ -16,7 +16,7 @@ Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester
 
 ## Paths
 - Original ROM: `rom/SD F-1 Grand Prix (Japan).sfc` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/mesen/` (MesenCE qa-3; gitignored; URL in its `SOURCE.txt`; key map in `tools/emu-config/`, copied to `tools/mesen/settings.json`). Assembler: `tools/asar/` (1.91). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/*.json` (`jp` and `en`; the build takes `en`, or `jp` where it is empty). Encodings, codes and field names: head of `tools/textfmt.py` (no `tbl/`). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

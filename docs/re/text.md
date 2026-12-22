@@ -58,7 +58,11 @@ Offsets are ROM file offsets; `$C2:xxxx` = file `0x02xxxx` (see `memory-map.md`)
   125 Grand Prix, 145 courses, 226, 237 and 248 whole remarks, 175, 206 and 214 numbers, 191 shop parts. `tools/debug/textview.py --v0 n --v1 n` picks entry n.
 - **To see a script on screen:** `python -X utf8 tools/debug/textview.py ROM --ids 300-310 --sheet`.
 - Dead scripts nothing points to: `$B15C-$B1B7` (11th-14th place), `$BCA1-$BCC1`.
-- Two pointer pairs share bytes: scripts 65/66 (`$B4BF`) end with `01 06`, which are also the first two bytes of scripts 67/68
+- Scripts share bytes: a pointer can land inside another script. Names with a voice sample (69-82, 206-213) end in the same name
+  without it; 317 and 319 are the second halves of 316 and 318 (no priority byte: started as scripts they would read priority 10, `01 00` = stop; who
+  uses them is not checked).
+  `run_on` in `script/commentary.json` marks all 25; `textfmt.insert` keeps the sharing only while the bytes still match.
+- Two pointer pairs share bytes across an end: scripts 65/66 (`$B4BF`) end with `01 06`, which are also the first two bytes of scripts 67/68
   (`$B4C3`: priority 1, then op 06). So 65/66 really go on to script 6; give each its own copy when text moves.
 
 ### B. Screen-text builder - verified (disassembly, all four streams walk to their end code)

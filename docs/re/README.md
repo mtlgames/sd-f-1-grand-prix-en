@@ -1,7 +1,6 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Mark every finding with how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
@@ -12,4 +11,11 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `text.md` | font and encoding, the seven kinds of text, commentary VM opcodes, control codes, pointer tables, text ranges | verified, bar the notes marked guess |
+| `compression.md` | the LZ format, where its blocks and callers are | verified |
+| `memory-map.md` | SA-1 mapping, free ROM and WRAM | map verified, free WRAM a guess |
+| `graphics.md` | every Japanese label drawn as tiles, and which block feeds which screen | survey done; rows marked "sweep" not seen on screen yet |
+
+Tools: `tools/lz.py` (decompress, scan), `tools/mapdump.py` (tilemap as text), `tools/debug/vmcover.py` (commentary scripts),
+`tools/debug/textreads.lua` (who reads which text), `tools/debug/lzlog.lua` + `lzsum.py` (block to screen).
+`tests/test_re.py` re-checks the main claims against the ROM.

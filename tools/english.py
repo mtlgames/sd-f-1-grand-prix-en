@@ -85,14 +85,14 @@ def challenge_cells(e):
     return len(textfmt.challenge_bytes(e["jp"])) // 2 - 1
 
 
-def centred(e):
-    """Lines of a roll in the middle of the 32 columns, unless the translator placed them."""
+def centred(e, first=0):
+    """Lines of a roll, from line `first` on, in the middle of the 32 columns, unless the translator placed them."""
     def place(line):
         cells = len(textfmt._letters(line))
         if cells > 32:
             raise ValueError(f"{cells} letters, the screen has 32")
         return line if line.startswith(" ") else " " * ((32 - cells) // 2) + line
-    return "[n]".join(place(s) if s else s for s in e["en"].split("[n]"))
+    return "[n]".join(place(s) if s and i >= first else s for i, s in enumerate(e["en"].split("[n]")))
 
 
 def text(rom, files):
@@ -154,7 +154,7 @@ def text(rom, files):
     rolls = {"StaffJp": b"".join(b for _, b in each("staff_roll_jp", lambda e: textfmt.roll_bytes(e, centred(e)))),
              "StaffEn": b"".join(b for _, b in each("staff_roll_en", lambda e: textfmt.roll_bytes(e, e["jp"]))),
              "EndingRows": rows,
-             "Epilogue": b"".join(b for _, b in each("epilogue", lambda e: textfmt.roll_bytes(e, centred(e))))}
+             "Epilogue": b"".join(b for _, b in each("epilogue", lambda e: textfmt.roll_bytes(e, centred(e, textfmt.SPOKEN))))}
     places, at = {}, ROLLS
     for name, data in rolls.items():
         put(out, at, ROLLS_END, data, f"rolls ({name})")

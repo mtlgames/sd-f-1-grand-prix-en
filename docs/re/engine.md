@@ -20,7 +20,7 @@ Tests: `tests/test_engine.py` (what may change in the first 2 MB, moved blocks, 
 |---|---|---|
 | `$C27DDE` `7DE3` `7E67` `7E73` `7EAC` `7EBF` `7F5A` `7F86` `7F9B` `803E` `8047` `8081` | bank `$C2` -> `$E0`, table at `$E00000` | commentary moved, room for 64 KB |
 | `$C27FCB` -> `DrawLetter` | variable-width letter into a two-tile buffer (`$7F:6332`, kana tiles nobody copies), 1-2 tiles sent a frame | 14 cells hold about 26 letters |
-| `$C27F74`, `$C27F79` | new line at pixel 128 instead of cell 14 | task variable `$2A` counts pixels now |
+| `$C27F74`, `$C27F79` | new line at pixel 128 instead of cell 14; clears only from pixel 130 | task variable `$2A` counts pixels now; 129 is "line 1 exactly full" (128 and the gap after the last letter), where a new line must not clear the box |
 | `$C280DA` -> `ClearBox` | clears a line a frame (was a cell) | 16 cells a line |
 | `$C11324` | x of the box's 8th sprite 208 -> 224 | it lay on top of the 7th: the race box is 128 pixels wide now; the podium's has 7 sprites, 112 pixels |
 | `$C25D0A` -> `EndingSheet` | sends the speaker's sheet of 58 tiles to VRAM `$0800` with the map rows | last staff roll: 4 lines of 104 pixels each for a win and for no win |
@@ -36,5 +36,6 @@ Tests: `tests/test_engine.py` (what may change in the first 2 MB, moved blocks, 
 - A `[var i base]` line is measured with the longest name of its table. A name on a line of its own is the safe layout.
 - `endings.json`: 8 lines, no indents, no name: 4 for the driver who won, 4 for one who did not. The name comes from `driver_names_short`.
 - `epilogue`, `staff_roll_jp`: lines are centred, unless they start with a space. The number of lines is fixed.
+- The first three lines with text of `epilogue` are spoken in a strip at the end of the World round (`end_world`): 23 cells, not centred.
 - `maps.json`: starts at the cell of the Japanese; `driver_file` names come from `driver_names.json`, their `en` is not read.
 - Kana can no longer be shown: a line without English shows its id (`tools/marker.py`).

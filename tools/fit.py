@@ -8,6 +8,7 @@ else cells of the game's 8x8 font. --tsv writes the table for the skill's boxes.
 import argparse
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import textfmt
@@ -32,10 +33,16 @@ def group(name, e):
     if name == "maps":
         block, row = e["blocks"][0], e["row"]
         return {"14373E": "mode_vs_type" if e["col"] != 4 else "mode_vs_help" if row == 150 else "mode_help", "106C0F": "class_result",
-                "11EC23": "which_mode", "11ECA1": "which_mode", "11F25D": "field_name", "1127F7": "driver_file",
+                "11EC23": "which_mode" if e["col"] == 8 else "which_mode_option",
+                "11ECA1": "which_mode" if e["col"] == 8 else "which_mode_option", "11F25D": "field_name", "1127F7": "driver_file",
                 "112A1B": "driver_file"}.get(block) or ("round_area" if e["col"] == 4 else "round_course")
     return {"driver_names": "driver_full", "driver_names_short": "driver_short", "gp_names": "gp_name", "endings": "ending",
             "epilogue": "epilogue", "staff_roll_jp": "staff_roll"}[name]
+
+
+def line_group(g, i):
+    """The box of line i: the epilogue starts in another one."""
+    return "epilogue_spoken" if g == "epilogue" and i < textfmt.SPOKEN else g
 
 
 def boxes():
@@ -116,13 +123,23 @@ def check(files):
             except ValueError as err:
                 bad.append((e["id"], str(err)))
                 continue
-            wide = {(w, s) for w, s in lines if w > limit}
+            wide = {(w, s) for i, (w, s) in enumerate(lines) if w > limits[line_group(g, i)][1]}
             if any("[var" in e["en"] for _ in wide):  # one line with each name of a table: the widest says it all
                 wide = {max(wide)}
             bad += [(e["id"], f"{w} > {limit} {'px' if wrap == 'px' else 'cells'}: {s}") for w, s in sorted(wide)]
             if name != "commentary" and len(lines) > LINES.get(g, e["jp"].count("[n]") + 1):
                 bad.append((e["id"], f"{len(lines)} lines"))
     return bad
+
+
+HALF = {unicodedata.normalize("NFKC", chr(c)): chr(c) for c in range(0xFF61, 0xFF9E)}
+
+
+def one_cell(text):
+    """Kana as half-width katakana without voicing marks: boxes.py counts full-width letters as two cells, but this game's
+    kana take one, like its Latin letters, and the marks sit in the row above."""
+    text = "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in text)
+    return "".join(HALF.get(c, c) for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c))
 
 
 def tsv(files):
@@ -132,8 +149,13 @@ def tsv(files):
         for e in entries:
             if e.get("keep"):
                 continue
-            jp, en = ("\\n".join(s.rstrip() for s in plain(re.sub(r"\[(n|wait \d+|clear)\]", "\n", e[k])).split("\n")) for k in ("jp", "en"))
-            rows.append(f"{e['id']}\t{group(name, e)}\t{jp}\t{en}")
+            g = group(name, e)
+            jp, en = ([s.rstrip() for s in plain(re.sub(r"\[(n|wait \d+|clear)\]", "\n", e[k])).split("\n")] for k in ("jp", "en"))
+            if name in ("epilogue", "staff_roll_jp"):  # spaces in front only place a line, and the build centres the English
+                jp = [s.lstrip() for s in jp]
+            cut = textfmt.SPOKEN if g == "epilogue" else 0
+            for i, part in enumerate((slice(cut, None), slice(0, cut))[: 2 if cut else 1]):
+                rows.append("\t".join((e["id"] + "#2" * i, line_group(g, part.start), one_cell("\\n".join(jp[part])), "\\n".join(en[part]))))
     return "\n".join(rows) + "\n"
 
 

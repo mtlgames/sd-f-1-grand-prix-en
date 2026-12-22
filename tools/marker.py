@@ -11,6 +11,8 @@ import thinfont
 FILL = " The quick brown fox jumps over the lazy dog and runs on"
 NAMES = ("driver_names", "driver_names_short")  # always real: 14 full and 14 short names have to share 128 tiles
 
+TORTURE = ("c020", "c231")  # these show the whole font in the marker build: podium box, race box
+
 
 def filler(tag, limit, wrap):
     size = thinfont.width if wrap == "px" else len
@@ -19,7 +21,27 @@ def filler(tag, limit, wrap):
         if size(text + ch) > limit:
             break
         text += ch
-    return text.rstrip()
+    return pad(text.rstrip(), limit) if wrap == "px" else text.rstrip()
+
+
+def pad(text, limit):
+    """Up to the last pixel of the box: thin glyphs of 4, 3, 2 and 1 pixels."""
+    for ch in "=-)!!":
+        if thinfont.width(text + ch) <= limit:
+            text += ch
+    return text
+
+
+def torture(e, tag, limit):
+    """Every glyph of the font, double spaces too, in lines as wide as the box."""
+    lines = [tag + "  "]
+    for ch in sorted(thinfont.GLYPHS):
+        if thinfont.width(lines[-1] + ch) > limit:
+            lines[-1] = pad(lines[-1], limit)
+            lines.append("")
+        lines[-1] += ch
+    pages = ["[n]".join(lines[i:i + 2]) + "[wait 60]" for i in range(0, len(lines), 2)]
+    return "[clear]".join(pages) + re.search(r"\[(ret|end|goto \d+)\]$", e["jp"])[0]
 
 
 def commentary(e, tag, limit):
@@ -57,7 +79,7 @@ def fill(files, everything=False):
             short = {"endings": "en", "maps": "m", "epilogue": "ep", "staff_roll_jp": "s"}  # the others have short ids
             tag = f"{short[name]}{n:02d}" if name in short else e["id"]
             if name == "commentary":
-                e["en"] = commentary(e, tag, limit)
+                e["en"] = (torture if everything and tag in TORTURE else commentary)(e, tag, limit)
             elif name == "notices":  # one marker for each line that has kana; the codes around it stay
                 lines = re.split(r"(\[n\])", e["jp"])
                 for i, line in enumerate(lines):
@@ -68,5 +90,5 @@ def fill(files, everything=False):
             else:
                 count = fit.LINES.get(g, e["jp"].count("[n]") + 1)
                 blank = [not fit.plain(s).strip() for s in e["jp"].split("[n]")] if name in ("epilogue", "staff_roll_jp") else [False] * count
-                e["en"] = "[n]".join("" if b else filler(f"{tag}.{i}" if count > 1 else tag, limit, wrap)
+                e["en"] = "[n]".join("" if b else filler(f"{tag}.{i}" if count > 1 else tag, limits[fit.line_group(g, i)][1], wrap)
                                      for i, b in zip(range(count), blank))

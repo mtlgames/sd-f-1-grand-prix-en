@@ -21,7 +21,7 @@ import vmcover  # noqa: E402
 from pool import run_cmd, run_pool  # noqa: E402
 
 SCRIPTS = Path(SKILL) / "scripts"
-BLOCK = 24  # ids a run
+BLOCKS = {"a": 9, "b": 24}  # ids a run; the podium goes on to DATA FILES by itself after about 13
 
 
 def parse_ids(s):
@@ -58,7 +58,7 @@ def main():
     ids = a.ids or [i for i, p in enumerate(ptrs) if i > 1 and not vmcover.is_fragment(p)]
     silent = {i for i in ids if not has_text(vmcover.script(jp, ptrs[i]))}
     podium, race = [i for i in ids if i < 69], [i for i in ids if i >= 69]  # two boxes: 112 pixels at the left, 128
-    blocks = {f"{s}{n // BLOCK:02d}": part[n:n + BLOCK] for s, part in (("a", podium), ("b", race)) for n in range(0, len(part), BLOCK)}
+    blocks = {f"{s}{n // BLOCKS[s]:02d}": part[n:n + BLOCKS[s]] for s, part in (("a", podium), ("b", race)) for n in range(0, len(part), BLOCKS[s])}
 
     def run(name):
         d = a.out / name

@@ -98,6 +98,7 @@ def test_moved_blocks_never_cross_a_bank(rom):
     ("c263", "Oh, a very long remark about [var 0 69][goto 1]", "px"),
     ("g00", "'95 Great Britain and Ireland GP", "px"),
     ("m11EE73_005_13", "A course with a long name", "cells"),
+    ("s028C1F", "This is too long for the strip", "cells"),  # fits the epilogue's later lines
     ("s025D54", "[n]".join("123456789"), "9 lines")])
 def test_text_that_does_not_fit_is_reported(files, i, text, why):
     assert not fit.check(files)
@@ -118,6 +119,16 @@ def test_too_many_driver_name_tiles_are_refused(files):
         e["en"] = chr(65 + n) * 6 + chr(97 + n) * 9
     with pytest.raises(ValueError, match="128"):
         english.names(f, bytearray(2 + 32 * 256))
+
+
+def test_the_marker_build_shows_every_glyph_in_both_boxes(files):
+    for i in marker.TORTURE:
+        assert set(fit.plain(entry(files, i)["en"])) == set(thinfont.GLYPHS)
+
+
+def test_every_box_is_measured():
+    rows = [s.split("\t") for s in fit.BOXES.read_text(encoding="utf-8").splitlines() if s and not s.startswith("#")]
+    assert not [r[0] for r in rows if not r[4].startswith("measured")]
 
 
 def test_every_marker_shows_its_id(files):

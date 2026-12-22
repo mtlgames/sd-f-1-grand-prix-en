@@ -28,7 +28,7 @@ org $C2803E : LDA.l $E00001,x
 org $C28047 : LDA.l $E00002,x
 org $C28081 : LDA.l $E00001,x
 
-org $C27F74 : CMP.w #$0080      ; op 04, new line: from line 1 to line 2...
+org $C27F74 : CMP.w #$0082    ; op 04, new line: from line 1 (129 = exactly full, with the gap after the last letter) to line 2...
 org $C27F79 : LDA.w #$0080      ; ...or, already there, clear
 org $C27FCB : JMP DrawLetter
 org $C280DA : JMP ClearBox
@@ -84,7 +84,7 @@ endwhile
     PLA
     CLC : ADC.b $04             ; does the letter reach into the next cell?
     LDY.w #$0020
-    CMP.w #$0009 : BCC +
+    CMP.w #$000A : BCC +        ; the gap alone does not count: after a full line 2 there is no next cell
     LDY.w #$0040
 +   PHY                         ; size
     PEA $0001

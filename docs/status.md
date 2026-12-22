@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (phase 4, extract, done 2026-12-23).
+- **Phase:** 6. Translate, not started (phase 5, engine spike and marker build, done 2026-12-23).
 - **Done:**
   - Phase 0: `rom.sha1`, instructions, decisions D1-D9, glossary rulings, `tools/check.py` + pre-commit hook, MesenCE qa-3 and asar 1.91.
   - Phase 1: `docs/re/` (start at its README) has the encoding, the commentary VM, all text ranges and pointer tables, the LZ format, the
@@ -14,19 +14,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 4: `tools/textfmt.py` moves all text (kinds A-F of `docs/re/text.md`) between the ROM and `script/*.json`: 553 entries in 10 files, field
     names at its head. `tools/build.py` takes `en`, else `jp`; without English the ROM is byte-identical. `tests/test_extract.py` wipes every
     text range first, and searches the rest of the ROM and all blocks for second copies of the known words (5+ kana; none found).
-- **Next (phase 5):** font/VWF decision, marker build, a measured box for every text group (skill's `references/pipeline.md` §Marker, §Width gate).
-  - `en` works in every file already, in the original 8x8 font. The limits are the slots: a table, roll or LZ block that grows stops the build
-    with the bytes over. Even one English name can make an LZ block 2 bytes too long, so moving blocks and text to free ROM comes first.
-  - Most of commentary's bank is full (0xE9 bytes free). Shared ends (`run_on`, 25 scripts) become copies once the script after them has English.
-  - In the rolls every line keeps the row above it (`above`), and English must keep the number of lines; phase 5 may loosen that.
-  - `maps.json` puts English on the Japanese start cell and refuses to overwrite anything else on that row.
-  - `"keep": true` = already English (English staff roll, region warning, debug menus). No `max` or `box` fields yet: they come with the width gate.
+  - Phase 5: `docs/re/engine.md` (font decision, hooks, limits for the text), `docs/boxes.tsv` (24 measured boxes, shots in `work/qa/shots/`), `tools/marker.py`, `tools/fit.py`.
+    The marker build ran through all 81 scenes and shows its ids in all 24 boxes; `c020` and `c231` show the whole font. All 181
+    commentary scripts the viewer can start were watched to their end in it (`textview.py`). Three lines of the
+    challengers before the World round were missing from the script and are in `script/challenge.json` now: 556 entries in 11 files.
+- **Next (phase 6):** translate `script/*.json`. First the skill's `references/translation.md`: glossary, batches, `tools/batches.py` (not written yet).
+  - Limits: `docs/boxes.tsv`; rules for `[n]`, `[wait]`, `[var]`: end of `docs/re/engine.md`. `tools/build.py` and `tools/check.py` refuse a misfit.
+  - Fragments first (names, numbers: commentary without `priority`): lines with `[var i base]` are measured with the longest one.
+  - Driver names are filled in (28 entries). 14 full and 14 short names share 128 tiles, so a longer spelling can stop the build.
+  - `"keep": true` = already English (English staff roll, region warning, debug menus). `round_area` has room for 6 letters only.
+  - A line without `en` shows its id in `build/sd-f1-gp_en.sfc`, so screens there are not all English until phase 6 is done.
   - `dump` never touches an existing file. To re-extract, delete that file in `script/` first, which loses its English.
 - **Working with scenes:**
   - **B** confirms (A does not). A new scene's flag proves only which menu is open: look at its shot. `tests/test_debug.py` fails when two shots are the same.
-  - `--var DRIVER=n` (0-13) or `--var CLASS=n` overrides a scene's setup: the 14 driver lines of `end_staff` and the podium winners.
+  - `--var DRIVER=n` (0-13) or `--var CLASS=n` overrides a scene's setup. `end_staff` shows all 14 drivers' thanks in one run (420 frames each).
 - **For later phases:**
-  - The commentary box is 2 lines of 14 letters: plan a VWF (phase 5). It draws one 8x8 tile per letter into VRAM, so there is room for one.
   - The names are puns on 1994 F1 drivers (Mika Hakkinen as the dog ミカ・バウワー, and so on). No official English names found. A fan page
     (p7uen.neocities.org, 2023-08-30) has rough spellings only; the SuFami Thoughts comic translations are on web.archive.org and could not be fetched.
     Commentators 今宮 and 三宅 are the real Jun Imamiya and Masaharu Miyake.

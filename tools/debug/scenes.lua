@@ -113,7 +113,7 @@ local S = {
   end_world = { go = 0xA009, set = standings(crash { class = 4 }, 0), menu = 0xC834, mash = "b", stop = 0xC834 },
   end_paradise = { go = 0xA021, set = standings(crash { class = 5 }, 0), menu = 0xC838, mash = "b", stop = 0xC838 },
   end_note = { go = 0xB3F7, set = crash { class = 5 }, menu = 0xC83A },
-  end_staff = { go = 0xB431, set = crash { class = 5 }, menu = 0xC83C },  -- staff roll in English, then the player's driver's thanks (DRIVER=n: 14 of them)
+  end_staff = { go = 0xB431, set = standings(crash { class = 5 }, 0), menu = 0xC83C },  -- staff roll in English; the 14 drivers' thanks, 420 frames each, the player's last
 }
 -- file load, copy and erase, with a file to show: save in slot 1 first, then back to the file menu, n rows down
 for i, n in ipairs { "load", "copy", "erase" } do

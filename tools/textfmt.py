@@ -172,6 +172,7 @@ def commentary_bytes(e, text):
 
 
 # ---- B: staff rolls and endings ----
+SPOKEN = 6  # the epilogue's lines before this one are spoken in a strip at the end of the World round (scene end_world)
 ROLL = Bytecode({0: ("n", 0), 2: ("end", 0), 3: ("task", 4), 4: ("attr", 2), 5: ("stop", 0)}, 1)
 ROLLS = {"staff_roll_jp": (0x024D79, 0x0253A6), "staff_roll_en": (0x025633, 0x025B0B), "endings": (0x025D54, 0x02716B),
          "epilogue": (0x028C1F, 0x028D38)}

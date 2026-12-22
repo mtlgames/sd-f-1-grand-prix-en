@@ -1,24 +1,26 @@
 # group	wrap	line_max	shot	note
 # px = pixels of the narrow font (tools/thin_font.txt, checked by tools/fit.py); others = cells of the 8x8 font
-comm_race	px	128	work/qa/shots/box_comm_race.png	guess
-comm_podium	px	112	work/qa/shots/box_comm_podium.png	guess
-driver_full	px	96	work/qa/shots/box_driver_full.png	guess
-driver_file	px	96	work/qa/shots/box_driver_file.png	guess
-driver_short	px	40	work/qa/shots/box_driver_short.png	guess
-gp_name	px	96	work/qa/shots/box_gp_name.png	guess
-challenge_0	px	64	work/qa/shots/box_challenge_0.png	guess
-challenge_1	px	120	work/qa/shots/box_challenge_1.png	guess
-challenge_2	px	152	work/qa/shots/box_challenge_2.png	guess
-ending	px	104	work/qa/shots/box_ending.png	guess
-epilogue	stored	30	work/qa/shots/box_epilogue.png	guess
-staff_roll	stored	30	work/qa/shots/box_staff_roll.png	guess
-backup_error	stored	24	work/qa/shots/box_backup_error.png	guess
-sample_notice	stored	24	work/qa/shots/box_sample_notice.png	guess
-mode_help	stored	24	work/qa/shots/box_mode_help.png	guess
-mode_vs_help	none	24	work/qa/shots/box_mode_vs_help.png	guess
-mode_vs_type	none	7	work/qa/shots/box_mode_vs_type.png	guess
-class_result	stored	18	work/qa/shots/box_class_result.png	guess
-which_mode	none	20	work/qa/shots/box_which_mode.png	guess
-round_area	none	8	work/qa/shots/box_round_area.png	guess
-round_course	none	15	work/qa/shots/box_round_course.png	guess
-field_name	none	15	work/qa/shots/box_field_name.png	guess
+comm_race	px	128	work/qa/shots/box_comm_race.png	measured: 2 lines, 8 sprites; every glyph and an exactly full line shown
+comm_podium	px	108	work/qa/shots/box_comm_podium.png	measured: 2 lines, 7 sprites (112 px, as in the shot, touch "5TH" of the result list)
+driver_full	px	96	work/qa/shots/box_driver_full.png	measured: 12 tiles; licence card bar is 105 px, ranking has room
+driver_file	px	96	work/qa/shots/box_driver_file.png	measured: grey bar over 1P/2P, 97 px
+driver_short	px	40	work/qa/shots/box_driver_short.png	measured: podium result list, up to the winner's frame
+gp_name	px	96	work/qa/shots/box_gp_name.png	measured: 12 sprite tiles in a frame of 110 px
+challenge_0	px	64	work/qa/shots/box_challenge_0.png	measured: 8 sprite tiles
+challenge_1	px	120	work/qa/shots/box_challenge_1.png	measured: 15 sprite tiles
+challenge_2	px	152	work/qa/shots/box_challenge_2.png	measured: 19 sprite tiles
+ending	px	100	work/qa/shots/box_ending.png	measured: at 104 the text touches the trophy
+epilogue_spoken	none	23	work/qa/shots/box_epilogue_spoken.png	measured: first 3 lines, strip at the end of the World round, from column 7 to the screen's edge
+epilogue	stored	30	work/qa/shots/box_epilogue.png	measured: 1 cell free at each side of the screen
+staff_roll	stored	30	work/qa/shots/box_staff_roll.png	measured: 1 cell free at each side of the screen (31 fit, but touch its left edge)
+backup_error	stored	24	work/qa/shots/box_backup_error.png	measured: as wide as the ruled lines
+sample_notice	stored	24	work/qa/shots/box_sample_notice.png	measured: as wide as the ruled lines
+mode_help	stored	24	work/qa/shots/box_mode_help.png	measured: 2 lines, frame of 25 cells
+mode_vs_help	none	24	work/qa/shots/box_mode_vs_help.png	measured: 1 line, same frame
+mode_vs_type	none	7	work/qa/shots/box_mode_vs_type.png	measured: two fields side by side, 9 cells apart
+class_result	stored	18	work/qa/shots/box_class_result.png	measured: 2 lines, frame of 19 cells
+which_mode	none	19	work/qa/shots/box_which_mode.png	measured: the question, from column 8 of a black panel that ends at column 28
+which_mode_option	none	15	work/qa/shots/box_which_mode.png	measured: the two answers, from column 12 of the same panel
+round_area	none	6	work/qa/shots/box_round_area.png	measured: black tab at the left; the 7th cell lies under the medals
+round_course	none	14	work/qa/shots/box_round_course.png	measured: the 15th cell touches the edge
+field_name	none	14	work/qa/shots/box_field_name.png	measured: the 15th cell touches the edge

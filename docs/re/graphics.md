@@ -25,7 +25,7 @@ Already English, no work: `143900` `143F2A` `1446F5` `144FF5` (F-1 Grand Prix sp
 `107AE1` (podium), `108251` `11D770` (WINNER), `129A4D` (QUALIFY, ACCEL ON!), `105680` (licence card, class names), `12CFE2` (race HUD), `140000` `1420DA` (mode cards).
 
 Not covered by the sweep: 2bpp and 8bpp or Mode 7 pictures (none looked like text in the 4bpp view), and lettering split over
-sprites in an order that no longer reads as a word. The marker tour in phase 5 is the second check.
+sprites in an order that no longer reads as a word. The marker tour in phase 5 was the second check: on all 81 scenes only rows 1-11 were still Japanese.
 
 ## How a screen gets its pictures - verified
 

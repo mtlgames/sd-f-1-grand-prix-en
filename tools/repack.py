@@ -41,12 +41,23 @@ def unpack(rom):
             "tables": {name: split_table(rom, *t) for name, t in TABLES.items()}}
 
 
-def repack(rom, parts):
-    """`rom` gives everything that is not unpacked."""
+def repack(rom, parts, spare=None):
+    """`rom` gives everything that is not unpacked. A block too long for its slot goes to file offset `spare` and up:
+    only its header stays, in the decompressor's far form (docs/re/compression.md), so no caller changes."""
     out = bytearray(rom)
     for at, (end, data) in parts["blocks"].items():
-        # shortcut: a block must fit its old slot, move it and its callers when an English picture packs larger
-        _put(out, at, end, lz.compress(data), "LZ block")
+        packed = lz.compress(data)
+        if len(packed) > end - at and spare is not None:
+            if len(packed) > 0x10000:
+                raise ValueError(f"LZ block {at:06X}: {len(packed)} bytes, a bank holds 65536")
+            if spare >> 16 != spare + len(packed) - 1 >> 16:
+                spare = (spare >> 16) + 1 << 16
+            streams = [spare + int.from_bytes(packed[i : i + 2], "little") & 0xFFFF for i in (0, 3)]
+            out[at : at + 5] = streams[0].to_bytes(2, "little") + bytes([0xC0 + (spare >> 16)]) + streams[1].to_bytes(2, "little")
+            _put(out, spare, spare + len(packed), packed, "LZ block")
+            spare += len(packed)
+            continue
+        _put(out, at, end, packed, "LZ block")
     for at, (end, data) in parts.get("texts", {}).items():  # text without a pointer table (textfmt.insert)
         _put(out, at, end, data, "text")
     for name, entries in parts["tables"].items():

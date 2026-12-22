@@ -34,7 +34,7 @@ def japanese(rom, unpacked):
 def wipe(rom, unpacked, files):
     """The ROM and the unpacked blocks with every extracted text gone."""
     out, blocks = bytearray(rom), {at: (end, bytearray(d)) for at, (end, d) in unpacked["blocks"].items()}
-    ranges = [*textfmt.ROLLS.values(), *(n[:2] for n in textfmt.NOTICES.values()), *((at, end) for at, (end, _) in blocks.items())]
+    ranges = [textfmt.CHALLENGE, *textfmt.ROLLS.values(), *(n[:2] for n in textfmt.NOTICES.values()), *((at, end) for at, (end, _) in blocks.items())]
     for table, count, start, end in repack.TABLES.values():
         ranges += [(table, table + 2 * count), (start, end)]
     for start, end in ranges:

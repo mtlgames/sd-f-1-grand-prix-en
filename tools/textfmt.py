@@ -467,9 +467,29 @@ def map_put(e, text, data):
         _set_tile(data, cell, tile)
 
 
+# ---- H: the challengers' three lines: words, each the address of a letter in the font's copy at $7F:4432; $FFFF ends ----
+CHALLENGE = (0x028491, 0x0284EB)
+FONT_COPY = 0x4432
+
+
+def challenge(rom):
+    out, at = [], CHALLENGE[0]
+    while at < CHALLENGE[1]:
+        end = next(i for i in range(at, CHALLENGE[1], 2) if rom[i : i + 2] == b"\xff\xff")
+        tiles = [(int.from_bytes(rom[i : i + 2], "little") - FONT_COPY) // 32 for i in range(at, end, 2)]
+        out.append({"id": f"h{len(out):02d}", "at": f"{at:06X}", "jp": compose("".join(HIRA.get(t - 0x20) or ASCII[t] for t in tiles))})
+        at = end + 2
+    return out
+
+
+def challenge_bytes(text):
+    codes = [put_char(ch, True) for _, ch in tokens(text)]
+    return b"".join((FONT_COPY + 32 * (c + 0x20 if c >= 0x80 else c)).to_bytes(2, "little") for c in codes) + b"\xff\xff"
+
+
 # ---- the whole game ----
 def extract(rom, parts):
-    files = {"commentary": commentary(rom), **{name: roll(rom, name) for name in ROLLS}}
+    files = {"commentary": commentary(rom), **{name: roll(rom, name) for name in ROLLS}, "challenge": challenge(rom)}
     files["notices"] = printf_table(rom, "backup_errors", "b", True) + [
         {"id": i, "at": f"{a:06X}", "jp": printf_decode(rom[a:b], True), **({"keep": True} if english else {})}
         for i, (a, b, english) in NOTICES.items()]
@@ -507,6 +527,7 @@ def insert(parts, files):
     tables["commentary"] = scripts
     for name, (start, end) in ROLLS.items():
         texts[start] = end, b"".join(b for _, b in each(name, roll_bytes))
+    texts[CHALLENGE[0]] = CHALLENGE[1], b"".join(b for _, b in each("challenge", lambda e, text: challenge_bytes(text)))
     for e, b in each("notices", lambda e, text: printf_encode(text, True)):
         if "ptrs" not in e:
             texts[NOTICES[e["id"]][0]] = NOTICES[e["id"]][1], b

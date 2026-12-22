@@ -57,7 +57,8 @@ def main():
     # the clear script (1) is what the viewer uses between strings; id 0 means "nothing asked for"
     ids = a.ids or [i for i, p in enumerate(ptrs) if i > 1 and not vmcover.is_fragment(p)]
     silent = {i for i in ids if not has_text(vmcover.script(jp, ptrs[i]))}
-    blocks = {f"b{n // BLOCK:02d}": ids[n:n + BLOCK] for n in range(0, len(ids), BLOCK)}
+    podium, race = [i for i in ids if i < 69], [i for i in ids if i >= 69]  # two boxes: 112 pixels at the left, 128
+    blocks = {f"{s}{n // BLOCK:02d}": part[n:n + BLOCK] for s, part in (("a", podium), ("b", race)) for n in range(0, len(part), BLOCK)}
 
     def run(name):
         d = a.out / name
@@ -66,7 +67,8 @@ def main():
             f.unlink()
         view = ",".join(map(str, blocks[name]))
         rc = run_cmd([sys.executable, "-X", "utf8", str(SCRIPTS / "emu.py"), a.rom, "--out", str(d),
-                      "--script", str(ROOT / "tools/debug/warp.lua"), "--var", "SCENE='race_crash'",
+                      "--script", str(ROOT / "tools/debug/warp.lua"), "--var",
+                      "SCENE='podium'" if name[0] == "a" else "SCENE='race_crash'",
                       "--script", str(ROOT / "tools/debug/textview.lua"), "--var", f"VIEW='{view}'",
                       "--var", f"V0={a.v0}", "--var", f"V1={a.v1}", "--frames", "20000"], a.out / f"{name}.log", 900)
         return rc or ("VIEW DONE" not in (d / "log.txt").read_text(encoding="utf-8"))
@@ -77,10 +79,11 @@ def main():
     shown = {int(re.match(r"t(\d+)_", f.name)[1]) for f in shots}
     missed = [i for i in ids if i not in shown and i not in silent]
     bad = [n for n, r in res.items() if r != "ok"]
-    if a.sheet and shots:
-        subprocess.run([sys.executable, "-X", "utf8", str(SCRIPTS / "sheet.py"), *map(str, shots), "--crop",
-                        "100,200,156,24", "--cols", "4", "--zoom", "2", "--max", "96", "--out", str(a.out / "sheet.png")],
-                       check=True, stdout=subprocess.DEVNULL)
+    for box, crop, sheet in (("a", "0,206,156,24", "sheet_podium.png"), ("b", "100,202,156,24", "sheet.png")):
+        some = [str(f) for f in shots if f.parent.name[0] == box]
+        if a.sheet and some:
+            subprocess.run([sys.executable, "-X", "utf8", str(SCRIPTS / "sheet.py"), *some, "--crop", crop, "--cols", "4",
+                            "--zoom", "2", "--max", "96", "--out", str(a.out / sheet)], check=True, stdout=subprocess.DEVNULL)
     print(f"{len(ids)} ids, {len(silent)} without text, {len(shots)} shots, blocks failed: {bad}, not shown: {missed}")
     return bool(missed or bad)
 

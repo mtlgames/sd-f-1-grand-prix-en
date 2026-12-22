@@ -106,6 +106,8 @@ local S = {
   podium_c = { go = 0xA039, set = standings(crash { class = 1 }, 10), menu = 0xC80E },
   gp_podium = { go = 0xA36B, set = standings(gp { class = 15 }, 3), menu = 0xC82A },
   gp_licence = { go = 0xB452, set = gp { class = 15 } },
+  crash_licence = { go = 0xB452, set = crash { class = 3 } },  -- the class comment slides in under the card
+  field_select = { go = 0x9D43, init = DOG, set = other(3, {}), menu = 0xC89E },
   end_class = { go = 0xB1B4, set = crash { class = 3 }, menu = 0xC82C },  -- staff roll in Japanese
   end_first = { go = 0x9FF1, set = standings(crash { class = 3 }, 0), menu = 0xC830, mash = "b", stop = 0xC830 },
   end_world = { go = 0xA009, set = standings(crash { class = 4 }, 0), menu = 0xC834, mash = "b", stop = 0xC834 },
@@ -119,6 +121,9 @@ for i, n in ipairs { "load", "copy", "erase" } do
   S["file_" .. n] = { go = 0xA051, set = crash { class = 2, p1 = 3, p2 = 6 }, menu = 0xC8A6, swap = { [0x9F1A] = 0x9E42 },
     keys = { [0xC8AA] = presses(120, OK, OK, OK),[0xC8A6] = down .. ";" .. OK .. ";4 b" } }  -- ends on the slot's page; one more b does it
 end
+-- the list of saved files with the drivers' names, one key press before file_load
+S.file_list = { go = S.file_load.go, set = S.file_load.set, menu = 0xC8A6, swap = S.file_load.swap,
+  keys = { [0xC8AA] = S.file_load.keys[0xC8AA], [0xC8A6] = presses(150, "4 down;45 -", OK) } }
 -- the six pages of round select, one per class
 for i, n in ipairs { "america", "asia", "europe", "africa", "world", "paradise" } do
   -- the screen opens on the first class not won yet; bits 6 and 7 add World and Paradise

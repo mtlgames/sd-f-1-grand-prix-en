@@ -15,16 +15,17 @@ Offsets are ROM file offsets; `$C2:xxxx` = file `0x02xxxx` (see `memory-map.md`)
 - Course and round select screens load LZ block `11DA13` over tiles `$00-$3F`: kanji `$10-$1F` =
   の万里長城香港富士火山地中海広場 (tops at tile - $10), 鈴鹿 = `$3A`,`$3F`, 日本南 = `$3B`,`$3C`,`$3D`.
 
-## The seven kinds of text
+## The eight kinds of text (the Japanese ROM; English version: `engine.md`)
 
 | # | Text | Where | Engine |
 |---|---|---|---|
 | A | Race commentary, driver/team/item/course names used inside it | `0x02AAC0-0x02E32E`, pointers `0x02A800` (352 x 16-bit, bank $C2) | commentary VM, `$C2:7DD6-$81EA` |
 | B | Staff roll (Japanese), staff roll (English), character endings, post-race note | streams at `0x024D79-0x0253A5`, `0x025633-0x025B0A`, `0x025D54-0x02716A`, `0x028C1F-0x028D37` | screen-text builder `$C2:01F8` / `$C2:01EB` |
 | C | 10 backup-data errors, sample-cassette notice; in English already: region warning, two debug menus | `0x03D268-0x03DD73` (pointers `0x03DD74`, 10 x 16-bit), `0x0070AA-0x0071BD`; `0x004EFD-0x004FF8`, `0x0099D4-0x009AAB`, `0x00C731-0x00C7B7` | terminal printf `$00:A403` |
-| D | Driver names, full (14 and a blank one) and short (14) | full `0x101C5E-0x101D2A`, pointers `0x101C40` (15 x 16-bit, bank $D0); short `0x101D47-0x101DA8`, pointers `0x101D2B` (14) | strings end in the two characters `\0`, as in C; full names read at `$C2:0152` and `$C3:3329`, short ones at `$C2:01AD` and `$C3:338B` (`LDA $D0xxxx,X`; which screens: not checked) |
+| D | Driver names, full (14 and a blank one) and short (14) | full `0x101C5E-0x101D2A`, pointers `0x101C40` (15 x 16-bit, bank $D0); short `0x101D47-0x101DA8`, pointers `0x101D2B` (14) | strings end in the two characters `\0`, as in C; full names read at `$C2:0152` (called for the licence card at `$C2:41E4`, and at `$C2:369C`, `$C2:36DB`) and `$C2:3329`, short ones at `$C2:01AD` (podium, from `$C2:731F`) and `$C2:338B` |
 | E | Grand Prix names ('95 ブラジルGP...) | `0x03917F-0x039291`, 20 x 16-bit pointers at `0x039157` (read at `$C3:7C26`), no end code | `$C3:7C22` loop, 12 cells |
 | F | Mode help, class results, file driver names, mode question, round and field names | tilemaps inside LZ blocks (list below) | none: whole screens as BG maps |
+| H | Three lines of the challengers before the World round | `0x028491-0x0284EA` | words = addresses of font tiles, see below |
 | G | Options, shop, title popup, race pause menus | letters in private tile sets | graphics, see `graphics.md` |
 
 ### A. Commentary VM - verified
@@ -107,7 +108,13 @@ two-row kanji tiles (`2B 2C` 日本, `2D` 南, `07 08` 富士), with the lower h
 
 A bigram scan of every kana run in the ROM and in all 372 blocks found no other 8-bit or tilemap text.
 
-## Width notes for phase 5
+### H. The challengers' lines - verified (seen in `end_first`, tiles found in VRAM, table read by `$C2:845F`)
 
-- Text is monospaced 8 px. Commentary gives 14 characters a line; round names 19 cells; mode help about 20.
-- English needs more room than 14 cells in the commentary box: plan a VWF there (about 20-22 letters a line).
+Before the World round three challengers speak (`0x028491-0x0284EA`, `script/challenge.json`). Each letter is a word: the address of its
+tile in the font's copy at `$7F:4432`; `$FFFF` ends a line. The code sends 8, 15 and 19 tiles to sprites (layouts `$02:A7D9`, `$02:A821`,
+`$02:A8A8`), voicing marks as letters of their own. A byte or tile scan cannot see this form; a sweep of the ROM for words `base + 32 * kana`,
+with every place the font is unpacked to as base, found no others.
+
+## Widths
+
+`docs/boxes.tsv` (measured), rules in `engine.md`.

@@ -11,6 +11,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
+import menufont
 import textfmt
 import thinfont
 
@@ -104,32 +105,38 @@ def table(base, fragments):
     return [fragments[i] for i in range(base, end) if i in fragments]
 
 
+def fragments_of(commentary):
+    """{script number: English} of the names and numbers a [var] inserts."""
+    return {p: e["en"] for e in commentary for p in e["ptrs"] if e["en"] and "priority" not in e}
+
+
+def misfits(name, e, en, limits, fragments):
+    """What is wrong with `en` in the box of entry e of script/<name>.json."""
+    g = group(name, e)
+    if g not in limits:
+        return [f"no row for {g} in {BOXES.name}"]
+    wrap, limit = limits[g]
+    try:
+        lines = commentary_lines(en, fragments) if name == "commentary" else \
+            [(thinfont.width(s) if wrap == "px" else len(s), s) for s in map(plain, re.split(r"\[n\]", en))]
+        if g in menufont.SQUEEZED:
+            lines = [(w if w <= limit else menufont.cells(s, g), s) for w, s in lines]
+    except ValueError as err:
+        return [str(err)]
+    wide = {(w, s) for i, (w, s) in enumerate(lines) if w > limits[line_group(g, i)][1]}
+    if any("[var" in en for _ in wide):  # one line with each name of a table: the widest says it all
+        wide = {max(wide)}
+    bad = [f"{w} > {limit} {'px' if wrap == 'px' else 'cells'}: {s}" for w, s in sorted(wide)]
+    if name != "commentary" and len(lines) > LINES.get(g, e["jp"].count("[n]") + 1):
+        bad.append(f"{len(lines)} lines")
+    return bad
+
+
 def check(files):
     """Every misfit as (id, message)."""
-    limits, bad = boxes(), []
-    fragments = {p: e["en"] for e in files["commentary"] for p in e["ptrs"] if e["en"] and "priority" not in e}
-    for name, entries in files.items():
-        for e in entries:
-            if not e["en"] or e.get("keep"):
-                continue
-            g = group(name, e)
-            if g not in limits:
-                bad.append((e["id"], f"no row for {g} in {BOXES.name}"))
-                continue
-            wrap, limit = limits[g]
-            try:
-                lines = commentary_lines(e["en"], fragments) if name == "commentary" else \
-                    [(thinfont.width(s) if wrap == "px" else len(s), s) for s in map(plain, re.split(r"\[n\]", e["en"]))]
-            except ValueError as err:
-                bad.append((e["id"], str(err)))
-                continue
-            wide = {(w, s) for i, (w, s) in enumerate(lines) if w > limits[line_group(g, i)][1]}
-            if any("[var" in e["en"] for _ in wide):  # one line with each name of a table: the widest says it all
-                wide = {max(wide)}
-            bad += [(e["id"], f"{w} > {limit} {'px' if wrap == 'px' else 'cells'}: {s}") for w, s in sorted(wide)]
-            if name != "commentary" and len(lines) > LINES.get(g, e["jp"].count("[n]") + 1):
-                bad.append((e["id"], f"{len(lines)} lines"))
-    return bad
+    limits, fragments = boxes(), fragments_of(files["commentary"])
+    return [(e["id"], m) for name, entries in files.items() for e in entries if e["en"] and not e.get("keep")
+            for m in misfits(name, e, e["en"], limits, fragments)]
 
 
 HALF = {unicodedata.normalize("NFKC", chr(c)): chr(c) for c in range(0xFF61, 0xFF9E)}
@@ -153,6 +160,8 @@ def tsv(files):
             jp, en = ([s.rstrip() for s in plain(re.sub(r"\[(n|wait \d+|clear)\]", "\n", e[k])).split("\n")] for k in ("jp", "en"))
             if name in ("epilogue", "staff_roll_jp"):  # spaces in front only place a line, and the build centres the English
                 jp = [s.lstrip() for s in jp]
+            if g in menufont.SQUEEZED:  # boxes.py counts letters; a name set tighter takes fewer cells than it has letters
+                en = ["x" * menufont.cells(s, g) if len(s) > boxes()[g][1] else s for s in en]
             cut = textfmt.SPOKEN if g == "epilogue" else 0
             for i, part in enumerate((slice(cut, None), slice(0, cut))[: 2 if cut else 1]):
                 rows.append("\t".join((e["id"] + "#2" * i, line_group(g, part.start), one_cell("\\n".join(jp[part])), "\\n".join(en[part]))))

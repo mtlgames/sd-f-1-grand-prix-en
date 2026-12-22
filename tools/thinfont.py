@@ -70,6 +70,11 @@ def tiles(rows):
     return out
 
 
+def untile(tile):
+    """One 4bpp tile -> 8 rows of colour numbers."""
+    return [[sum((tile[2 * y + p % 2 + 16 * (p // 2)] >> 7 - x & 1) << p for p in range(4)) for x in range(8)] for y in range(8)]
+
+
 def strip(text, cells):
     """The text as `cells` tiles."""
     if width(text) > 8 * cells:

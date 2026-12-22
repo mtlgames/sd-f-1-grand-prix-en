@@ -9,7 +9,7 @@ sheets, read by eye). Most headings (MODE SELECT, PLAYER SELECT, RESULT, RANKING
 |---|---|---|---|---|---|
 | 1 | SD F-1グランプリ logo | SD F-1 Grand Prix | title | tiles `1498C0` `14A25E` `14AEBA` `14BCA1` `14C773` `14C939` `14D199` `14DAD2` (shared with the characters), maps `0x14E3BD`, `0x14EBBD`, `0x14F3BD` | seen |
 | 2 | 1プレイ, 2プレイ, ベストタイム, オプション | 1 Player, 2 Players, Best Time, Options | title popup | `14E046`, `14E2C2` (frame and text); cursor `14DC0F` | seen |
-| 3 | フジテレビジョン (OFFICIAL) logo | Fuji Television | boot logos | `1005C6`, map `0x100BF5` | seen |
+| 3 | フジテレビジョン (OFFICIAL) logo | Fuji Television | boot logos | `1005C6`, map `0x1013F5` | seen |
 | 4 | らくらく, わくわく, どきどき; ・ゲームのレベル; ・ボタンのわりふり; アクセル, ブレーキ, アイテム, ブースト, バルカン; ・ぜんデータをけす; よろしいですか?, はい, いいえ; ・ステレオかモノラル; ステレオ, モノラル; ・おんがくをきく; ・タイトルにもどる | level names; what each option does; Accelerate, Brake, Item, Boost, Vulcan; ... | options | tiles `13C280`, map `0x13D284` | seen |
 | 5 | こうそくタイプ, バランスタイプ, かそくタイプ, よくまがれてはやい, よく まがれる, よく すべる, かるいけどよわい, ちゅうくらい, おもいけどつよい | part descriptions | shop | tiles `10E100` (its own small kana set), map `10F8E2` | seen |
 | 6 | いらっしゃいませ, ありがとうございました | Welcome!, Thank you! | shop speech bubble | `10F465` | seen (`shop_hello`; second one on leaving) |
@@ -19,6 +19,18 @@ sheets, read by eye). Most headings (MODE SELECT, PLAYER SELECT, RESULT, RANKING
 | 10 | ハンデ なし and lap/handicap labels; ドライバーチェンジ; レース : ; コースチェンジ; フィールドチェンジ; リトライ; おわり; アイテムショップへいきますか?; はい; いいえ | Handicap: None ...; Change Driver; Race: ; Change Course; Change Field; Retry; Quit; Go to the item shop?; Yes; No | 2P setup, race-end menus | `12D997`, tiles from `$C0` | seen (`field`, `vs_setup`, `vs_menu`, `dog_menu`, `time_menu`); the shop question, はい and いいえ (tiles `$150`-`$173`) are probably unused: no sprite layout in `$02:AA00`-`$B400` has them |
 | 11 | おしまい (wooden sign, three copies, one loose) | The End | after おわり in a race-end menu (table `C6B2`) | `05CAC0` | seen (`the_end`: a sign held up at frame 480-520, then the word alone) |
 | 12 | The menu font's kana and block `11DA13`'s kanji | (letters exist) | all | `0082A0`, `11DA13` | text work, see `text.md` |
+
+**State (2026-12-23):** row 1 is kept Japanese (decision D5: the game has no official English logo). Rows 2-11 are drawn in English by
+`tools/graphics.py`, which the build runs, and were looked at in the emulator, except the shop question, "Race:" and "Lap" in row 10,
+which no screen was found to use.
+
+How the words got their room:
+- Set-up and score labels: `sprite_lists()` adds sprites to the 9-byte records in bank `$02` (x, y, tile word, size, address of the next;
+  `$80` = 32x32), kept in the filler at `$02:F46A`. "Fight Time" is on two lines like タイム ファイト. ラウンド (tiles `$C8`-`$CB`), which no list uses, gave its tiles.
+- Wins, Losses, Draws: in blank tiles `$164`-`$17F` of `12D997`, not over the kanji at `$A0`.
+- Shop: the tile block grew past `$EF`. Its first word is the length the loader sends, and video memory is empty there.
+- The maps of the options (`0x13D284`) and of the Fuji logo (`0x1013F5`) are raw, 32 words a row. The survey first gave `0x100BF5` for the
+  logo; that is the VIDEO SYSTEM logo's.
 
 Already English, no work: `143900` `143F2A` `1446F5` `144FF5` (F-1 Grand Prix splash), `100000` (VIDEO SYSTEM), `14DDA3` (licence line),
 `13CBC7` (OPTION), `110DC6` (DATA FILES, name-entry letters), `13E7DA` `104ED9` (PLAYER SELECT), `1046F2` `1041AE` `104B0A` `10527B` (headings), `11AD74` (RESULT, RANKING),

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started (phase 5, engine spike and marker build, done 2026-12-23).
+- **Phase:** 7. Insert, fit, check: not started (phase 6, translate, done 2026-12-23).
 - **Done:**
   - Phase 0: `rom.sha1`, instructions, decisions D1-D9, glossary rulings, `tools/check.py` + pre-commit hook, MesenCE qa-3 and asar 1.91.
   - Phase 1: `docs/re/` (start at its README) has the encoding, the commentary VM, all text ranges and pointer tables, the LZ format, the
@@ -18,12 +18,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     The marker build ran through all 81 scenes and shows its ids in all 24 boxes; `c020` and `c231` show the whole font. All 181
     commentary scripts the viewer can start were watched to their end in it (`textview.py`). Three lines of the
     challengers before the World round were missing from the script and are in `script/challenge.json` now: 556 entries in 11 files.
-- **Next (phase 6):** translate `script/*.json`. First the skill's `references/translation.md`: glossary, batches, `tools/batches.py` (not written yet).
+  - Phase 6: all 556 entries are in English (`tools/batches.py lint`: 0 problems). `tools/review.py` had each of the 7 chapters of `docs/synopsis.md`
+    reviewed by the agent of D8, three rounds (chapter 02 four); findings are fixed or decided in `docs/polish.md`. The last wording notes
+    were applied without another review (verdict `fixed`). The drawn labels (`docs/re/graphics.md`, rows 2-11)
+    are English too, through `tools/graphics.py` and already in the build; row 1, the title logo, stays Japanese (D5).
+    Course and area names too long for the 8x8 letters are drawn narrow by `tools/menufont.py`.
+- **Next (phase 7):** one command for all checks, `romdiff.py` against the allowed ranges (list in `tests/test_engine.py`), put `batches.py lint` in `tools/check.py`.
+  - Change a line: `python -X utf8 tools/batches.py fix FILE` (id, tab, English), rebuild, then `tools/review.py`: a changed chapter loses its verdict.
   - Limits: `docs/boxes.tsv`; rules for `[n]`, `[wait]`, `[var]`: end of `docs/re/engine.md`. `tools/build.py` and `tools/check.py` refuse a misfit.
-  - Fragments first (names, numbers: commentary without `priority`): lines with `[var i base]` are measured with the longest one.
-  - Driver names are filled in (28 entries). 14 full and 14 short names share 128 tiles, so a longer spelling can stop the build.
-  - `"keep": true` = already English (English staff roll, region warning, debug menus). `round_area` has room for 6 letters only.
-  - A line without `en` shows its id in `build/sd-f1-gp_en.sfc`, so screens there are not all English until phase 6 is done.
+  - 14 full and 14 short driver names share 128 tiles, so a longer spelling can stop the build.
+  - `"keep": true` = already English (English staff roll, region warning, debug menus).
   - `dump` never touches an existing file. To re-extract, delete that file in `script/` first, which loses its English.
 - **Working with scenes:**
   - **B** confirms (A does not). A new scene's flag proves only which menu is open: look at its shot. `tests/test_debug.py` fails when two shots are the same.
@@ -36,6 +40,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Prior work:** no English patch found in two web searches; romhacking.net's own listing not opened.
 - **Open bugs:** none.
 - **Not verified:**
+  - `work/states/` and its proof shots are from the phase 5 build: regenerate them (AGENTS.md, States) before phase 8 uses them.
   - Keyboard input in the Mesen window (unattended run, the test needs desktop focus). Key map in `tools/emu-config/`: arrows, X/Z/S/A = A/B/X/Y, Q/W = L/R, Enter = Start, Right Shift = Select.
   - Dump hash against No-Intro.
   - Who uses commentary scripts 317 and 319, and which kana set the fragments get from their caller (names are shown as katakana, 65/66 as hiragana).

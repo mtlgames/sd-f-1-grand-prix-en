@@ -12,6 +12,9 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+import fit
+import graphics
+import menufont
 import repack
 import textfmt
 import thinfont
@@ -24,6 +27,7 @@ COMMENTARY, GLYPHS, ADVANCES, BLANK, GP_STRIPS, CHALLENGE = 0x200000, 0x210000, 
 ENDINGS, SPARE = 0x220000, 0x230000
 ROLLS, ROLLS_END = 0x02B000, 0x02E32F
 FONT = 0x0082A0          # LZ block: a word, then 256 tiles; the kana ($80 up) make room for the driver names
+KANJI_FONT = 0x11DA13    # LZ block: tiles $00-$3F of the round and field select screens; its kanji make room for long names
 GP_CELLS = 12
 FULL_CELLS, SHORT_CELLS = 12, 5
 ENDING_CELLS, NAME_CELLS = 13, 6
@@ -60,6 +64,39 @@ def names(files, font):
         if n != 0x20:
             font[2 + 32 * n : 34 + 32 * n] = tile
     return codes
+
+
+def squeezed(maps, blocks):
+    """Draw the course and area names that are too long for 8x8 letters over the kanji. {entry id: (column, tile numbers)}"""
+    limits, long, used, out = fit.boxes(), [], {0}, {}
+    for e in maps:
+        g = fit.group("maps", e)
+        if g in menufont.SQUEEZED:
+            if len(e["en"]) > limits[g][1]:
+                long.append((g, e))
+            else:
+                used |= set(map(ord, e["en"]))
+        elif g.startswith("which_mode"):  # the same font
+            used |= set(map(ord, e["en"]))
+    used |= {ord(c) for g, e in long for c in menufont.strip(e["en"], g, blocks[FONT][1][2:])[0]}
+    kanji = blocks[KANJI_FONT][1]
+    for t in used & set(range(0x21, 0x40)):  # a kanji may have the place of a "?"
+        kanji[32 * t : 32 * t + 32] = blocks[FONT][1][2 + 32 * t : 34 + 32 * t]
+    free = [t for t in sorted(range(0x40), key=lambda t: 0x33 <= t <= 0x39) if t not in used]
+    numbers = {bytes(32): 0}
+    for g, e in long:
+        own, data = menufont.strip(e["en"], g, blocks[FONT][1][2:])
+        row = [0 if c == " " else ord(c) for c in own]
+        for i in range(0, len(data), 32):
+            tile = data[i : i + 32]
+            if tile not in numbers:
+                if not free:
+                    raise ValueError(f"maps.json {e['id']}: no tile left for {e['en']!r}, use a name that fits in {limits[g][1]} letters")
+                numbers[tile] = free.pop(0)
+                kanji[32 * numbers[tile] : 32 * numbers[tile] + 32] = tile
+            row.append(numbers[tile])
+        out[e["id"]] = e["col"] - menufont.SQUEEZED[g][1], row
+    return out
 
 
 def endings(entries, short):
@@ -109,6 +146,7 @@ def text(rom, files):
                 raise ValueError(f"script/{name}.json {e['id']}: {err}") from err
 
     codes = names(files, blocks[FONT][1])
+    tight = squeezed(files["maps"], blocks)
 
     def put_map(e, clear):
         for b in e["blocks"]:
@@ -118,11 +156,16 @@ def text(rom, files):
             elif int(b, 16) in textfmt.NAME_MAPS:  # the same 14 names again
                 for x, tile in enumerate(codes[f"d{e['row']:02d}"]):
                     textfmt._set_tile(data, e["row"] * 12 + x, 0 if tile == 0x20 else tile)
+            elif e["id"] in tight:
+                col, row = tight[e["id"]]
+                for x, tile in enumerate(row, col):
+                    textfmt._set_tile(data, e["row"] * textfmt.WIDTH + x, tile)
             else:
                 textfmt.map_put({**e, "jp": ""}, e["en"], data)
 
     for clear in (True, False):  # all the Japanese goes first: English may start where another line's kana were
         list(each("maps", lambda e: put_map(e, clear)))
+    pictures = graphics.draw(rom, blocks)
     changed = {at: (end, bytes(data)) for at, (end, data) in blocks.items() if data != parts["blocks"][at][1]}
 
     notices = [(e, b) for e, b in each("notices", lambda e: textfmt.printf_encode(e["en"] or e["jp"], True))]
@@ -134,6 +177,8 @@ def text(rom, files):
     big = bytearray(rom.ljust(SIZE, b"\xff"))
     big[0x7FD7] = 0x0C  # ROM size in the header: 4 MB
     out = bytearray(repack.repack(big, {"blocks": changed, "tables": tables, "texts": texts}, SPARE))
+    for at, data in pictures.items():
+        out[at : at + len(data)] = data
 
     scripts = [(e["ptrs"], b) for e, b in each("commentary", lambda e: textfmt.commentary_bytes(e, e["en"]))]
     put(out, COMMENTARY, GLYPHS, pointer_table(scripts, 352, 0), "commentary")

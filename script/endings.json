@@ -15,7 +15,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Thank you for[n]choosing me![n]Thanks to you,[n]I'm the champion![n]Next time, I'll be[n]the champion[n]for sure! I won't[n]lose to anybody!"
  },
  {
   "id": "s025ED2",
@@ -33,7 +33,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Did you see me drive!?[n]I really am[n]a genius![n]Wah-ha-ha-ha-ha![n]Damn, what was that!?[n]Just wait! Next GP,[n]I'll be the champion![n]I swear, I swear it!"
  },
  {
   "id": "s026042",
@@ -51,7 +51,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "So, how did you like[n]my driveeng?[n]Let us race togezzer[n]again someday. Adieu...[n]Zis deep red rose[n]eez my racing itself![n]Racing eez[n]beeyootiful!!"
  },
  {
   "id": "s0261B4",
@@ -69,7 +69,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Hey! How about that?[n]Picking me was[n]the right call, huh!?[n]Easy as that![n]Aw, I can do[n]so much better![n]Really![n]I'm not lying!!"
  },
  {
   "id": "s02634A",
@@ -87,7 +87,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "I may be tiny, but I'm[n]the champion![n]Even a tiny racer[n]can be this strong!![n]I almost had it![n]I'm so mad! So mad![n]I'm just[n]so, so mad!!"
  },
  {
   "id": "s0264C2",
@@ -105,7 +105,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Yahoooooo!![n]I'm the champion![n]I'm the champion!![n]This is the beeest![n]Yaaay! ...[n]Is this the ending?[n]Is this the ending?[n]Aww, I wanna go again!"
  },
  {
   "id": "s026619",
@@ -123,7 +123,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Whoa,[n]I came in 1st?[n]Wow, it's like a dream!![n]Thank you so much![n]Oh, it's over already?[n]The world of racing[n]sure is tough, huh?[n]Let's race again."
  },
  {
   "id": "s02677C",
@@ -141,7 +141,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "You picked me?[n]You've got a good eye![n]Whoa, don't fall for me[n](tsk, tsk, tsk)![n]Next time, why not[n]pick me and try again?[n]I'll show you some[n]dangerous driving!"
  },
  {
   "id": "s0268FA",
@@ -159,7 +159,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Hey, good for you.[n]Thanks to me,[n]you even got to see[n]the ending, huh?[n]Sheesh, look at me,[n]thanks to some idiot...[n]Give me my time[n]in the spotlight, too!"
  },
  {
   "id": "s026A63",
@@ -177,7 +177,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Uwoooooohhh!![n]At last, I... I...[n]I'm the champion![n]I'm all choked uuup!![n]Grrr! I won't have it![n]Why in blazes[n]ain't I[n]the champion!?"
  },
  {
   "id": "s026BE7",
@@ -195,7 +195,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "I am happy to have met[n]a player as wonderful[n]as you. Hallelujah[n]to this race![n]I am happy to have met[n]drivers as amazing[n]as all of you.[n]Cheers to this race!"
  },
  {
   "id": "s026D7A",
@@ -213,7 +213,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "I am most profoundly[n]grateful to you[n]for choosing me[n]for this race![n]Racers these days[n]are simply hopeless![n]I must teach them all[n]from the very basics."
  },
  {
   "id": "s026ED1",
@@ -231,7 +231,7 @@
    "21"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Your playing ain't[n]half bad, y'know.[n]But it was my wild[n]driving that did it![n]Care for a \"near-death[n]experience\" with my[n]extreme driving!? Eh?[n]Eh?? No? Why, you..."
  },
  {
   "id": "s02702E",
@@ -249,6 +249,6 @@
    "21"
   ],
   "tail": "[n][end]",
-  "en": ""
+  "en": "Ho ho ho ho![n]You never thought I'd[n]get you this far, eh?[n]...Neither did I.[n]Now, now.[n]No need to rush,[n]no need to rush. ...Eh?[n]This is... the ending?"
  }
 ]

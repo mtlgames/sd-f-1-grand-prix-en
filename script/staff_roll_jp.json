@@ -11,7 +11,7 @@
    "17"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "SD F-1 Project Team[n][n][n]Project Leader"
  },
  {
   "id": "s024DD4",
@@ -22,7 +22,7 @@
    null
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "[attr 0 4]Tetsuro Hosokawa"
  },
  {
   "id": "s024DF4",
@@ -33,7 +33,7 @@
    "[attr 0 8]17"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Character Design"
  },
  {
   "id": "s024E1B",
@@ -46,7 +46,7 @@
    null
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "[attr 0 4][ofs 32 32]        [18][19]         [n][ofs 32 32]Hitoshi [1A][1B] Nakamura[n][ofs 32 32]        [1C][1D]"
  },
  {
   "id": "s024E6C",
@@ -57,7 +57,7 @@
    "[attr 0 8]13"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Map Design"
  },
  {
   "id": "s024E8B",
@@ -68,7 +68,7 @@
    "[attr 0 4]24"
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "Hidehiko Motono"
  },
  {
   "id": "s024EC5",
@@ -79,7 +79,7 @@
    "[attr 0 8]9"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Design"
  },
  {
   "id": "s024EDC",
@@ -98,7 +98,7 @@
    null
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "Shoko Suga[n]Eriko Kubota[n]Rika Tanaka[n]Tomoaki Nakahara[n]How Are You, Yasuda?[n]Oh! Kawara[n]Yotchan Hiki[n]Takumi Matsui[n]Yamamotoya"
  },
  {
   "id": "s025018",
@@ -109,7 +109,7 @@
    "[attr 0 8]18"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "System/Race Programmer"
  },
  {
   "id": "s025041",
@@ -120,7 +120,7 @@
    "[attr 0 4]22"
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "Yukio Kaneda"
  },
  {
   "id": "s025077",
@@ -131,7 +131,7 @@
    "[attr 0 8]12"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Assistant Programmers"
  },
  {
   "id": "s025094",
@@ -145,7 +145,7 @@
    "24"
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "Masaaki[n]\"RX-R\"[n]Kawaguchi[n]AG+MM2"
  },
  {
   "id": "s025134",
@@ -156,7 +156,7 @@
    "[attr 0 8]7"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Sound"
  },
  {
   "id": "s025147",
@@ -168,7 +168,7 @@
    "19"
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "[attr 0 4]Naoki Itamura[n]P"
  },
  {
   "id": "s025191",
@@ -179,7 +179,7 @@
    "[attr 0 8]11"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Sound Programmers"
  },
  {
   "id": "s0251AF",
@@ -191,7 +191,7 @@
    "20"
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "[attr 0 4]Hira[n]Dave"
  },
  {
   "id": "s0251F8",
@@ -202,7 +202,7 @@
    "[attr 0 8]5"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Publicity"
  },
  {
   "id": "s02520B",
@@ -214,7 +214,7 @@
    "21"
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "[attr 0 4]Yukihiko Sato[n]Kazuo Shiomi"
  },
  {
   "id": "s02525B",
@@ -225,7 +225,7 @@
    "[attr 0 8]11"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Package Designer"
  },
  {
   "id": "s025279",
@@ -237,7 +237,7 @@
    null
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "Masaaki Kobara[n](DIC Co.,Ltd.)"
  },
  {
   "id": "s0252CD",
@@ -248,7 +248,7 @@
    "[attr 0 8]13"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Special Thanks"
  },
  {
   "id": "s0252EC",
@@ -259,7 +259,7 @@
    "[attr 0 4]23"
   ],
   "tail": "[n][n][n]",
-  "en": ""
+  "en": "Fuji Television"
  },
  {
   "id": "s025321",
@@ -270,7 +270,7 @@
    "[attr 0 8]9"
   ],
   "tail": "[n]",
-  "en": ""
+  "en": "Producer"
  },
  {
   "id": "s025338",
@@ -295,6 +295,6 @@
    "0"
   ],
   "tail": "[n][n][n][n][n][n][n][n][n][n][stop]",
-  "en": ""
+  "en": "Koji Furukawa[n][n][n][n][n][n][n][n][n][n][n][n][n][n](C)1995  VIDEO SYSTEM Co.,Ltd."
  }
 ]

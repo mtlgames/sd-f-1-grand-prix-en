@@ -5,7 +5,7 @@
    0
   ],
   "jp": "ミカ   [end]",
-  "en": "Mika"
+  "en": "Mika[end]"
  },
  {
   "id": "e01",
@@ -13,7 +13,7 @@
    1
   ],
   "jp": "ウルフ  [end]",
-  "en": "Wolf"
+  "en": "Wolf[end]"
  },
  {
   "id": "e02",
@@ -21,7 +21,7 @@
    2
   ],
   "jp": "ジャン [end]",
-  "en": "Jean"
+  "en": "Jean[end]"
  },
  {
   "id": "e03",
@@ -29,7 +29,7 @@
    3
   ],
   "jp": "デビー[end]",
-  "en": "Debby"
+  "en": "Debby[end]"
  },
  {
   "id": "e04",
@@ -37,7 +37,7 @@
    4
   ],
   "jp": "チュウ  [end]",
-  "en": "Chu"
+  "en": "Chu[end]"
  },
  {
   "id": "e05",
@@ -45,7 +45,7 @@
    5
   ],
   "jp": "バリー [end]",
-  "en": "Barry"
+  "en": "Barry[end]"
  },
  {
   "id": "e06",
@@ -53,7 +53,7 @@
    6
   ],
   "jp": "J.J. [end]",
-  "en": "J.J."
+  "en": "J.J.[end]"
  },
  {
   "id": "e07",
@@ -61,7 +61,7 @@
    7
   ],
   "jp": "ガーティ[end]",
-  "en": "Gerty"
+  "en": "Gerty[end]"
  },
  {
   "id": "e08",
@@ -69,7 +69,7 @@
    8
   ],
   "jp": "エド  [end]",
-  "en": "Ed"
+  "en": "Ed[end]"
  },
  {
   "id": "e09",
@@ -77,7 +77,7 @@
    9
   ],
   "jp": "アンディ[end]",
-  "en": "Andy"
+  "en": "Andy[end]"
  },
  {
   "id": "e10",
@@ -85,7 +85,7 @@
    10
   ],
   "jp": "フェニクス[end]",
-  "en": "Phoenix"
+  "en": "Phoenix[end]"
  },
  {
   "id": "e11",
@@ -93,7 +93,7 @@
    11
   ],
   "jp": "アラン  [end]",
-  "en": "Alain"
+  "en": "Alain[end]"
  },
  {
   "id": "e12",
@@ -101,7 +101,7 @@
    12
   ],
   "jp": "レオン  [end]",
-  "en": "Leon"
+  "en": "Leon[end]"
  },
  {
   "id": "e13",
@@ -109,6 +109,6 @@
    13
   ],
   "jp": "ナカジー[end]",
-  "en": "Nakaji"
+  "en": "Nakaji[end]"
  }
 ]

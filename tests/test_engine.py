@@ -12,6 +12,7 @@ sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
 import english  # noqa: E402
 import fit  # noqa: E402
+import graphics  # noqa: E402
 import lz  # noqa: E402
 import marker  # noqa: E402
 import repack  # noqa: E402
@@ -53,7 +54,10 @@ def test_only_the_planned_places_change(rom, new, files):
                *((t, t + 2 * n) for t, n, *_ in (repack.TABLES[k] for k in ("backup_errors", "driver_names", "driver_names_short"))),
                textfmt.NOTICES["n0070AA"][:2]]
     blocks = {at: end for at, end, _ in lz.scan(rom)}
-    allowed += [(b, blocks[b]) for b in {english.FONT, *(int(b, 16) for e in files["maps"] for b in e["blocks"])}]
+    allowed += [(b, blocks[b]) for b in {english.FONT, english.KANJI_FONT, *(int(b, 16) for e in files["maps"] for b in e["blocks"])}]
+    unpacked = {at: (end, bytearray(data)) for at, end, data in lz.scan(rom)}
+    allowed += [(at, at + len(data)) for at, data in graphics.draw(rom, unpacked).items()]
+    allowed += [(at, unpacked[at][0]) for at, _, data in lz.scan(rom) if unpacked[at][1] != data]
     ok = bytearray(len(rom))
     for s, e in allowed:
         ok[s:e] = b"\1" * (e - s)
@@ -97,7 +101,7 @@ def test_moved_blocks_never_cross_a_bank(rom):
     ("c003", "One[n]two[n]three[end]", "third line"),
     ("c263", "Oh, a very long remark about [var 0 69][goto 1]", "px"),
     ("g00", "'95 Great Britain and Ireland GP", "px"),
-    ("m11EE73_005_13", "A course with a long name", "cells"),
+    ("m11EE73_005_13", "A course with a long name", "px"),
     ("s028C1F", "This is too long for the strip", "cells"),  # fits the epilogue's later lines
     ("s025D54", "[n]".join("123456789"), "9 lines")])
 def test_text_that_does_not_fit_is_reported(files, i, text, why):

@@ -7,4 +7,6 @@ One line each: the skill file it belongs in, then the fact.
 - `references/platform-snes.md`: SA-1 CPU state in Mesen's `emu.getState()` is under `cart.coprocessor.cpu.*` (`k`, `pc`, `a`...), not `sa1.*`; `cart.coprocessor.sa1Reset` tells whether the chip runs at all. Here it never does after boot.
 - `scripts/lua/probes/`: `emu.getState()` in a read callback is slow enough to time a run out; remember seen addresses and return before calling it (`tools/debug/textreads.lua`).
 - `scripts/tiles.py` sweep: it renders every file under BLOCKDIR, `index.tsv` too; keep notes out of the block folder.
+- `references/pipeline.md` Identity: an LZ packer may forbid overlapping copies (runs then double 2, 4, 8) and write a too-dear short match as that many literals, skipping past them; that looks like lazy matching but isn't. List the spots where the original wrote a literal although a copy existed.
+- `tools/hooks` tests: pytest puts a bytes parameter in the test name and Windows refuses names over 32767 characters; use `ids=len`.
 - `references/pipeline.md` Recon: padding can be the bank's own number (01 in bank 1, 07 in bank 7), not 00/FF; look for long runs of any byte.

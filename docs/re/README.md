@@ -17,6 +17,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `memory-map.md` | SA-1 mapping, free ROM and WRAM | map verified, free WRAM a guess |
 | `graphics.md` | every Japanese label drawn as tiles, and which block feeds which screen | survey done; rows marked "sweep" not seen on screen yet |
 
-Tools: `tools/lz.py` (decompress, scan), `tools/mapdump.py` (tilemap as text), `tools/debug/vmcover.py` (commentary scripts),
+Tools: `tools/lz.py` (decompress, compress, scan), `tools/repack.py` (all LZ blocks and pointer tables out of and into the ROM), `tools/mapdump.py` (tilemap as text), `tools/debug/vmcover.py` (commentary scripts),
 `tools/debug/textreads.lua` (who reads which text), `tools/debug/lzlog.lua` + `lzsum.py` (block to screen).
 `tests/test_re.py` re-checks the main claims against the ROM.

@@ -22,8 +22,8 @@ Offsets are ROM file offsets; `$C2:xxxx` = file `0x02xxxx` (see `memory-map.md`)
 | A | Race commentary, driver/team/item/course names used inside it | `0x02AAC0-0x02E32E`, pointers `0x02A800` (352 x 16-bit, bank $C2) | commentary VM, `$C2:7DD6-$81EA` |
 | B | Staff roll (Japanese), staff roll (English), character endings, post-race note | streams at `0x024D79-0x0253A5`, `0x025633-0x025B0A`, `0x025D54-0x02716A`, `0x028C1F-0x028D37` | screen-text builder `$C2:01F8` / `$C2:01EB` |
 | C | 10 backup-data errors, sample-cassette notice; in English already: region warning, two debug menus | `0x03D268-0x03DD73` (pointers `0x03DD74`, 10 x 16-bit), `0x0070AA-0x0071BD`; `0x004EFD-0x004FF8`, `0x0099D4-0x009AAB`, `0x00C731-0x00C7B7` | terminal printf `$00:A403` |
-| D | Driver names, full and short (14 each) | `0x101C42-0x101DA8`, two 16-bit pointer tables in bank $D0 (`0x101C42`, `0x101D2A`) | strings end in the two characters `\0`, as in C; reader not found yet |
-| E | Grand Prix names ('95 ブラジルGP...) | `0x03917F-0x0392A0`, 20 x 16-bit pointers at `0x03916B` | `$C3:7C22` loop, 12 cells |
+| D | Driver names, full (14 and a blank one) and short (14) | full `0x101C5E-0x101D2A`, pointers `0x101C40` (15 x 16-bit, bank $D0); short `0x101D47-0x101DA8`, pointers `0x101D2B` (14) | strings end in the two characters `\0`, as in C; full names read at `$C2:0152` and `$C3:3329`, short ones at `$C2:01AD` and `$C3:338B` (`LDA $D0xxxx,X`; which screens: not checked) |
+| E | Grand Prix names ('95 ブラジルGP...) | `0x03917F-0x039291`, 20 x 16-bit pointers at `0x039157` (read at `$C3:7C26`), no end code | `$C3:7C22` loop, 12 cells |
 | F | Mode help, class results, file driver names, mode question, round and field names | tilemaps inside LZ blocks (list below) | none: whole screens as BG maps |
 | G | Options, shop, title popup, race pause menus | letters in private tile sets | graphics, see `graphics.md` |
 

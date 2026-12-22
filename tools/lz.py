@@ -56,13 +56,55 @@ def decompress(rom, at, limit=0x10000):
             n = (n | bit()) + 2
             dist = 0x100 - rom[data]
             data += 1
-        if dist > len(out):
-            raise BadBlock("copy from before the start")
+        if dist > len(out) or dist == 1:  # the game copies words: from 1 back it reads a byte not written yet
+            raise BadBlock("copy from before the start or from 1 back")
         for _ in range(n):
             out.append(out[-dist])
     if data0 - ctrl > 1:
         raise BadBlock("control stream ends early")
     return bytes(out), data
+
+
+def _match(data, p):
+    """(length, distance) of the longest copy for position p, the nearest one of that length. As in the original
+    packer a copy never overlaps p, is 255 bytes at most and starts 8191 back at most."""
+    n, dist = 1, 0
+    while n < 255 and p + n < len(data):
+        i = data.rfind(data[p : p + n + 1], max(0, p - 0x1FFF), p)
+        if i < 0:
+            break
+        n += 1
+        while n < 255 and i + n < p and p + n < len(data) and data[i + n] == data[p + n]:
+            n += 1
+        dist = p - i
+    return n, dist
+
+
+def compress(data):
+    """Pack `data` as the game's own packer did: byte-identical for every block in the ROM."""
+    data = bytes(data)
+    bits, stream = [], bytearray()
+    p = 0
+    while p < len(data):
+        n, dist = _match(data, p)
+        if n == 1 or n == 2 and dist > 0x100:  # a far copy of 2 costs more than its bytes: both go out as they are
+            bits += [1] * n
+            stream += data[p : p + n]
+        elif n < 6 and dist <= 0x100:
+            bits += [0, 0, n - 2 >> 1, n - 2 & 1]
+            stream.append(0x100 - dist)
+        else:
+            bits += [0, 1]
+            stream += (0x2000 - dist | (n - 2 << 13 if n < 10 else 0)).to_bytes(2, "little")
+            if n >= 10:
+                stream.append(n - 1)
+        p += n
+    bits += [0, 1]
+    stream += bytes(3)
+    ctrl = bytearray()
+    for i in range(0, len(bits), 8):
+        ctrl.append(int("".join(map(str, bits[i : i + 8])).ljust(8, "0"), 2))
+    return b"\x06\x00\x00" + (6 + len(ctrl)).to_bytes(2, "little") + b"\x00" + bytes(ctrl) + bytes(stream)
 
 
 def scan(rom, start=0):

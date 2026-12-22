@@ -1,7 +1,10 @@
-"""build.py: check the dump, then write build/sd-f1-gp_en.sfc. No edits exist yet, so the output is the original ROM."""
+"""build.py: check the dump, take it apart, put it back together as build/sd-f1-gp_en.sfc.
+
+No edits exist yet, so the output is the original ROM (tests/test_identity.py)."""
 from pathlib import Path
 
 import check_rom
+import repack
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "SD F-1 Grand Prix (Japan).sfc"
@@ -9,7 +12,8 @@ OUT = ROOT / "build" / "sd-f1-gp_en.sfc"
 
 
 def build():
-    return ROM.read_bytes()
+    rom = ROM.read_bytes()
+    return repack.repack(rom, repack.unpack(rom))
 
 
 if __name__ == "__main__":

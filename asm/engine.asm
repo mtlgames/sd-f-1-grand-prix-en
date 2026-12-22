@@ -117,10 +117,7 @@ ClearBox:                       ; its own task: one line a frame (it was one cel
 ; ---- last staff roll: each driver's thanks as a sheet of 58 tiles over the font's kana ----
 ; The screen copies 8 rows of the map at $7F:2D00 + $400 * driver (+ $200 for a driver who did not win) to VRAM.
 ; Those rows hold the same tile numbers for everyone: the sheet that goes with them makes the difference.
-org $C25D0A : JSL EndingSheet
-
-org $C2A980
-EndingSheet:                    ; A = address of the rows; the arguments of !QueueDma for them are on the stack
+EndingSheet:                  ; A = address of the rows; the arguments of !QueueDma for them are on the stack
     SEC : SBC.w #$2D00          ; n * $200 -> n * $740
     STA.b $00
     LSR : STA.b $02             ; n * $100
@@ -137,6 +134,9 @@ EndingSheet:                    ; A = address of the rows; the arguments of !Que
 
 print "C2 end ", pc
 assert pc() <= $C2B000          ; from here on: the rolls
+; one block from $C2A800 on, without another org: asar does not notice code written over code
+
+org $C25D0A : JSL EndingSheet
 
 ; ---- rolls: moved to the commentary's old place ----
 org $C24ADC : PEA.w !StaffJp

@@ -77,6 +77,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | チチュウカイ | Mediterranean | | | |
 | キラウェアカザン | Mount Kilauea | | | |
 | ミルキー・ウェイ | Milky Way | | | |
+| スカイコース | Sky | | a course of its own, beside Sky Castle 1 and 2 | |
 | スカイ・キャッスル | Sky Castle | | the course; the place in the commentators' talk is the "Castle in the Sky" | |
 | てんくうのしろ | Castle in the Sky | | | |
 | フェニックス | Phoenix | | the course: the city in Arizona; the driver is フェニクス, also "Phoenix" | |

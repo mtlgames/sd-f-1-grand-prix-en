@@ -208,7 +208,7 @@ def options(tiles, tilemap):
     labels += [(row, 4, 9, text) for row, text in ((7, "Difficulty"), (13, "Button layout"), (19, "Erase all data"), (22, "Stereo or mono"),
                                                    (25, "Listen to music"), (28, "Back to title"))]
     labels += [(12, 14, 6, "Accelerate"), (13, 14, 5, "Brake"), (14, 14, 5, "Item"), (15, 14, 5, "Boost"), (16, 14, 5, "Vulcan"),
-               (18, 17, 9, "Are you sure?"), (19, 20, 2, "Yes"), (19, 25, 3, "No"), (22, 18, 4, "Stereo"), (22, 25, 4, "Mono")]
+               (18, 17, 9, "Are you sure?"), (19, 20, 2, "Yes"), (19, 25, 3, "  No"), (22, 18, 4, "Stereo"), (22, 25, 4, "Mono")]
     old = {(row, column + i) for row, column, cells, _ in labels for i in range(cells)}
     use = lambda cells: {struct.unpack_from("<H", tilemap, 2 * (32 * r + c))[0] & 0x3FF for r, c in cells}
     free = sorted(use(old) - use({(r, c) for r in range(32) for c in range(32)} - old) - {0})

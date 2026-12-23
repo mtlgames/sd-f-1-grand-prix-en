@@ -31,16 +31,17 @@ PER_SHEET = 3
 
 # Shots: three near the end; for scenes that move on, every STEP frames from FROM to the end.
 MOVING = {"demo": (180, 60), "grid": (400, 120), "grid_out": (400, 120), "podium": (240, 60), "gp_podium": (240, 60), "end_class": (200, 100),
-          "end_first": (300, 120), "end_world": (300, 120), "end_paradise": (300, 120), "end_note": (200, 60), "end_staff": (200, 100),
+          "end_first": (300, 120), "end_world": (300, 120), "end_paradise": (300, 120), "end_note": (200, 60), "end_staff": (200, 100), "end_staff_won": (760, 140),
           "time_result": (600, 90), "the_end": (380, 30), "shop_hello": (245, 30), "gp_licence": (300, 100), "crash_licence": (300, 100), "gp_names": (492, 104), "shop_bye": (380, 15),
           "ranking": (440, 40), "result": (240, 45)}
 
 # Other set-ups of a scene: name -> (scene, warp.lua settings)
 CASES = {f"files_d{n:02d}": ("file_list", {"DRIVER": n}) for n in range(14) if n != 3}  # file_list itself: 3, and 6 as player 2
 CASES |= {f"licence_d{n:02d}": ("crash_licence", {"DRIVER": n, "POKE": f"'7E9E1E*1={n:X}'"}) for n in range(6, 14)}  # in 1st place; licence_s to licence_d: 1-5
+CASES["end_staff_lost"] = "end_staff", {"POKE": "'7E9E1E*1=1'"}  # Mika, thanking last, as one who did not win
 # Stress: money and points with every digit in use
 MANY = {"POKE": "'7E9C40*16=270F,7E9C60*98=03E7'"}
-CASES |= {f"{s}_max": (s, MANY) for s in ("shop_1p", "shop_2p", "result", "ranking", "save_ok", "crash_licence", "podium")}
+CASES |= {f"{s}_max": (s, MANY) for s in ("shop_1p", "shop_2p", "ranking", "save_ok", "crash_licence", "podium")}
 
 
 def cases():
@@ -120,7 +121,7 @@ def tour(rom_path, todo, jobs, jp):
 
     def key(name):
         scene, _, _, end = todo[name]
-        return f"{digest} {todo[name]} {frames_of(scene, end)} {[s for s in setups if scene in s]}"
+        return f"{digest} {todo[name]} {frames_of(scene, end)} {[s for s in setups if scene in s] or setups}"  # not named: made in a loop
 
     def run(name):
         scene, settings, flag, end = todo[name]

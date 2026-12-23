@@ -103,7 +103,7 @@ two-row kanji tiles (`2B 2C` 日本, `2D` 南, `07 08` 富士), with the lower h
 |---|---|---|
 | `14373E` | mode select help, 5 pages of 0x800 bytes | Crash Race, World GP, Time Attack, Dog Fight, VS Match |
 | `106C0F` | Crash Race class result, 0x900 bytes | スーパーA to E class lines |
-| `1127F7`, `112A1B` | file screen driver names, two palettes | 14 names, 7 columns x 2 rows |
+| `1127F7`, `112A1B` | file screen driver names, two palettes | 14 names, 7 columns x 2 rows. The screen loads `112A1B` (`$C3:96DA`); nothing in the ROM points to `1127F7` |
 | `11EC23`, `11ECA1` | "which mode's records / which mode to play" | |
 | `11EE73` `11EF35` `11EFE9` `11F08F` `11F126` `11F1CD` | round select: America, Asia, Europe, Africa, World, Paradise | 5 course names each |
 | `11F25D` | field select (2P) | |

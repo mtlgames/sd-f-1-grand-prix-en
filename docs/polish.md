@@ -37,3 +37,6 @@ Minor findings of the text reviews (`tools/review.py` adds them). Tick when appl
   `c237` "Ah, so close." after a crash (now "Ah, what a pity.") and twice `c271` "And here" (now "And now"). Noted, not applied: `s02677C`
   "Don't. Fall. For. Me." and "take it on with me", `s026A63` "champiooon", `s025ED2` "a total genius", `c339` "got caught by", `c326` "uses the
   Boost", `c268` "off the track", `c305` "So, Imamiya-san!".
+- [x] Last review of the phase 8 text (2026-12-23): `ok`, no Critical or Important. Noted, not applied: `c309` "made any big changes".
+- [x] Chapter 6 again after a new line break in `s026042` (2026-12-23): `ok`. Noted, not applied: `s02677C` "take a chance on me", `s02634A`
+  "I don't know why, but".

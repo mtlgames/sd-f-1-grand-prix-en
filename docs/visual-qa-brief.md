@@ -37,6 +37,10 @@ Standing non-bugs, `ok`:
   tile of a script in `text/...` can be the box before its first letter;
 - one frame of a new portrait beside the old name in `end_staff`: the original has the same frame;
 - a driver's name alone on the last line, when the sentence with the longest name would not fit on one line;
+- "Africa" and "Europe" fill their plate in round select up to its right edge: letters sit in whole 8-pixel cells there, and the font has no
+  room left for shifted ones;
+- "Did not qualify" (`grid_out`) in two lines, its y next to the driver's hair: it has the 16 pixels of the original's kanji;
+- "SUPER" over the A of the class (`licence_s`) blinks, in the original too;
 - numbers that make no sense for the scene (0 points, position 1 for everyone): the tour sets scenes up with made-up results.
 
 ## Verdicts

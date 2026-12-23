@@ -2,3 +2,17 @@ c065	unused in the original: "[name] です。" with no priority byte, so only a
 c065_66	the same text under its second number, see c065
 c317	unused in the original as a script of its own: it is the second half of 316, whose own copy is shown; no priority byte, no [var] table holds it, no request for it
 c319	the same for 319, the second half of 318
+m1127F7_00	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_01	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_02	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_03	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_04	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_05	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_06	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_07	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_08	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_09	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_10	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_11	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_12	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there
+m1127F7_13	the block 1127F7 is a second copy no code or table points to; the names come from its twin 112A1B ($C3:96DA), all 14 seen there

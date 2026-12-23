@@ -114,6 +114,9 @@ local S = {
   end_paradise = { go = 0xA021, set = standings(crash { class = 5 }, 0), menu = 0xC838, mash = "b", stop = 0xC838 },
   end_note = { go = 0xB3F7, set = crash { class = 5 }, menu = 0xC83A },
   end_staff = { go = 0xB431, set = standings(crash { class = 5 }, 0), menu = 0xC83C },  -- staff roll in English; the 14 drivers' thanks, 420 frames each, the player's last
+  -- the same, but whoever is thanking is the champion: $C2:5CD3 compares the speaker with the first place
+  end_staff_won = { go = 0xB431, set = standings(crash { class = 5 }, 0), menu = 0xC83C,
+    exec = { [0xC25CD3] = { [0x7E9E1E] = function() return emu.getState()["cpu.a"] & 0xFF end } } },
 }
 -- file load, copy and erase, with a file to show: save in slot 1 first, then back to the file menu, n rows down
 for i, n in ipairs { "load", "copy", "erase" } do

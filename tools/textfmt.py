@@ -16,6 +16,7 @@ Entry fields: id, jp, en, and
     tail      rolls: the end of the last line, and the empty rows and end code after it
     above     rolls: per line, the codes and width of the row over it, which holds the voicing marks (width 0: empty row,
               the marks have cells of their own in the line)
+    down      rolls, English only: that many rows lower, taken from the tail (tools/english.py)
     blocks, row, col    tilemaps: LZ blocks with this text, and the cell where it starts
 
 In jp and en: [n] new line; [hira] / [kata] which kana the codes that follow mean (English needs neither); [XX] a raw byte

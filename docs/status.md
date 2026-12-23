@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started (phase 7, insert, fit, check, done 2026-12-23).
+- **Phase:** 9. Release: not started (phase 8, QA in the emulator, done 2026-12-23).
 - **Done:**
   - Phase 0: `rom.sha1`, instructions, decisions D1-D9, glossary rulings, `tools/check.py` + pre-commit hook, MesenCE qa-3 and asar 1.91.
   - Phase 1: `docs/re/` (start at its README) has the encoding, the commentary VM, all text ranges and pointer tables, the LZ format, the
@@ -27,8 +27,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 7: `tools/check.py` now also lints the text; `tests/test_engine.py` runs `tools/romdiff.py` on the English and the marker ROM (allowed ranges
     are listed there); `tests/test_extract.py` finds no kana word of 5+ left in the English ROM outside the old places nothing reads
     (`docs/re/engine.md`, Old text). `docs/polish.md` is fully ticked after three more review rounds (last one: no Critical or Important, 7 of 7 chapters `ok`).
-- **Next (phase 8):** tour the scenes for the visual-QA sheets (`vqa.py`, agent of D8), zoomed cold-boot shots of every row of `docs/re/graphics.md`,
-  `inkbox.py` for centred boxes, stress saves, `textcover.py`. Set the phase's `check` in `docs/status.json` first (its `$SKILL` form does not run here).
+  - Phase 8: `tools/tour.py` shows all 89 scenes and 28 more set-ups (every driver's name on a file and a licence card, full counters) on the English ROM,
+    95 of them beside the original, and all 332 commentary views in their box. All 298 sheets have an `ok` of the agent of D8; every row of
+    `docs/re/graphics.md` is on them in English. `textcover.py`: every text was seen, but for 17 nothing in the game reads (`docs/text_unshown.tsv`).
+    Fixed: the Grand Prix name slid out of its bar with each cursor move, the cat in the staff roll was cut in two, "Project Leader" touched the
+    name below, "No" and "Mono" were off-centre in the options, 22 lone last words, and `c237`, `c271`.
+- **Next (phase 9):** `tools/release.py` (skill's `assets/release.py`), README with the ROM hashes, agent playtest of every chapter.
+  - The full tour ran one build before the last. That one differs only in the options screen and the title popup's address, and those two were toured
+    again; so `qa_gate.py scope` may ask for more than has changed.
+  - After a change: rebuild, `tools/tour.py` (25 minutes), `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png"`, `todo --out-dir`, `vqa.py ... --jp
+    work/qa/tour_jp`, `check`. Sheets that look the same keep their `ok`. Settled non-bugs: `docs/visual-qa-brief.md`. Reviewers pass garbage that the
+    original shows too, so look at a new set-up yourself.
   - The text is final: a Minor style note is noted and closed (ruling in `docs/polish.md`).
   - Change a line: `python -X utf8 tools/batches.py fix FILE` (id, tab, English), rebuild, then `tools/review.py`: a changed chapter loses its verdict.
     To review an unchanged chapter again, move `work/qa/story/manifest.tsv.ok` away as well as its verdict: it remembers every text that ever passed.
@@ -48,7 +57,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Prior work:** no English patch found in two web searches; romhacking.net's own listing not opened.
 - **Open bugs:** none.
 - **Not verified:**
-  - `work/states/` holds all 81 scenes of the phase 6 build (2026-12-23): regenerate them (AGENTS.md, States) if phase 7 changes the ROM.
+  - `work/states/` is from the phase 6 build (2026-12-23, 81 scenes): regenerate before using it (AGENTS.md, States).
+  - The tour jumps to its scenes: no full race or championship was played through yet (phase 9's playtest).
   - Keyboard input in the Mesen window (unattended run, the test needs desktop focus). Key map in `tools/emu-config/`: arrows, X/Z/S/A = A/B/X/Y, Q/W = L/R, Enter = Start, Right Shift = Select.
   - Dump hash against No-Intro.
   - Who uses commentary scripts 317 and 319, and which kana set the fragments get from their caller (names are shown as katakana, 65/66 as hiragana).

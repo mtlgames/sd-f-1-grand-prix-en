@@ -54,7 +54,7 @@
       "phase": 8,
       "name": "QA in the emulator",
       "check": "python -X utf8 tools/build.py && python -X utf8 tools/skill.py emu.py build/sd-f1-gp_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke && python -X utf8 tools/skill.py textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv && python -X utf8 tools/skill.py qa_gate.py check work/qa/manifest.tsv work/qa/verdicts --polish docs/polish.md && python -X utf8 -m pytest -q tests/test_tour.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 9,

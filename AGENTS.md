@@ -6,7 +6,7 @@ Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester
 ## Commands (run from repo root)
 - Setup (once per clone): `git config core.hooksPath tools/hooks`; `python -X utf8 tools/skill.py fetch_emu.py mesen`; the same with `asar`
 - Build:    `python -X utf8 tools/build.py` -> build/sd-f1-gp_en.sfc (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py` (tests, text lint, fit, ROM diff; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/sd-f1-gp_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on MODE SELECT)
 - Warp:     `python -X utf8 tools/skill.py emu.py build/sd-f1-gp_en.sfc --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='shop_1p'" --frames 900 --sheet` (names: `tools/debug/scenes.tsv`; setups: `tools/debug/scenes.lua`); never ask the user to play to a scene
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/sd-f1-gp_en.sfc --warp tools/debug/warp.lua --out work/states --jobs 6` (state + proof shot of every scene; look at a new scene's shot, the flag proves only the menu)

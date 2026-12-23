@@ -9,6 +9,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
+import lz  # noqa: E402
 import repack  # noqa: E402
 import textfmt  # noqa: E402
 
@@ -82,8 +83,9 @@ def test_no_kana_left_in_the_text_maps(rom, unpacked, japanese):
                     or data[i] >= 0x80 and not data[i + 1] & 3], hex(at)
 
 
-def test_no_second_copy_of_a_known_word(rom, unpacked, japanese):
-    """Every kana word of 5+ codes, as text codes and as tiles, with and without its marks, nowhere else in the ROM or the blocks."""
+@pytest.fixture(scope="module")
+def found(japanese):
+    """Search a ROM and its blocks for every kana word of 5+ codes, as text codes and as tiles, with and without its marks."""
     words = {w for es in japanese.values() for e in es
              for w in re.findall("[ぁ-んァ-ヴー]+", re.sub(r"\[[^\]]*\]", " ", e["jp"]))}
     forms = {}
@@ -100,15 +102,36 @@ def test_no_second_copy_of_a_known_word(rom, unpacked, japanese):
                 forms[bytes(c + (0x20 if hira else -0x20) & 0xFF for c in codes)] = w
     assert len(forms) > 300
 
-    def found(rom, blocks):
+    def search(rom, blocks):
         data = b"".join(d for _, d in blocks.values())
         # Only runs of 5+ codes from $80 up can hold a word: searching those is fast.
         runs = b"\0".join(r for p in (rom, rom[::2], rom[1::2], data, data[::2], data[1::2])
                           for r in re.findall(rb"[\x80-\xff]{5,}", p) if len(set(r)) > 2)
         return [(w, code.hex()) for code, w in forms.items() if code in runs]
 
+    return search
+
+
+def test_no_second_copy_of_a_known_word(rom, unpacked, japanese, found):
     assert len(found(rom, unpacked["blocks"])) > 150  # the search works
     assert not found(*wipe(rom, unpacked, japanese))
+
+
+def test_no_japanese_word_is_left_in_the_english_rom(rom, unpacked, found):
+    """Only the old places of text that moved still hold any; their readers are repointed (docs/re/engine.md, Old text)."""
+    new = bytearray(build.build())
+    blocks = {}
+    for at in unpacked["blocks"]:
+        far = new[at + 2]  # bank of a block that moved: its header is absolute, 6 bytes before the control stream
+        start = (far - 0xC0 << 16) + int.from_bytes(new[at : at + 2], "little") - 6 if far else at
+        blocks[at] = 0, bytes(lz.decompress(new, start)[0])
+    assert not found(b"", blocks)
+    assert found(new, {})
+    for start, end in ((0x02A800, 0x02E32F), repack.TABLES["gp_names"][2:], *textfmt.ROLLS.values()):
+        for i in range(start, end):
+            if new[i] == rom[i]:
+                new[i] = 0
+    assert not found(bytes(new), {})
 
 
 def test_english_goes_into_the_rom(rom, unpacked, japanese):

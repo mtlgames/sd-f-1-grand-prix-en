@@ -28,6 +28,14 @@ Tests: `tests/test_engine.py` (what may change in the first 2 MB, moved blocks, 
 | `$C37C22` -> `GpName` | 12 ready-made tiles to VRAM `$5E00` (sprite tiles `$1E0`-`$1EB`) each frame | Grand Prix names |
 | `$C2016E` `$C201CC` `$C23345` `$C233A7` (+6, +15) | kana offsets -> 0 | driver name strings are tile numbers |
 
+## Old text (checked 2026-12-23)
+
+- Japanese is still in the ROM at `$02:A800`-`E32F` (commentary; the rolls overwrote part of it), `$02:4D79`-`716B` and `$02:8C1F`-`8D38`
+  (rolls, endings, epilogue) and `$03:917F`-`9292` (Grand Prix names). Nothing reads it: every `LDA long`, `PEA`, `LDA/LDX/LDY #` and
+  indexed read of those places in the code banks is one of the hooks above. The one left, `LDA $9157,y` at `$C37C26`, sits behind the `JML` to `GpName`.
+- `tests/test_extract.py` finds no other Japanese word (5+ kana) in the English ROM and none in its 372 blocks. Shorter words are not searched.
+- No branch, `JMP` or `JSR` within 4 KB lands inside the three hooks that replace more than one instruction (`$C27FCB`, `$C280DA`, `$C37C22`).
+
 ## Limits for the text
 
 `docs/boxes.tsv` has the measured width of every box; `tools/fit.py` checks each line and `tools/build.py` refuses a misfit.

@@ -16,6 +16,7 @@ import graphics  # noqa: E402
 import lz  # noqa: E402
 import marker  # noqa: E402
 import repack  # noqa: E402
+import romdiff  # noqa: E402
 import textfmt  # noqa: E402
 import thinfont  # noqa: E402
 
@@ -43,8 +44,12 @@ def entry(files, i):
     return next(e for es in files.values() for e in es if e["id"] == i)
 
 
-def test_only_the_planned_places_change(rom, new, files):
-    allowed = [(0x7FD7, 0x7FD8), (0x7FDC, 0x7FE0), (0x011324, 0x011326),
+@pytest.mark.parametrize("marked", [False, True])
+def test_only_the_planned_places_change(rom, new, files, marked):
+    if not marked:
+        new, files = build.build(), textfmt.load()
+    allowed = [(0x200000, 0x240000),  # banks $E0-$E3; the rest of the new 2 MB stays $FF
+               (0x7FD7, 0x7FD8), (0x7FDC, 0x7FE0), (0x011324, 0x011326),
                (0x02A800, 0x02E32F), (0x03DDE0, 0x03DE80),                       # new code, rolls
                *((a, a + 4) for a in (0x027DDE, 0x027DE3, 0x027E67, 0x027E73, 0x027EAC, 0x027EBF, 0x027F5A, 0x027F86, 0x027F9B,
                                       0x02803E, 0x028047, 0x028081, 0x025D0A, 0x037C22)),
@@ -58,10 +63,7 @@ def test_only_the_planned_places_change(rom, new, files):
     unpacked = {at: (end, bytearray(data)) for at, end, data in lz.scan(rom)}
     allowed += [(at, at + len(data)) for at, data in graphics.draw(rom, unpacked).items()]
     allowed += [(at, unpacked[at][0]) for at, _, data in lz.scan(rom) if unpacked[at][1] != data]
-    ok = bytearray(len(rom))
-    for s, e in allowed:
-        ok[s:e] = b"\1" * (e - s)
-    assert len(new) == 0x400000 and not [hex(i) for i in range(len(rom)) if new[i] != rom[i] and not ok[i]]
+    assert len(new) == 0x400000 and not romdiff.check(rom, new, [range(s, e) for s, e in allowed], [])[0]
 
 
 def test_scripts_and_font_are_where_the_code_reads_them(new, files):

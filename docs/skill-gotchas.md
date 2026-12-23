@@ -13,3 +13,4 @@ One line each: the skill file it belongs in, then the fact.
 - `references/pipeline.md` Extract: `rom[x:][:2]` copies the rest of the ROM (2 MB) on every read; inside a loop over pointers it turned a 1-second extraction into minutes. Slice `rom[x:x+2]`.
 - `references/pipeline.md` Extract: never `assert a == b` on whole ROMs or blocks in pytest: on a mismatch it spends minutes describing the difference. Compare a list of differing offsets.
 - `references/pipeline.md` Extract: a round trip also passes with wrong letters (two table entries swapped or overwriting each other): read a sample of every file by eye.
+- `references/translation.md` Review: a fresh reviewer always finds new Minor style notes, some undoing the round before (`c026`, `c296`); rule early that only Critical or Important changes a line, or the story pass never ends.

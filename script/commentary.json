@@ -27,7 +27,7 @@
   "at": "02AAD1",
   "priority": 1,
   "jp": "[mouth 10 11][hira]おっと、ここで[wait 20][hira]「[kata]レース[hira]のてつじん」が[n]なぐりこみかー[kata]ッ!![wait 60][mouth 0 0][face 11][hira][mouth 2 3]いや、たいへんなことに[n]なりました。[wait 40][hira]おうじゃけっていせん[n][kata]「ワールドラウンド」[hira]が[wait 60][hira]ひらかれる もようです![wait 20][mouth 0 0][face 0][mouth 8 9][hira]ひきつづきじっきょうを[n]おつたえします![wait 60][mouth 0 0][face 8][mouth 0 1][hira]かいせつもよろしくおねがいします。[wait 60][goto 1]",
-  "en": "[mouth 10 11]Wait, what's this?[wait 20]The \"Iron Racers\"[n]have stormed in!![wait 60][mouth 0 0][face 11][mouth 2 3]Well, this is[n]quite a situation.[wait 40]It looks like the title[n]will be decided in the[wait 60]\"World Round\"![wait 60][mouth 0 0][face 0][mouth 8 9]I'll be with you[n]all the way![wait 60][mouth 0 0][face 8][mouth 0 1]And I'll be here[n]with the analysis.[wait 60][goto 1]"
+  "en": "[mouth 10 11]Wait, what's this?[wait 20]The \"Iron Racers\"[n]have stormed in!![wait 60][mouth 0 0][face 11][mouth 2 3]Well, this is[n]quite a situation.[wait 40]It looks like the title[n]will come down to[wait 60]the \"World Round\"![wait 60][mouth 0 0][face 0][mouth 8 9]I'll be with you[n]all the way![wait 60][mouth 0 0][face 8][mouth 0 1]And I'll be here[n]with the analysis.[wait 60][goto 1]"
  },
  {
   "id": "c003",
@@ -237,7 +237,7 @@
   "at": "02AFA8",
   "priority": 1,
   "jp": "[mouth 0 1][hira]たいしたものです。[wait 40][hira]これからのかつやくが[n][hira]きたいできますね。[wait 60][goto 1]",
-  "en": "[mouth 0 1]Very impressive.[wait 40]I expect more great[n]things to come.[wait 60][goto 1]"
+  "en": "[mouth 0 1]Very impressive.[wait 40]I expect more great[n]things from you.[wait 60][goto 1]"
  },
  {
   "id": "c024",
@@ -267,7 +267,7 @@
   "at": "02B040",
   "priority": 1,
   "jp": "[mouth 0 1][hira]いいはしりでしたね。[n]かんどうしました。[wait 60][hira]これでしんの[kata]チャンピオン[hira]になったわけです。[wait 60][hira]ほんとうにおめでとう。[wait 40][goto 1]",
-  "en": "[mouth 0 1]That was fine driving.[n]I was moved.[wait 60]And so we have[n]our true champion.[wait 60]Congratulations, truly.[wait 40][goto 1]"
+  "en": "[mouth 0 1]That was fine driving.[n]I was moved.[wait 60]And so we have[n]our true champion.[wait 60]Truly, congratulations.[wait 40][goto 1]"
  },
  {
   "id": "c027",
@@ -724,7 +724,7 @@
   ],
   "at": "02B4E2",
   "jp": "[mouth 0 1][hira]あっと、[n][hira]おしいですね。[wait 60][ret]",
-  "en": "[mouth 0 1]Ah, what a pity.[wait 60][ret]"
+  "en": "[mouth 0 1]Ah, so close.[wait 60][ret]"
  },
  {
   "id": "c238",
@@ -944,7 +944,7 @@
   "at": "02B94C",
   "priority": 1,
   "jp": "[mouth 0 1][hira]この[kata]コース[hira]は[hira]とちゅうで[wait 40][hira]ろめんじょうきょう が[n][hira]かわります。[wait 60][hira]すなちで あしを[n][hira]とられないよう[wait 40][hira]きをつけなければなりません[wait 60][goto 1]",
-  "en": "[mouth 0 1]On this course, the surface[n]changes along the way.[wait 60]Be careful not to[n]lose grip on the sand.[wait 60][goto 1]"
+  "en": "[mouth 0 1]On this course, the surface[n]changes along the way.[wait 60]Be careful the sand[n]doesn't bog you down.[wait 60][goto 1]"
  },
  {
   "id": "c233",
@@ -1113,7 +1113,7 @@
   "at": "02BE4B",
   "priority": 1,
   "jp": "[mouth 9 8][hira]さあ、いまみやさん![wait 40][hira]さっそく ですが[n][kata][var 0 83][hira] が、[wait 30][kata]ポール[hira]を とっています。[wait 60][mouth 1 0][hira]いや、きのうの[n][kata][var 0 83][hira] は、[wait 30][hira]なかなか よかったですよ。[wait 60][goto 1]",
-  "en": "[mouth 9 8]Well now, Imamiya-san![wait 40]Let's get right to it.[n][var 0 83][wait 30]has taken pole.[wait 60][mouth 1 0]Yes, yesterday[n][var 0 83][wait 30]looked pretty good.[wait 60][goto 1]"
+  "en": "[mouth 9 8]Well now, Imamiya-san![wait 40]Let's get right to it.[n][var 0 83][wait 30]has taken pole.[wait 60][mouth 1 0]Well, yesterday[n][var 0 83][wait 30]looked pretty good.[wait 60][goto 1]"
  },
  {
   "id": "c314",
@@ -1193,7 +1193,7 @@
   "at": "02C0D8",
   "priority": 5,
   "jp": "[clear][mouth 10 11][face 0][voice 37][hira]まもなく[kata]スタート[hira]です。[wait 20][hira]さあ、[n][voice 38][voice 39][voice 40][kata]レッドシグナル[hira]が[hira]ともる[wait 5][kata]グリーンシグナル[n][hira]に かわった![wait 40][mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20]And now,[n][voice 38][voice 39][voice 40]the red lights come on![wait 20]The lights[n]turn green![wait 40][mouth 8 9][face 0]The [var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20]And now,[n][voice 38][voice 39][voice 40]the red lights come on![wait 20]And they[n]turn green![wait 40][mouth 8 9][face 0]The [var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
  },
  {
   "id": "c312",
@@ -1233,7 +1233,7 @@
   "at": "02C230",
   "priority": 4,
   "jp": "[clear][mouth 10 11][face 2][voice 15][hira]おっと、[kata][var 0 69][voice 16][hira] が、[n][voice 6][kata]コース[hira]を はずした!![wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][face 2][voice 15]Oh! [var 0 69][voice 16][n][voice 6]has gone off course!![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][face 2][voice 15]Oh! [var 0 69][voice 16][n][voice 6]has gone off the track!![wait 60][goto 1]"
  },
  {
   "id": "c264",
@@ -1273,7 +1273,7 @@
   "at": "02C2F6",
   "priority": 1,
   "jp": "[mouth 2 3][kata][var 0 83][voice 88]、ダメージ[hira]は[n][hira]どうでしょうか!![wait 60][mouth 8 9][kata][var 0 69]、[var 1 248][goto 1]",
-  "en": "[mouth 2 3][var 0 83]![voice 88][n]How bad is the damage!?[wait 60][mouth 8 9][var 0 69]...[wait 30][var 1 248][goto 1]"
+  "en": "[mouth 2 3][var 0 83]'s car![voice 88][n]How bad is the damage!?[wait 60][mouth 8 9][var 0 69]...[wait 30][var 1 248][goto 1]"
  },
  {
   "id": "c268",
@@ -1283,7 +1283,7 @@
   "at": "02C32E",
   "priority": 4,
   "jp": "[clear][mouth 17 18][voice 108][hira]みやけさん、[n][kata][var 0 105][kata]、[wait 5][voice 109][kata]コース[hira]から[n][hira]らっかしたもようです![wait 90][mouth 2 3][kata][var 0 69][n][voice 48][hira]ですね![wait 60][mouth 2 3][voice 89][hira]これはいけませんね。[wait 60][goto 1]",
-  "en": "[clear][mouth 17 18][voice 108]Miyake-san,[n][var 0 105][wait 30][voice 109]seems to have fallen[n]off the course![wait 90][mouth 2 3]That's [var 0 69],[n][voice 48]all right![wait 60][mouth 2 3][voice 89]This is not good.[wait 60][goto 1]"
+  "en": "[clear][mouth 17 18][voice 108]Miyake-san,[n][var 0 105][wait 30][voice 109]seems to have fallen[n]off the course![wait 90][mouth 2 3]That's [var 0 69]'s[n][voice 48]car![wait 60][mouth 2 3][voice 89]This is not good.[wait 60][goto 1]"
  },
  {
   "id": "c269",
@@ -1393,7 +1393,7 @@
   "at": "02C6B1",
   "priority": 3,
   "jp": "[clear][mouth 8 9][voice 10][kata]ピットレポート[hira]の[n][hira]かわいさん、[wait 40][voice 4][hira]いまのじょうきょうを[n][hira]おしえてください。[wait 60][mouth 17 18][voice 106][hira]かく[kata]チーム[voice 107][hira]、とくに かわった[hira]へんこうは ないようです。[wait 60][mouth 17 18][voice 116][kata]ピット[hira]からは[n][hira]いじょうです。[wait 60][mouth 9 8][voice 46][kata]ピットレポート[hira]の[n][hira]かわいさん でした。[wait 60][goto 1]",
-  "en": "[clear][mouth 8 9][voice 10]Kawai-san[n]in the pits,[wait 40][voice 4]how do things[n]look right now?[wait 60][mouth 17 18][voice 106]The teams[voice 107] don't seem to[n]have made big changes.[wait 60][mouth 17 18][voice 116]That's all[n]from the pits.[wait 60][mouth 9 8][voice 46]That was Kawai-san[n]with the pit report.[wait 60][goto 1]"
+  "en": "[clear][mouth 8 9][voice 10]Kawai-san[n]in the pits,[wait 40][voice 4]how do things[n]look right now?[wait 60][mouth 17 18][voice 106]The teams[voice 107] don't seem to[n]have made major changes.[wait 60][mouth 17 18][voice 116]That's all[n]from the pits.[wait 60][mouth 9 8][voice 46]That was Kawai-san[n]with the pit report.[wait 60][goto 1]"
  },
  {
   "id": "c225",
@@ -1423,7 +1423,7 @@
   "at": "02C80F",
   "priority": 3,
   "jp": "[clear][mouth 17 18][kata][var 0 191][hira] を[n][hira]しよう しています。[wait 60][voice 116][kata]ピット[hira]からは[n][hira]いじょう です。[wait 60][goto 1]",
-  "en": "[clear][mouth 17 18]They're now running:[n][var 0 191].[wait 60][voice 116]That's all[n]from the pits.[wait 60][goto 1]"
+  "en": "[clear][mouth 17 18]They're now using:[n][var 0 191].[wait 60][voice 116]That's all[n]from the pits.[wait 60][goto 1]"
  },
  {
   "id": "c322",
@@ -1473,7 +1473,7 @@
   "at": "02C92F",
   "priority": 1,
   "jp": "[mouth 10 11][face 2][hira][voice 15]おっと、ここで[n][kata][var 0 69][wait 20][kata][var 1 97][n][voice 41]アイテム[hira]を つかった![wait 60][mouth 1 0][voice 84][hira]きょうこうさくに[n][hira]でましたね。[wait 60][goto 1]",
-  "en": "[mouth 10 11][face 2][voice 15]Oh! And now [var 0 69][wait 20]uses an item:[n][var 1 97]![voice 41][wait 60][mouth 1 0][voice 84]A bold strategy.[wait 60][goto 1]"
+  "en": "[mouth 10 11][face 2][voice 15]Oh! And now [var 0 69][wait 20]uses an item:[n][var 1 97]![voice 41][wait 60][mouth 1 0][voice 84]Now that's aggressive.[wait 60][goto 1]"
  },
  {
   "id": "c324",
@@ -1563,7 +1563,7 @@
   "at": "02CBF0",
   "priority": 1,
   "jp": "[mouth 10 11][face 2][hira]おっと、[n][kata][var 0 83][hira] が、[wait 30][kata]マグネット[hira]にあたってしまった![wait 30][face 0][hira]これはいけません![wait 60][goto 1]",
-  "en": "[mouth 10 11][face 2]Oh! [var 0 83][wait 30]ran right into[n]a Magnet![wait 30][face 0]This is not good![wait 60][goto 1]"
+  "en": "[mouth 10 11][face 2]Oh! [var 0 83][wait 30]got caught by[n]a Magnet![wait 30][face 0]This is not good![wait 60][goto 1]"
  },
  {
   "id": "c339",
@@ -1633,7 +1633,7 @@
   "at": "02CE51",
   "priority": 3,
   "jp": "[clear][mouth 8 9][kata][var 0 69][voice 31][hira]、げんざい[n][var 1 206][voice 32][hira]ばんて です。[wait 60][goto 1]",
-  "en": "[clear][mouth 8 9][var 0 69][voice 31][n]is in position [var 1 206][voice 32].[wait 60][goto 1]"
+  "en": "[clear][mouth 8 9][var 0 69][voice 31][n]is now in position [var 1 206][voice 32].[wait 60][goto 1]"
  },
  {
   "id": "c280",
@@ -1663,7 +1663,7 @@
   "at": "02CED2",
   "priority": 3,
   "jp": "[clear][mouth 10 11][voice 29][hira]ここで[n][kata][var 0 69][voice 30][hira]が いった![wait 40][mouth 0 1][voice 96][hira]やりますね!![wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][voice 29]And here[n][var 0 69][voice 30] makes a move![wait 40][mouth 0 1][voice 96]Nicely done!![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][voice 29]And there goes[n][var 0 69][voice 30]![wait 40][mouth 0 1][voice 96]Nicely done!![wait 60][goto 1]"
  },
  {
   "id": "c283",
@@ -1673,7 +1673,7 @@
   "at": "02CF0B",
   "priority": 3,
   "jp": "[clear][mouth 10 11][voice 29][hira]ここで[n][kata][var 0 69][voice 30][hira]が いった![wait 5][kata][var 0 69][voice 30][hira]が いった![wait 40][mouth 0 1][voice 97][hira]なかなかいいですよ!![wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][voice 29]And here[n][var 0 69][voice 30] makes a move![wait 20][var 0 69][voice 30] makes a move![wait 40][mouth 0 1][voice 97]Looking pretty good!![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][voice 29]And there goes[n][var 0 69][voice 30]![wait 20]There goes [var 0 69][voice 30]![wait 40][mouth 0 1][voice 97]Looking pretty good!![wait 60][goto 1]"
  },
  {
   "id": "c284",
@@ -1683,7 +1683,7 @@
   "at": "02CF5E",
   "priority": 3,
   "jp": "[clear][mouth 10 11][voice 29][hira]ここで[n][kata][var 0 69][voice 30][hira]が いった![wait 5][kata][var 0 69][voice 30][hira]が いった![wait 40][mouth 0 1][voice 86][hira]まずまずですよ!![wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][voice 29]And here[n][var 0 69][voice 30] makes a move![wait 20][var 0 69][voice 30] makes a move![wait 40][mouth 0 1][voice 86]Not too bad!![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][voice 29]And there goes[n][var 0 69][voice 30]![wait 20]There goes [var 0 69][voice 30]![wait 40][mouth 0 1][voice 86]Not too bad!![wait 60][goto 1]"
  },
  {
   "id": "c285",

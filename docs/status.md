@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phase 6, translate, done 2026-12-23).
+- **Phase:** 8. QA in the emulator: not started (phase 7, insert, fit, check, done 2026-12-23).
 - **Done:**
   - Phase 0: `rom.sha1`, instructions, decisions D1-D9, glossary rulings, `tools/check.py` + pre-commit hook, MesenCE qa-3 and asar 1.91.
   - Phase 1: `docs/re/` (start at its README) has the encoding, the commentary VM, all text ranges and pointer tables, the LZ format, the
@@ -24,10 +24,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     in `tests/test_engine.py`, and compared with the original on screen, with and without stored times. The drawn labels (`docs/re/graphics.md`, rows 2-11)
     are English too, through `tools/graphics.py` and already in the build; row 1, the title logo, stays Japanese (D5).
     Course and area names too long for the 8x8 letters are drawn narrow by `tools/menufont.py`.
-- **Next (phase 7):** one command for all checks, `romdiff.py` against the allowed ranges (list in `tests/test_engine.py`), put `batches.py lint` in `tools/check.py`.
+  - Phase 7: `tools/check.py` now also lints the text; `tests/test_engine.py` runs `tools/romdiff.py` on the English and the marker ROM (allowed ranges
+    are listed there); `tests/test_extract.py` finds no kana word of 5+ left in the English ROM outside the old places nothing reads
+    (`docs/re/engine.md`, Old text). `docs/polish.md` is fully ticked after three more review rounds (last one: no Critical or Important, 7 of 7 chapters `ok`).
+- **Next (phase 8):** tour the scenes for the visual-QA sheets (`vqa.py`, agent of D8), zoomed cold-boot shots of every row of `docs/re/graphics.md`,
+  `inkbox.py` for centred boxes, stress saves, `textcover.py`. Set the phase's `check` in `docs/status.json` first (its `$SKILL` form does not run here).
+  - The text is final: a Minor style note is noted and closed (ruling in `docs/polish.md`).
   - Change a line: `python -X utf8 tools/batches.py fix FILE` (id, tab, English), rebuild, then `tools/review.py`: a changed chapter loses its verdict.
     To review an unchanged chapter again, move `work/qa/story/manifest.tsv.ok` away as well as its verdict: it remembers every text that ever passed.
-  - Nine open style notes at the end of `docs/polish.md`: apply or decide them together, then one review round.
+  - Emulator runs queue for machine-wide slots shared with other projects (`EMU_SLOTS`): a full scene regeneration can take over 20 minutes.
   - Limits: `docs/boxes.tsv`; rules for `[n]`, `[wait]`, `[var]`: end of `docs/re/engine.md`. `tools/build.py` and `tools/check.py` refuse a misfit.
   - 14 full and 14 short driver names share 128 tiles, so a longer spelling can stop the build.
   - `"keep": true` = already English (English staff roll, region warning, debug menus).

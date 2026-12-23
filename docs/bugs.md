@@ -21,5 +21,10 @@ What the agent playtests found (phase 9), ticked when fixed or ruled. Evidence: 
 
 ## 2026-12-24, build of v1.0
 
-Nothing new (f_rest, f_save). The sign, the Relay labels and Time/Fight were seen right in play. The clearing of the box: two races of 6000 frames,
-a shot every 45, no line over another.
+- [x] g_asia 0031: "The Suzuka is getting under way!" in Crash Race. The start lines are shared with World GP. "The" is now part of the Grand Prix
+  names (`c125`-`c144`), so a course name comes without it. Seen right in both modes.
+- [x] g_asia 0075: the "j" of "Kilimanjaro" is hard to read in the small menu font. Ruled: right letter, 8x8 font (`docs/re/engine.md`).
+
+f_rest and f_save found nothing. The sign, the Relay labels and Time/Fight were seen right in play. The clearing of the box: two races of 6000 frames,
+a shot every 45, no line over another. The presses of b_finale and c_gp were played again on this build from start to end: every step reached the same
+screen as before.

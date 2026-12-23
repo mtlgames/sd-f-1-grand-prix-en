@@ -40,3 +40,5 @@ Minor findings of the text reviews (`tools/review.py` adds them). Tick when appl
 - [x] Last review of the phase 8 text (2026-12-23): `ok`, no Critical or Important. Noted, not applied: `c309` "made any big changes".
 - [x] Chapter 6 again after a new line break in `s026042` (2026-12-23): `ok`. Noted, not applied: `s02677C` "take a chance on me", `s02634A`
   "I don't know why, but".
+- [x] Chapters 2 and 5 again after "The" moved from the start lines into the Grand Prix names (2026-12-24): `ok`. Noted, not applied, all on lines
+  unchanged since the last review: `c260` "just short", `c237` "Ah, what a pity" (chosen in phase 8), `c231` "very", `c298` "nicely done".

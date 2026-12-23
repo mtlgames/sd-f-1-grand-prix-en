@@ -32,11 +32,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `docs/re/graphics.md` is on them in English. `textcover.py`: every text was seen, but for 17 nothing in the game reads (`docs/text_unshown.tsv`).
     Fixed: the Grand Prix name slid out of its bar with each cursor move, the cat in the staff roll was cut in two, "Project Leader" touched the
     name below, "No" and "Mono" were off-centre in the options, 22 lone last words, and `c237`, `c271`.
-  - Phase 9: `tools/release.py --version 1.0` passes from build to zip: `release/SD_F-1_Grand_Prix_EN_v1.0.zip` (patched ROM SHA-1 `489f606e...`).
-    Agents played, from a cold boot: Crash Race's America Round by hand, the later rounds to the ending, all 16 World GP races to THE END, losing
-    and retiring, both 2-player modes, Time Attack and the save files. Most races were ended with `tools/debug/cheat.lua`. Four faults found and
-    fixed, the rest ruled: `docs/bugs.md`. After the fixes the whole tour ran again (298 sheets `ok`) and all 90 scene states were made anew.
-    The season, the later rounds and the hand-driven race were played on the build before those fixes; the fixed parts were played again after.
+  - Phase 9: `tools/release.py --version 1.0` passes from build to zip: `release/SD_F-1_Grand_Prix_EN_v1.0.zip` (patched ROM SHA-1 `fbb07594...`).
+    Agents played all six Crash Race rounds to the ending, all 16 World GP races to THE END, losing and retiring, the 2-player modes, Time Attack and
+    the save files. Most races were ended with `tools/debug/cheat.lua`. Five faults found and fixed, the rest ruled: `docs/bugs.md`. The whole tour ran
+    again on the final build. That build differs from the one played last only in where the word "The" is stored (last fix in `docs/bugs.md`);
+    the hand-driven race and the losing paths were played one build earlier still, before the first four fixes.
 - **Next:** publishing is the owner's step (Waiting on the user, below). After that, bug reports from players.
   - After a change: rebuild, `tools/tour.py` (25 minutes), `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png"`, `todo --out-dir`, `vqa.py ... --jp
     work/qa/tour_jp`, `check`. Sheets that look the same keep their `ok`. Settled non-bugs: `docs/visual-qa-brief.md`. Reviewers pass garbage that the

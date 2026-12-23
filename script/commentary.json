@@ -1093,7 +1093,7 @@
   "at": "02BD5F",
   "priority": 1,
   "jp": "[mouth 9 8][kata][var 0 125][wait 30][voice 13][hira]だい[var 0 175][voice 14][hira]せん の[n][hira]もようを おつたえします。[wait 40][voice 35][hira]じっきょうは いつもの[n][hira]わたし、みやけ と、[wait 5][voice 36][hira]かいせつの[n][hira]いまみやさん です。[wait 60][goto 240]",
-  "en": "[mouth 9 8]The [var 0 125]![wait 30][voice 13]We bring you round [var 0 175][voice 14][n]of the season.[wait 40][voice 35]I'm Miyake,[n]your commentator as always,[wait 30][voice 36]and our analyst[n]is Imamiya-san.[wait 60][goto 240]"
+  "en": "[mouth 9 8][var 0 125]![wait 30][voice 13]We bring you round [var 0 175][voice 14][n]of the season.[wait 40][voice 35]I'm Miyake,[n]your commentator as always,[wait 30][voice 36]and our analyst[n]is Imamiya-san.[wait 60][goto 240]"
  },
  {
   "id": "c304",
@@ -1183,7 +1183,7 @@
   "at": "02C05B",
   "priority": 5,
   "jp": "[clear][mouth 10 11][face 0][voice 37][hira]まもなく[kata]スタート[hira]です。[wait 20][voice 38][voice 39][voice 40][kata]シグナル[hira]がともって、[wait 5][kata]グリーン[hira]に かわっていく![wait 40][mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20][voice 38][voice 39][voice 40]The lights come on,[wait 20]and they turn green![wait 40][mouth 8 9][face 0]The [var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20][voice 38][voice 39][voice 40]The lights come on,[wait 20]and they turn green![wait 40][mouth 8 9][face 0][var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
  },
  {
   "id": "c311",
@@ -1193,7 +1193,7 @@
   "at": "02C0D8",
   "priority": 5,
   "jp": "[clear][mouth 10 11][face 0][voice 37][hira]まもなく[kata]スタート[hira]です。[wait 20][hira]さあ、[n][voice 38][voice 39][voice 40][kata]レッドシグナル[hira]が[hira]ともる[wait 5][kata]グリーンシグナル[n][hira]に かわった![wait 40][mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20]And now,[n][voice 38][voice 39][voice 40]the red lights come on![wait 20]And they[n]turn green![wait 40][mouth 8 9][face 0]The [var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20]And now,[n][voice 38][voice 39][voice 40]the red lights come on![wait 20]And they[n]turn green![wait 40][mouth 8 9][face 0][var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
  },
  {
   "id": "c312",
@@ -1203,7 +1203,7 @@
   "at": "02C165",
   "priority": 5,
   "jp": "[clear][mouth 10 11][face 0][voice 37][hira]まもなく[kata]スタート[hira]です。[wait 20][voice 38][voice 39][voice 40][kata]レッドシグナル![wait 5][hira]そして[kata]グリーンシグナル![wait 60][mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
-  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20][voice 38][voice 39][voice 40]Red lights![wait 20]And now they're green![wait 60][mouth 8 9][face 0]The [var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
+  "en": "[clear][mouth 10 11][face 0][voice 37]The start is moments away.[wait 20][voice 38][voice 39][voice 40]Red lights![wait 20]And now they're green![wait 60][mouth 8 9][face 0][var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
  },
  {
   "id": "c222",
@@ -1213,7 +1213,7 @@
   "at": "02C1DD",
   "priority": 1,
   "jp": "[mouth 8 9][face 0][kata][var 0 125][wait 20][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
-  "en": "[mouth 8 9][face 0]The [var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
+  "en": "[mouth 8 9][face 0][var 0 125][wait 20][voice 1]is getting under way![wait 60][goto 1]"
  },
  {
   "id": "c313",
@@ -1223,7 +1223,7 @@
   "at": "02C207",
   "priority": 1,
   "jp": "[mouth 8 9][face 0][kata][var 0 125][n][voice 1][hira]いよいよ[kata]スタート[hira]です。[wait 60][goto 1]",
-  "en": "[mouth 8 9][face 0]The [var 0 125][n][voice 1]is getting under way![wait 60][goto 1]"
+  "en": "[mouth 8 9][face 0][var 0 125][n][voice 1]is getting under way![wait 60][goto 1]"
  },
  {
   "id": "c263",
@@ -2734,7 +2734,7 @@
   ],
   "at": "02E178",
   "jp": "ブラジルGP[ret]",
-  "en": "Brazilian GP[ret]"
+  "en": "The Brazilian GP[ret]"
  },
  {
   "id": "c126",
@@ -2743,7 +2743,7 @@
   ],
   "at": "02E181",
   "jp": "アルゼンチンGP[ret]",
-  "en": "Argentine GP[ret]"
+  "en": "The Argentine GP[ret]"
  },
  {
   "id": "c127",
@@ -2752,7 +2752,7 @@
   ],
   "at": "02E18B",
   "jp": "サンマリノGP[ret]",
-  "en": "San Marino GP[ret]"
+  "en": "The San Marino GP[ret]"
  },
  {
   "id": "c128",
@@ -2761,7 +2761,7 @@
   ],
   "at": "02E193",
   "jp": "スペインGP[ret]",
-  "en": "Spanish GP[ret]"
+  "en": "The Spanish GP[ret]"
  },
  {
   "id": "c129",
@@ -2770,7 +2770,7 @@
   ],
   "at": "02E19B",
   "jp": "モナコGP[ret]",
-  "en": "Monaco GP[ret]"
+  "en": "The Monaco GP[ret]"
  },
  {
   "id": "c130",
@@ -2779,7 +2779,7 @@
   ],
   "at": "02E1A1",
   "jp": "カナダGP[ret]",
-  "en": "Canadian GP[ret]"
+  "en": "The Canadian GP[ret]"
  },
  {
   "id": "c131",
@@ -2788,7 +2788,7 @@
   ],
   "at": "02E1A8",
   "jp": "フランスGP[ret]",
-  "en": "French GP[ret]"
+  "en": "The French GP[ret]"
  },
  {
   "id": "c132",
@@ -2797,7 +2797,7 @@
   ],
   "at": "02E1AF",
   "jp": "イギリスGP[ret]",
-  "en": "British GP[ret]"
+  "en": "The British GP[ret]"
  },
  {
   "id": "c133",
@@ -2806,7 +2806,7 @@
   ],
   "at": "02E1B7",
   "jp": "ドイツGP[ret]",
-  "en": "German GP[ret]"
+  "en": "The German GP[ret]"
  },
  {
   "id": "c134",
@@ -2815,7 +2815,7 @@
   ],
   "at": "02E1BE",
   "jp": "ベルギーGP[ret]",
-  "en": "Belgian GP[ret]"
+  "en": "The Belgian GP[ret]"
  },
  {
   "id": "c135",
@@ -2824,7 +2824,7 @@
   ],
   "at": "02E1C7",
   "jp": "イタリアGP[ret]",
-  "en": "Italian GP[ret]"
+  "en": "The Italian GP[ret]"
  },
  {
   "id": "c136",
@@ -2833,7 +2833,7 @@
   ],
   "at": "02E1CE",
   "jp": "ポルトガルGP[ret]",
-  "en": "Portuguese GP[ret]"
+  "en": "The Portuguese GP[ret]"
  },
  {
   "id": "c137",
@@ -2842,7 +2842,7 @@
   ],
   "at": "02E1D8",
   "jp": "ヨーロッパGP[ret]",
-  "en": "European GP[ret]"
+  "en": "The European GP[ret]"
  },
  {
   "id": "c138",
@@ -2851,7 +2851,7 @@
   ],
   "at": "02E1E1",
   "jp": "パシフィックGP[ret]",
-  "en": "Pacific GP[ret]"
+  "en": "The Pacific GP[ret]"
  },
  {
   "id": "c139",
@@ -2860,7 +2860,7 @@
   ],
   "at": "02E1EB",
   "jp": "ニホンGP[ret]",
-  "en": "Japanese GP[ret]"
+  "en": "The Japanese GP[ret]"
  },
  {
   "id": "c140",
@@ -2869,7 +2869,7 @@
   ],
   "at": "02E1F1",
   "jp": "オーストラリアGP[ret]",
-  "en": "Australian GP[ret]"
+  "en": "The Australian GP[ret]"
  },
  {
   "id": "c141",
@@ -2878,7 +2878,7 @@
   ],
   "at": "02E1FB",
   "jp": "アメリカ[ret]",
-  "en": "United States GP[ret]"
+  "en": "The United States GP[ret]"
  },
  {
   "id": "c142",
@@ -2887,7 +2887,7 @@
   ],
   "at": "02E200",
   "jp": "ミナミアフリカ[ret]",
-  "en": "South African GP[ret]"
+  "en": "The South African GP[ret]"
  },
  {
   "id": "c143",
@@ -2896,7 +2896,7 @@
   ],
   "at": "02E208",
   "jp": "フジサーキット[ret]",
-  "en": "Fuji Circuit GP[ret]"
+  "en": "The Fuji Circuit GP[ret]"
  },
  {
   "id": "c144",
@@ -2905,7 +2905,7 @@
   ],
   "at": "02E211",
   "jp": "デイトナ・オーバル[ret]",
-  "en": "Daytona Oval GP[ret]"
+  "en": "The Daytona Oval GP[ret]"
  },
  {
   "id": "c175",

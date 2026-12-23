@@ -22,3 +22,5 @@ One line each: the skill file it belongs in, then the fact.
 - `scripts/play.py`: the first call of a session takes no presses (`unrecognized arguments`); start it, then press.
 - `references/emulator-qa.md` Agent playtest: headless Mesen has no player 2; a Lua hook after the game's joypad read can move presses made with Select held to the second pad (`tools/debug/cheat.lua`, `PAD2`).
 - `assets/release.py`: one command per step; what `boxes.py` reads must be made by a step of its own before it (`widths` here).
+- `references/emulator-qa.md`: a session that times out leaves its background tour running as an orphan, still writing to `work/qa`. Before a re-tour look for a live `tour.py` of this repo; stop it, then run `tools/tour.py` again (finished cases are skipped).
+- `scripts/pool.py`: when Windows runs out of desktop heap (0xC0000142, many projects at once) `emu.py` itself fails to start, with an empty log, and the pool goes through all waiting cases in a minute as failed. Run the tour again; do not raise `EMU_SLOTS`.

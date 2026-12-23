@@ -12,6 +12,7 @@ import english
 import fit
 import marker
 import repack
+import strings
 import textfmt
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,8 +21,8 @@ OUT = ROOT / "build" / "sd-f1-gp_en.sfc"
 MARKER = ROOT / "build" / "sd-f1-gp_marker.sfc"
 
 
-def build(everything=False):
-    files = textfmt.load()
+def build(everything=False, files=None):
+    files = files or textfmt.load()
     marker.fill(files, everything)
     bad = fit.check(files)
     if bad:
@@ -34,5 +35,9 @@ if __name__ == "__main__":
     out = MARKER if "--marker" in sys.argv else OUT
     out.parent.mkdir(exist_ok=True)
     out.unlink(missing_ok=True)  # a failed build must not leave a stale ROM behind
-    out.write_bytes(build(out is MARKER))
+    files = textfmt.load()
+    rom = build(out is MARKER, files)
+    out.write_bytes(rom)
+    if out is OUT:
+        strings.write(rom, files)  # build/strings.tsv: what the tour has to show
     print(f"wrote {out.relative_to(ROOT)}")

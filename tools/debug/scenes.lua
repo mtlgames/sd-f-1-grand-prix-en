@@ -129,6 +129,20 @@ for i, n in ipairs { "america", "asia", "europe", "africa", "world", "paradise" 
   -- the screen opens on the first class not won yet; bits 6 and 7 add World and Paradise
   S["round_" .. n] = { go = 0x9F1A, set = crash { class = i - 1, won = ({ 0, 1, 3, 7, 0x4F, 0xCF })[i] }, menu = 0xC89E }
 end
+-- all 20 names of the World GP's course select, one after the other: row by row, right then left
+do
+  local row = { ("4 right;100 -;"):rep(3), ("4 left;100 -;"):rep(3) }  -- the name slides in, then stays
+  S.gp_names = { go = 0x9D43, set = other(2, {}), menu = 0xC89E,
+    keys = { [0xC89E] = presses(150, "4 b;190 -", (row[1] .. "4 down;100 -;" .. row[2] .. "4 down;100 -;"):rep(2) .. row[1] .. "100 -") } }
+end
+-- the assistant's goodbye: the shop opens with the cursor on EXIT
+S.shop_bye = { go = 0xA08D, set = crash { money1 = 5000 }, menu = 0xC7E4, keys = { [0xC7E4] = "250 -;4 b" } }
+-- the licence card with the comments for Super A to D (crash_licence has E's): points, wins, two more counts that must be 0,
+-- where $C2:469A compares them with its table at $C2:472D
+for i, t in ipairs { { "s", 300, 24 }, { "a", 200, 12 }, { "b", 150, 4 }, { "c", 90, 0 }, { "d", 40, 0 } } do
+  S["licence_" .. t[1]] = { go = 0xB452, set = crash { class = 3, p1 = i },
+    exec = { [0xC2469A] = { [0x7EA122] = t[2], [0x7EA124] = t[3], [0x7EA12A] = 0, [0x7EA12C] = 0 } } }
+end
 -- the ten backup-data errors: at the end of the boot check ($C3:D0CE) $00 = message, $02 = how many blocks were bad
 -- (no `go`: the screen comes before the first list)
 for i = 0, 9 do

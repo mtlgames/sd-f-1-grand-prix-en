@@ -1,0 +1,4 @@
+c065	unused in the original: "[name] です。" with no priority byte, so only a [var] could call it, and no [var] table holds 65 or 66; the 47 constants passed to the request routine $C3:2A22 don't either
+c065_66	the same text under its second number, see c065
+c317	unused in the original as a script of its own: it is the second half of 316, whose own copy is shown; no priority byte, no [var] table holds it, no request for it
+c319	the same for 319, the second half of 318

@@ -2,7 +2,8 @@
 -- $00:AE34 (docs/re/scenes.md); this rewrites those requests, writes the setup the skipped menus would have made, and
 -- plays the scene's own key presses. The scenes are in tools/debug/scenes.lua.
 --   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='mode_1p'" --frames 900 --sheet
---   --var VERBOSE=1 logs every request, --var DRIVER=n (0-13) and CLASS=n (0-5) override the scene's own setup
+--   --var VERBOSE=1 logs every request, --var DRIVER=n (0-13) and CLASS=n (0-5), COURSE=n override the scene's own setup,
+--   --var "POKE='7E9C44*14=270F,...'" writes 14 words of $270F from $7E:9C44 on (after the setup)
 --   scene_states.py regen also passes SCENE_FLAG/SCENE_VAL (the RAM byte proving the scene is reached): this logs
 --   "SCENE_OK <scene>" / "SCENE_FAIL <scene>" each time that check flips, and the last line must be SCENE_OK.
 local MEM = emu.memType.snesMemory
@@ -55,6 +56,10 @@ L.on_exec(0x00AE34, 0x00AE34, function()
     if sc.set then setvars(sc.set) end
     if DRIVER then ww(VARS.p1, DRIVER) end
     if CLASS then ww(VARS.class, CLASS) end
+    if COURSE then ww(VARS.course, COURSE) end
+    for a, n, v in (POKE or ""):gmatch("(%x+)%*(%d+)=(%x+)") do  -- n words from address a on
+      for i = 0, tonumber(n) - 1 do ww(tonumber(a, 16) + 2 * i, tonumber(v, 16)) end
+    end
     ww(s + 6, sc.go)
     ww(s + 8, 0)
     L.log(string.format("WARP %s frame %d list %04X", SCENE, L.frame, sc.go))

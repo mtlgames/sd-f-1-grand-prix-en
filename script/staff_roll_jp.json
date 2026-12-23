@@ -22,6 +22,7 @@
    null
   ],
   "tail": "[n][n][n]",
+  "down": 1,
   "en": "[attr 0 4]Tetsuro Hosokawa"
  },
  {
@@ -46,7 +47,7 @@
    null
   ],
   "tail": "[n]",
-  "en": "[attr 0 4][ofs 32 32]        [18][19]         [n][ofs 32 32]Hitoshi [1A][1B] Nakamura[n][ofs 32 32]        [1C][1D]"
+  "en": "[attr 0 4][ofs 32 32]        [18][19]         [n][ofs 32 32]Hitoshi [1A][1B] Nakamura[n][ofs 32 32]        [1C][1D]         "
  },
  {
   "id": "s024E6C",

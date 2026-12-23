@@ -140,7 +140,8 @@ S.shop_bye = { go = 0xA08D, set = crash { money1 = 5000 }, menu = 0xC7E4, keys =
 -- the licence card with the comments for Super A to D (crash_licence has E's): points, wins, two more counts that must be 0,
 -- where $C2:469A compares them with its table at $C2:472D
 for i, t in ipairs { { "s", 300, 24 }, { "a", 200, 12 }, { "b", 150, 4 }, { "c", 90, 0 }, { "d", 40, 0 } } do
-  S["licence_" .. t[1]] = { go = 0xB452, set = crash { class = 3, p1 = i },
+  -- without the player in the standings the card loads a picture for a rank that doesn't exist: garbage, in the original too
+  S["licence_" .. t[1]] = { go = 0xB452, set = standings(crash { class = 3, p1 = i }, i),
     exec = { [0xC2469A] = { [0x7EA122] = t[2], [0x7EA124] = t[3], [0x7EA12A] = 0, [0x7EA12C] = 0 } } }
 end
 -- the ten backup-data errors: at the end of the boot check ($C3:D0CE) $00 = message, $02 = how many blocks were bad

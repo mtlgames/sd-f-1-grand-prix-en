@@ -33,3 +33,7 @@ Minor findings of the text reviews (`tools/review.py` adds them). Tick when appl
 - [x] Ninth review, the four changed chapters (2026-12-23): no Critical or Important. Noted, not applied: `c026` "Congratulations, truly."
   (the line the seventh review asked to change), `c232` "Don't let the sand[n]bog you down.", `s02677C` "Next time, why not[n]take it on with me?",
   `s026BE7` "Hallelujah[n]for this race!".
+- [x] Phase 8 (2026-12-23): 21 lines of commentary lost a break that left one word alone on the last line; reviews of the changed chapters found
+  `c237` "Ah, so close." after a crash (now "Ah, what a pity.") and twice `c271` "And here" (now "And now"). Noted, not applied: `s02677C`
+  "Don't. Fall. For. Me." and "take it on with me", `s026A63` "champiooon", `s025ED2` "a total genius", `c339` "got caught by", `c326` "uses the
+  Boost", `c268` "off the track", `c305` "So, Imamiya-san!".

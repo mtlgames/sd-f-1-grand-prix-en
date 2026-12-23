@@ -30,6 +30,13 @@ Standing non-bugs, `ok`:
 - a race, demo or podium that is at another moment than the original: the commentary, cars and animals move at their own pace;
 - anything identical in the original's sheet: spaced-out letters, headings that were English already ("Project Reader" too);
 - commentary boxes that end in "..." or hold half a sentence, when the next tile goes on with it;
+- two lines in a commentary box or name plate are 8 pixels apart, as in the original, so the tail of a g, j, p or comma may touch a tall letter
+  below it. An issue only when a letter can no longer be read;
+- the names on a file (`files_*`) start right at the plate's left edge, as in the original;
+- a commentary box that is already empty while the original still shows its line (`pause_*`): the shorter English line ended earlier. The first
+  tile of a script in `text/...` can be the box before its first letter;
+- one frame of a new portrait beside the old name in `end_staff`: the original has the same frame;
+- a driver's name alone on the last line, when the sentence with the longest name would not fit on one line;
 - numbers that make no sense for the scene (0 points, position 1 for everyone): the tour sets scenes up with made-up results.
 
 ## Verdicts

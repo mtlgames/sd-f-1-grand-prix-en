@@ -133,6 +133,17 @@ def centred(e, first=0):
     return "[n]".join(place(s) if s and i >= first else s for i, s in enumerate(e["en"].split("[n]")))
 
 
+def lowered(e):
+    """An entry with "down": that many rows lower, taken from the empty rows after it. The original's heading and name overlap
+    side by side, centred ones would touch."""
+    down = e.get("down", 0)
+    if not down:
+        return e
+    if not e["tail"].startswith("[n]" * (down + 1)):
+        raise ValueError(f"no {down} empty rows after it")
+    return {**e, "head": e["head"] + "[n]" * down, "tail": e["tail"][3 * down :]}
+
+
 def text(rom, files):
     """(ROM with all text in place, the places the assembly needs). Every entry must have English."""
     parts = repack.unpack(rom)
@@ -197,7 +208,7 @@ def text(rom, files):
 
     sheets, rows = endings(files["endings"], [entry[f"e{i:02d}"]["en"].removesuffix("[end]").strip() for i in range(14)])
     put(out, ENDINGS, SPARE, sheets, "ending sheets")
-    rolls = {"StaffJp": b"".join(b for _, b in each("staff_roll_jp", lambda e: textfmt.roll_bytes(e, centred(e)))),
+    rolls = {"StaffJp": b"".join(b for _, b in each("staff_roll_jp", lambda e: textfmt.roll_bytes(lowered(e), centred(e)))),
              "StaffEn": b"".join(b for _, b in each("staff_roll_en", lambda e: textfmt.roll_bytes(e, e["jp"]))),
              "EndingRows": rows,
              "Epilogue": b"".join(b for _, b in each("epilogue", lambda e: textfmt.roll_bytes(e, centred(e, textfmt.SPOKEN))))}

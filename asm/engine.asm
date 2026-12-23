@@ -148,7 +148,7 @@ org $C286EA : PEA.w !Epilogue
 org $C37C22 : JML GpName
 
 org $C3DDE0
-GpName:                         ; X = task, $16,x = which name, $02 = x offset, $0A = not 0: panel higher up
+GpName:                         ; X = task, $16,x = which name, $0A = not 0: panel higher up ($02 still holds the flag's tile)
     PEA $0180 : PEA $0001       ; its tiles over sprite tiles $1E0-$1EB (kana), every frame: nothing to keep track of
     PEA $5E00
     PEA.w !GpStrips>>16
@@ -166,8 +166,7 @@ GpName:                         ; X = task, $16,x = which name, $02 = x offset, 
     LDA.w #$0084 : STA.b $06
 +   LDA.b $0A : BEQ +
     LDA.b $08 : CLC : ADC.w #$FFC2 : STA.b $08
-+   LDA.b $06 : CLC : ADC.b $02 : STA.b $06
-    LDA.w #$01E0 : STA.b $04
++   LDA.w #$01E0 : STA.b $04
 -   LDA.b $04 : PHA
     LDA.b $08 : PHA
     LDA.b $06 : PHA

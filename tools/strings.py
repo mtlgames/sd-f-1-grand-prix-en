@@ -54,7 +54,7 @@ def addresses(rom, files):
     at = english.ROLLS
     for name in ("staff_roll_jp", "epilogue"):
         for e in files[name]:
-            data = textfmt.roll_bytes(e, english.centred(e, textfmt.SPOKEN if name == "epilogue" else 0))
+            data = textfmt.roll_bytes(english.lowered(e), english.centred(e, textfmt.SPOKEN if name == "epilogue" else 0))
             at = rom.index(data, at, english.ROLLS_END)
             add(e["id"], 0xC00000 + at, e["en"])
             at += len(data)

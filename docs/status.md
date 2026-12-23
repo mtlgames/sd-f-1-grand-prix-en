@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (phase 8, QA in the emulator, done 2026-12-23).
+- **Phase:** 9. Release: done 2026-12-24. v1.0 is built and checked, not published.
 - **Done:**
   - Phase 0: `rom.sha1`, instructions, decisions D1-D9, glossary rulings, `tools/check.py` + pre-commit hook, MesenCE qa-3 and asar 1.91.
   - Phase 1: `docs/re/` (start at its README) has the encoding, the commentary VM, all text ranges and pointer tables, the LZ format, the
@@ -32,9 +32,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `docs/re/graphics.md` is on them in English. `textcover.py`: every text was seen, but for 17 nothing in the game reads (`docs/text_unshown.tsv`).
     Fixed: the Grand Prix name slid out of its bar with each cursor move, the cat in the staff roll was cut in two, "Project Leader" touched the
     name below, "No" and "Mono" were off-centre in the options, 22 lone last words, and `c237`, `c271`.
-- **Next (phase 9):** `tools/release.py` (skill's `assets/release.py`), README with the ROM hashes, agent playtest of every chapter.
-  - The full tour ran one build before the last. That one differs only in the options screen and the title popup's address, and those two were toured
-    again; so `qa_gate.py scope` may ask for more than has changed.
+  - Phase 9: `tools/release.py --version 1.0` passes from build to zip: `release/SD_F-1_Grand_Prix_EN_v1.0.zip` (patched ROM SHA-1 `489f606e...`).
+    Agents played, from a cold boot: Crash Race's America Round by hand, the later rounds to the ending, all 16 World GP races to THE END, losing
+    and retiring, both 2-player modes, Time Attack and the save files. Most races were ended with `tools/debug/cheat.lua`. Four faults found and
+    fixed, the rest ruled: `docs/bugs.md`. After the fixes the whole tour ran again (298 sheets `ok`) and all 90 scene states were made anew.
+    The season, the later rounds and the hand-driven race were played on the build before those fixes; the fixed parts were played again after.
+- **Next:** publishing is the owner's step (Waiting on the user, below). After that, bug reports from players.
   - After a change: rebuild, `tools/tour.py` (25 minutes), `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png"`, `todo --out-dir`, `vqa.py ... --jp
     work/qa/tour_jp`, `check`. Sheets that look the same keep their `ok`. Settled non-bugs: `docs/visual-qa-brief.md`. Reviewers pass garbage that the
     original shows too, so look at a new set-up yourself.
@@ -57,10 +60,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Prior work:** no English patch found in two web searches; romhacking.net's own listing not opened.
 - **Open bugs:** none.
 - **Not verified:**
-  - `work/states/` is from the phase 6 build (2026-12-23, 81 scenes): regenerate before using it (AGENTS.md, States).
-  - The tour jumps to its scenes: no full race or championship was played through yet (phase 9's playtest).
+  - Real hardware: only MesenCE was used.
+  - The Dog Fight's win and loss screens in play (a draw was played), and the BEST 5 list with a time driven without the cheat.
   - Keyboard input in the Mesen window (unattended run, the test needs desktop focus). Key map in `tools/emu-config/`: arrows, X/Z/S/A = A/B/X/Y, Q/W = L/R, Enter = Start, Right Shift = Select.
   - Dump hash against No-Intro.
   - Who uses commentary scripts 317 and 319, and which kana set the fragments get from their caller (names are shown as katakana, 65/66 as hiragana).
   - Free WRAM is a guess; which screens use the four driver-name readers is not checked; the shop question in `12D997` looks unused (`docs/re/graphics.md` row 10).
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** publish v1.0 (upload `release/SD_F-1_Grand_Prix_EN_v1.0.zip` to a GitHub release and make the repository public) when you want to.

@@ -17,3 +17,9 @@ What the agent playtests found (phase 9), ticked when fixed or ruled. Evidence: 
 - [x] b_finale 0037: Phoenix's box uses the wide 8x8 letters. Ruled: the two fonts are decided in `docs/re/engine.md`.
 - [x] b_finale 0027: grey letters on the South Pole's grey band. Ruled: the original's colours; every letter can be read.
 - [x] c_gp 0027: "Chu Kamikaze" starts at the edge of its plate on a file. Ruled: as in the original (`docs/visual-qa-brief.md`).
+- [x] e_drive 0012: "And now they're green!" while only the red light is on. Ruled: the original's timing (script c312).
+
+## 2026-12-24, build of v1.0
+
+Nothing new (f_rest, f_save). The sign, the Relay labels and Time/Fight were seen right in play. The clearing of the box: two races of 6000 frames,
+a shot every 45, no line over another.

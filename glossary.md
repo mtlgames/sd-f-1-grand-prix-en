@@ -136,7 +136,8 @@ The spoken names of the last four races leave out "GP" in Japanese (アメリカ
 | らくらく / わくわく / どきどき | Easy / Exciting / Thrilling | | game levels, drawn (`tools/graphics.py`) | |
 | アクセル / ブレーキ / バルカン | Accelerate / Brake / Vulcan | | options, drawn | |
 | ハンデ | Handicap | | 2P set-up, drawn | |
-| タイム ファイト | Fight Time | | seconds of a dog fight, drawn on two lines | |
+| タイム | Time | | dog fight set-up: the row of seconds | |
+| ファイト | Fight | | dog fight set-up: the row that starts it | |
 | リトライ / おわり / おしまい | Retry / Quit / The End | | race-end menus and the sign, drawn | |
 | 予選落ち | Did not qualify | | drawn | |
 | クラッシュ・レース | Crash Race | | mode; the screen heading is CRASH RACE | |

@@ -18,16 +18,20 @@ sheets, read by eye). Most headings (MODE SELECT, PLAYER SELECT, RESULT, RANKING
 | 9 | 勝, 敗, 分 | Win, Loss, Draw | 2P match score | `12D997` | seen (`vs_result`) |
 | 10 | ハンデ なし and lap/handicap labels; ドライバーチェンジ; レース : ; コースチェンジ; フィールドチェンジ; リトライ; おわり; アイテムショップへいきますか?; はい; いいえ | Handicap: None ...; Change Driver; Race: ; Change Course; Change Field; Retry; Quit; Go to the item shop?; Yes; No | 2P setup, race-end menus | `12D997`, tiles from `$C0` | seen (`field`, `vs_setup`, `vs_menu`, `dog_menu`, `time_menu`); the shop question, はい and いいえ (tiles `$150`-`$173`) are probably unused: no sprite layout in `$02:AA00`-`$B400` has them |
 | 11 | おしまい (wooden sign, three copies, one loose) | The End | after おわり in a race-end menu (table `C6B2`) | `05CAC0` | seen (`the_end`: a sign held up at frame 480-520, then the word alone) |
+| 13 | 逆走 | Wrong Way | sign in place of the portrait when driving the wrong way | raw picture `05EAE6` (no block) | seen (playtest `a_america` 0067) |
 | 12 | The menu font's kana and block `11DA13`'s kanji | (letters exist) | all | `0082A0`, `11DA13` | text work, see `text.md` |
 
-**State (2026-12-23):** row 1 is kept Japanese (decision D5: the game has no official English logo). Rows 2-11 are drawn in English by
+**State (2026-12-23):** row 1 is kept Japanese (decision D5: the game has no official English logo). Rows 2-11 and 13 are drawn in English by
 `tools/graphics.py`, which the build runs, and were looked at in the emulator, except the shop question, "Race:" and "Lap" in row 10,
 which no screen was found to use.
 
 How the words got their room:
 - Set-up and score labels: `sprite_lists()` adds sprites to the 9-byte records in bank `$02` (x, y, tile word, size, address of the next;
-  `$80` = 32x32), kept in the filler at `$02:F46A`. "Fight Time" is on two lines like タイム ファイト. ラウンド (tiles `$C8`-`$CB`), which no list uses, gave its tiles.
-- Wins, Losses, Draws: in blank tiles `$164`-`$17F` of `12D997`, not over the kanji at `$A0`.
+  `$80` = 32x32), kept in the filler at `$02:F46A`. タイム and ファイト are two rows of the dog fight set-up: the seconds, and the start. ラウンド (tiles `$C8`-`$CB`), which no list uses, gave its tiles.
+- Wins, Losses, Draws: in tiles `$180`-`$19B`, added to block `12D997`. Its own blank tiles are no good: the Relay's portraits lie over `$100`-`$17F`.
+- Raw pictures of 32x32 pixels (faces, position numbers, lap signs, flags) stand outside the blocks as a length word `00 02` and 512 bytes, one after
+  the other: 9 from `05EAE4`, 10 from `102C36`, 11 a driver from `120034` on. The first sweep looked at multiples of 32 only and missed row 13.
+  All were looked at since; no other has Japanese.
 - Shop: the tile block grew past `$EF`. Its first word is the length the loader sends, and video memory is empty there.
 - The maps of the options (`0x13D284`) and of the Fuji logo (`0x1013F5`) are raw, 32 words a row. The survey first gave `0x100BF5` for the
   logo; that is the VIDEO SYSTEM logo's.

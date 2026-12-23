@@ -22,6 +22,7 @@ Tests: `tests/test_engine.py` (what may change in the first 2 MB, moved blocks, 
 | `$C27FCB` -> `DrawLetter` | variable-width letter into a two-tile buffer (`$7F:6332`, kana tiles nobody copies), 1-2 tiles sent a frame | 14 cells hold about 26 letters |
 | `$C27F74`, `$C27F79` | new line at pixel 128 instead of cell 14; clears only from pixel 130 | task variable `$2A` counts pixels now; 129 is "line 1 exactly full" (128 and the gap after the last letter), where a new line must not clear the box |
 | `$C280DA` -> `ClearBox` | clears a line a frame (was a cell) | 16 cells a line |
+| `$C27FC7` -> `ClearStarted` | asks again next frame when no task was free for the clear | the original typed on over the old text |
 | `$C11324` | x of the box's 8th sprite 208 -> 224 | it lay on top of the 7th: the race box is 128 pixels wide now; the podium's has 7 sprites, 112 pixels |
 | `$C25D0A` -> `EndingSheet` | sends the speaker's sheet of 58 tiles to VRAM `$0800` with the map rows | last staff roll: 4 lines of 104 pixels each for a win and for no win |
 | `$C24ADC` `$C255BC` `$C255C2` `$C286EA` | roll addresses | rolls moved to `$C2:B000`, where the commentary was |

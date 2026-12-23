@@ -96,6 +96,7 @@ local S = {
   vs_result = { go = 0xA504, set = other(4, {}), menu = 0xC8AE },
   vs_menu = { go = 0xA53B, set = other(4, {}), menu = 0xC7F8 },
   vs2_setup = { go = 0xA4B6, set = other(5, TEAMS), menu = 0xC7F4 },
+  vs2_result = { go = 0xA504, set = other(5, TEAMS), menu = 0xC8AE },  -- eight portraits: more video memory in use than vs_result
   vs2_menu = { go = 0xA53B, set = other(5, TEAMS), menu = 0xC7F8 },
   dog_menu = { go = 0xA53B, init = DOG, set = other(3, {}), menu = 0xC7F8 },
 

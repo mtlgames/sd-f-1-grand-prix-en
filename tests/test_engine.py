@@ -53,7 +53,7 @@ def test_only_the_planned_places_change(rom, new, files, marked):
                (0x02A800, 0x02E32F), (0x03DDE0, 0x03DE80),                       # new code, rolls
                *((a, a + 4) for a in (0x027DDE, 0x027DE3, 0x027E67, 0x027E73, 0x027EAC, 0x027EBF, 0x027F5A, 0x027F86, 0x027F9B,
                                       0x02803E, 0x028047, 0x028081, 0x025D0A, 0x037C22)),
-               textfmt.CHALLENGE, *((a, a + 3) for a in (0x028470, 0x027F74, 0x027F79, 0x027FCB, 0x0280DA, 0x024ADC, 0x0255BC, 0x0255C2, 0x0286EA)),
+               textfmt.CHALLENGE, *((a, a + 3) for a in (0x028470, 0x027F74, 0x027F79, 0x027FC7, 0x027FCB, 0x0280DA, 0x024ADC, 0x0255BC, 0x0255C2, 0x0286EA)),
                *((a + n, a + n + 1) for a in (0x02016E, 0x0201CC, 0x023345, 0x0233A7) for n in (6, 15)),
                *((s, e) for t in ("backup_errors", "driver_names", "driver_names_short") for s, e in [repack.TABLES[t][2:]]),
                *((t, t + 2 * n) for t, n, *_ in (repack.TABLES[k] for k in ("backup_errors", "driver_names", "driver_names_short"))),

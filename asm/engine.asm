@@ -32,6 +32,7 @@ org $C27F74 : CMP.w #$0082    ; op 04, new line: from line 1 (129 = exactly full
 org $C27F79 : LDA.w #$0080      ; ...or, already there, clear
 org $C27FCB : JMP DrawLetter
 org $C280DA : JMP ClearBox
+org $C27FC7 : JMP ClearStarted
 
 ; the eighth sprite of the box in a race lay on top of the seventh: 16 cells instead of 14
 org $C11324 : dw 224
@@ -113,6 +114,13 @@ ClearBox:                       ; its own task: one line a frame (it was one cel
     PEA.w !Blank&$FFFF
     JSL !QueueDma
 +   JMP $810B
+
+ClearStarted:                   ; A = the clear's task, $FFFF: none was free (a busy race). The original went on and typed over the old text
+    CMP.w #$FFFF : BEQ +
+    PEA $7DA6                   ; the box's usual step: waits until the clear is done, then goes on with the script
+    JML $00ABB4
++   PEA $7FB0                   ; ask again next frame
+    JML $00ABB4
 
 ; ---- last staff roll: each driver's thanks as a sheet of 58 tiles over the font's kana ----
 ; The screen copies 8 rows of the map at $7F:2D00 + $400 * driver (+ $200 for a driver who did not win) to VRAM.

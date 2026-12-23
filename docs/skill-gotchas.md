@@ -16,6 +16,9 @@ One line each: the skill file it belongs in, then the fact.
 - `references/translation.md` Review: a fresh reviewer always finds new Minor style notes, some undoing the round before (`c026`, `c296`); rule early that only Critical or Important changes a line, or the story pass never ends.
 - `references/emulator-qa.md` Tour: a sheet can pass although the thing its scene exists for came after the last shot (`shop_bye`: the bubble shows at frame 480, the tour stopped at 440). Look for that one thing on each new scene's sheet.
 - `references/emulator-qa.md` Agent playtest: a race warped to by scene had no human driver, so the finish cheat did nothing there; try a cheat from the game's own menus first.
+- `references/graphics.md` Survey: a raw 4bpp sweep at multiples of 32 misses pictures stored behind a 2-byte length word (514 bytes apart, a new alignment each). Find one, then search the ROM for chains of that header and render them all.
+- `references/graphics.md`: before putting letters in tiles that are "blank on this screen", dump video memory in every variant of the screen (here: one driver a side and four).
+- `references/platform-snes.md`: a game's "start a task" call can fail when the table is full; code hooked behind it must check the result (a box that sometimes isn't cleared).
 - `scripts/play.py`: the first call of a session takes no presses (`unrecognized arguments`); start it, then press.
 - `references/emulator-qa.md` Agent playtest: headless Mesen has no player 2; a Lua hook after the game's joypad read can move presses made with Select held to the second pad (`tools/debug/cheat.lua`, `PAD2`).
 - `assets/release.py`: one command per step; what `boxes.py` reads must be made by a step of its own before it (`widths` here).

@@ -48,6 +48,7 @@ vs_setup	7E06FB=F4	400
 vs_result	7E06FB=AE	400
 vs_menu	7E06FB=F8	400
 vs2_setup	7E06FB=F4	400
+vs2_result	7E06FB=AE	400
 vs2_menu	7E06FB=F8	400
 dog_menu	7E06FB=F8	400
 podium	7E06FB=0E	700

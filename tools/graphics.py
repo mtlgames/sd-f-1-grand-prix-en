@@ -14,7 +14,9 @@ MENUS, POPUP, POPUP_RIGHT, FUJI, SIGN, PAUSE = 0x12D997, 0x14E046, 0x14E2C2, 0x1
 OPTIONS, OPTIONS_MAP, FUJI_MAP = 0x13C280, 0x13D284, 0x1013F5
 SHOP, SHOP_MAP, SPEECH = 0x10E100, 0x10F8E2, 0x10F465
 SPRITES, SPRITES_END = 0x01746A, 0x017FFF  # unused end of page $02, for the added sprites
-SHOP_TILES = 0xF0  # the block's own tiles; video memory is empty from here to tile $3FF on this screen
+WRONG_WAY = 0x05EAE6
+SCORE = 0x180, 0x184, 0x188  # tiles of Wins, Losses, Draws in the menus block
+SHOP_TILES = 0xF0 # the block's own tiles; video memory is empty from here to tile $3FF on this screen
 
 
 def load_bold():
@@ -107,8 +109,8 @@ def menus(data):
         p.save()
 
     label(0xC0, 6, "Handicap")
-    label(0xC6, 4, "Fight")
-    label(0xCA, 6, "Time")
+    label(0xC6, 4, "Time")
+    label(0xCA, 6, "Fight")
     label(0xE0, 10, "Change Driver")
     label(0xEA, 5, "Race:")
     label(0xF0, 10, "Change Course")
@@ -121,8 +123,12 @@ def menus(data):
     label(0x150, 15, "Go to the item shop?")
     label(0x170, 2, "Yes")
     label(0x172, 3, "No")
-    # the score's words: too wide for the kanji's 16 pixels at $A0, so in blank tiles that this screen loads too
-    for first, text in ((0x164, "Wins"), (0x168, "Losses"), (0x16C, "Draws")):
+    # the score's words: too wide for the kanji's 16 pixels at $A0, so behind the block's own tiles. Its blank tiles below $180
+    # won't do: the Relay's eight portraits go over $100-$17F
+    del data[2 + 32 * 0x180 :]
+    data.extend(bytes(32 * 0x1C))
+    data[:2] = (len(data) - 2).to_bytes(2, "little")  # the loader's transfer length
+    for first, text in zip(SCORE, ("Wins", "Losses", "Draws")):
         label(first, 4, text, 2, 4)
 
     p = sheet(data, 2, 0x26, 6, 2)
@@ -169,6 +175,25 @@ def retire(data):
     p.fill(0, 0, 32, 16, 0)
     p.ink(word(["R4", "E4", "T4", "I4", "R4", "E4"]), 2, 3, lambda row: 4 if row < 5 else 5, 15)
     p.save()
+
+
+SMALL = {name: rows.split() for name, rows in {  # capitals small enough for a road sign
+    "W": "#...# #...# #.#.# #.#.# ##.## #...#", "R": "###. #..# ###. #.#. #..# #..#", "O": ".##. #..# #..# #..# #..# .##.",
+    "N": "#...# ##..# #.#.# #..## #...# #...#", "G": ".### #... #.## #..# #..# .###", "A": ".##. #..# #..# #### #..# #..#",
+    "Y": "#...# #...# .#.#. ..#.. ..#.. ..#.."}.items()}
+
+
+def wrong_way(rom):
+    """逆走 on the sign that takes the portrait's place in a race: a raw picture of 32x32 pixels, no block."""
+    data = bytearray(rom[WRONG_WAY : WRONG_WAY + 512])
+    p = sheet(data, 0, 0, 4, 4, 4)
+    p.fill(2, 2, 30, 17, 7)  # the kanji reached over the red rim
+    p.fill(3, 3, 29, 17, 14)
+    for text, y in (("WRONG", 3), ("WAY", 10)):
+        art = word(text, font=SMALL)
+        p.ink(art, (32 - art[1]) // 2, y, lambda row: 1 if row < 4 else 2, 15)
+    p.save()
+    return {WRONG_WAY: bytes(data)}
 
 
 def speech(data):
@@ -263,12 +288,12 @@ def sprite_lists(rom):
         if record(first)[:2] != [56, 168]:
             raise ValueError(f"no sprite list at {first:06X}")
         insert(first + 9, 88, 168, 0xC4)
-    for i, tile in enumerate((0xC6, 0xC8, 0xCA, 0xCC), 2):  # "Fight", "Time"
+    for i, tile in enumerate((0xC6, 0xC8, 0xCA, 0xCC), 2):  # "Time", "Fight"
         retile(field + 9 * i, tile)
-    for i, tile in enumerate((0x164, 0x168, 0x16C)):
+    for i, tile in enumerate(SCORE):
         retile(score + 9 * i, tile)
-    for i, tile in enumerate((0x166, 0x16A, 0x16E)):
-        insert(score + 18, 16, 16 * i, tile)
+    for i, tile in enumerate(SCORE):
+        insert(score + 18, 16, 16 * i, tile + 2)
     if at > SPRITES_END:
         raise ValueError("added sprites do not fit")
     return out
@@ -286,4 +311,4 @@ def draw(rom, blocks):
     options_map = bytearray(rom[OPTIONS_MAP : OPTIONS_MAP + 0x800])
     options(tiles[OPTIONS], options_map)
     shop(tiles[SHOP], tiles[SHOP_MAP])
-    return {OPTIONS_MAP: bytes(options_map), **sprite_lists(rom)}
+    return {OPTIONS_MAP: bytes(options_map), **wrong_way(rom), **sprite_lists(rom)}

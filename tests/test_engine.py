@@ -88,6 +88,17 @@ def test_a_block_that_outgrew_its_slot_unpacks_from_its_new_place(rom, new):
     assert out[2 + 32 * 0x80 : 2 + 32 * 0x82] == thinfont.strip("Mika Bowwow", 12)[:64]
 
 
+@pytest.mark.parametrize("marked", [False, True])
+def test_long_names_leave_the_tiles_of_the_best_times_alone(rom, files, marked):
+    maps = files["maps"] if marked else textfmt.load()["maps"]
+    blocks = {at: (end, bytearray(data)) for at, (end, data) in repack.unpack(rom)["blocks"].items()}
+    old = bytes(blocks[english.KANJI_FONT][1])
+    assert english.squeezed(maps, blocks) or marked
+    new = blocks[english.KANJI_FONT][1]
+    assert marked or new != old
+    assert not [ch for ch in "'.0123456789" if new[32 * ord(ch) : 32 * ord(ch) + 32] != old[32 * ord(ch) : 32 * ord(ch) + 32]]
+
+
 def test_moved_blocks_never_cross_a_bank(rom):
     noise = random.Random(1).randbytes(9000)
     out = repack.repack(rom.ljust(0x400000, b"\xff"), {"blocks": {0x11F25D: (0x11F2A0, noise)}, "tables": {}}, 0x23F000)

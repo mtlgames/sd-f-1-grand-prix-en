@@ -127,7 +127,7 @@
   "row": 32,
   "col": 7,
   "jp": "うーん・・・ ざんねん![n]このつぎは、もっとガンバロウ!",
-  "en": "Too bad! Next time[n]try even harder!"
+  "en": "Hmm... too bad![n]Try even harder!"
  },
  {
   "id": "m11EC23_007_08",
@@ -137,7 +137,7 @@
   "row": 7,
   "col": 8,
   "jp": "どちらのモードのきろくをみますか",
-  "en": "View which records?"
+  "en": "Which records?"
  },
  {
   "id": "m11EC23_009_12",
@@ -167,7 +167,7 @@
   "row": 7,
   "col": 8,
   "jp": "どちらのモードをプレイしますか",
-  "en": "Play which mode?"
+  "en": "Which mode?"
  },
  {
   "id": "m11ECA1_009_12",

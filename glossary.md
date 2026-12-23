@@ -32,6 +32,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | バリー | Barry | | leopard cub, childish; Rubens Barrichello | |
 | バリー レパード | Barry Leopard | | | |
 | J.J. | J.J. | | J.J. Lehto, polite and naive | |
+| J.J ビット / J.J. ビット | J.J. Bit | | | |
 | ガーティ / ガーティー | Gerty | | rabbit, ladies' man; Gerhard Berger | Gertie |
 | ガーティ バニー | Gerty Bunny | | | |
 | エド | Ed | | rude; Eddie Irvine | |
@@ -78,6 +79,34 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ミルキー・ウェイ | Milky Way | | | |
 | スカイ・キャッスル | Sky Castle | | the course; the place in the commentators' talk is the "Castle in the Sky" | |
 | てんくうのしろ | Castle in the Sky | | | |
+| フェニックス | Phoenix | | the course: the city in Arizona; the driver is フェニクス, also "Phoenix" | |
+| モナコ | Monaco | | | |
+| コンコルド広場 | Concorde Square | | field; "Place de la Concorde" is too wide for the box | |
+| ハワイ | Hawaii | | field | |
+| ビクトリアデザート | Victoria Desert | | field | |
+
+## Grands Prix
+The spoken names of the last four races leave out "GP" in Japanese (アメリカ, ミナミアフリカ, フジサーキット, デイトナ・オーバル); the English always has it.
+
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| ブラジルGP | Brazilian GP | | | Brazil GP |
+| アルゼンチンGP | Argentine GP | | | Argentina GP, Argentinian GP |
+| サンマリノGP | San Marino GP | | | |
+| スペインGP | Spanish GP | | | Spain GP |
+| カナダGP | Canadian GP | | | Canada GP |
+| フランスGP | French GP | | | France GP |
+| イギリスGP | British GP | | | Britain GP |
+| ドイツGP | German GP | | | Germany GP |
+| ベルギーGP | Belgian GP | | | Belgium GP |
+| イタリアGP | Italian GP | | | Italy GP |
+| ポルトガルGP | Portuguese GP | | | Portugal GP |
+| ヨーロッパGP | European GP | | | Europe GP |
+| パシフィックGP | Pacific GP | | | |
+| ニホンGP | Japanese GP | | | Japan GP |
+| オーストラリアGP | Australian GP | | | Australia GP |
+| アメリカGP | United States GP | | | American GP |
+| 南アフリカGP / ミナミアフリカ | South African GP | | | South Africa GP |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -92,7 +121,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ムテキ・スター | Invincible Star | | | |
 | ブースト | Boost | | | |
 | スペシャルタイヤ | Special Tires | | the shop's own label is SPECIAL | |
+| スーパータイヤ | Super Tires | | | |
 | ドリフトタイヤ | Drift Tires | | | |
+| v8スーパーエンジン | V8 Super Engine | | | |
+| v10スーパーエンジン | V10 Super Engine | | | |
+| v12スーパーエンジン | V12 Super Engine | | | |
+| サスペンション | Suspension | | | |
+| スペックアップ | Performance Upgrade | | | Spec Up |
 | ライトシャシー | Light Chassis | | shop: LIGHT | |
 | ミドルシャシー | Middle Chassis | | shop: MIDDLE | |
 | ヘビーシャシー | Heavy Chassis | | shop: HEAVY | |

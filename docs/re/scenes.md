@@ -36,7 +36,7 @@
 | `$69CE` | laps; `$69ED`-`$69EF`, `$69F5`-`$69F7` lap times (hundredths, seconds, minutes) |
 | `$6A26`, `$6ACC` | state bits of car 1, car 2: `$1000` finished, `$8000` wrecked |
 | `$6002`-`$601D` | options in battery RAM: button setup, `$6016` game level, `$601A`/`$601C` what is unlocked |
-| `$6200` (`$2D0` bytes), `$64D4`, `$65A8`, `$667C`... (`$D2` each) | records, save files; the checksum is the word before (`$00:B8E0`, check at `$C3:CF6A`) |
+| `$6200` (`$2D0` bytes), `$64D4`, `$65A8`, `$667C`... (`$D2` each) | records (24 bytes a race: five best times and the fastest lap, 4 bytes each; Crash Race records at `$6020`), save files; the checksum is the word before (`$00:B8E0`, check at `$C3:CF6A`) |
 
 ## Developer leftovers
 

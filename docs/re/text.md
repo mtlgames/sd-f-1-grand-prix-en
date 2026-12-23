@@ -14,6 +14,8 @@ Offsets are ROM file offsets; `$C2:xxxx` = file `0x02xxxx` (see `memory-map.md`)
   katakana) is added to codes >= $80. Codes below $80 are drawn as they are.
 - Course and round select screens load LZ block `11DA13` over tiles `$00-$3F`: kanji `$10-$1F` =
   の万里長城香港富士火山地中海広場 (tops at tile - $10), 鈴鹿 = `$3A`,`$3F`, 日本南 = `$3B`,`$3C`,`$3D`.
+  The Best Time screens use the same block for more than names: `'`, `.` and `0`-`9` come from the maps `11F2F6`, `11F387` and from the
+  record printer `$C3:8B73` (digits only), so those 12 tiles must stay (`DRAWN` in `tools/english.py`). Verified in 13 scenes of the original.
 
 ## The eight kinds of text (the Japanese ROM; English version: `engine.md`)
 

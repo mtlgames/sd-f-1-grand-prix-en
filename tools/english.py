@@ -28,6 +28,7 @@ ENDINGS, SPARE = 0x220000, 0x230000
 ROLLS, ROLLS_END = 0x02B000, 0x02E32F
 FONT = 0x0082A0          # LZ block: a word, then 256 tiles; the kana ($80 up) make room for the driver names
 KANJI_FONT = 0x11DA13    # LZ block: tiles $00-$3F of the round and field select screens; its kanji make room for long names
+DRAWN = set(map(ord, "'.0123456789"))  # of those tiles, the ones the Best Time screens need: times and round numbers
 GP_CELLS = 12
 FULL_CELLS, SHORT_CELLS = 12, 5
 ENDING_CELLS, NAME_CELLS = 13, 6
@@ -80,9 +81,9 @@ def squeezed(maps, blocks):
             used |= set(map(ord, e["en"]))
     used |= {ord(c) for g, e in long for c in menufont.strip(e["en"], g, blocks[FONT][1][2:])[0]}
     kanji = blocks[KANJI_FONT][1]
-    for t in used & set(range(0x21, 0x40)):  # a kanji may have the place of a "?"
+    for t in used & set(range(0x21, 0x40)) - DRAWN:  # a kanji may have the place of a "?"
         kanji[32 * t : 32 * t + 32] = blocks[FONT][1][2 + 32 * t : 34 + 32 * t]
-    free = [t for t in sorted(range(0x40), key=lambda t: 0x33 <= t <= 0x39) if t not in used]
+    free = [t for t in range(0x40) if t not in used | DRAWN]
     numbers = {bytes(32): 0}
     for g, e in long:
         own, data = menufont.strip(e["en"], g, blocks[FONT][1][2:])

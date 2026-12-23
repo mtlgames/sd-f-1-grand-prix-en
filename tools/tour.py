@@ -32,7 +32,7 @@ PER_SHEET = 3
 # Shots: three near the end; for scenes that move on, every STEP frames from FROM to the end.
 MOVING = {"demo": (180, 60), "grid": (400, 120), "grid_out": (400, 120), "podium": (240, 60), "gp_podium": (240, 60), "end_class": (200, 100),
           "end_first": (300, 120), "end_world": (300, 120), "end_paradise": (300, 120), "end_note": (200, 60), "end_staff": (200, 100), "end_staff_won": (760, 140),
-          "time_result": (600, 90), "the_end": (380, 30), "shop_hello": (245, 30), "gp_licence": (300, 100), "crash_licence": (300, 100), "gp_names": (492, 104), "shop_bye": (380, 15),
+          "time_result": (600, 90), "the_end": (380, 30), "shop_hello": (245, 30), "gp_licence": (300, 100), "crash_licence": (300, 100), "gp_names": (492, 104), "shop_bye": (440, 15),
           "ranking": (440, 40), "result": (240, 45)}
 
 # Other set-ups of a scene: name -> (scene, warp.lua settings)

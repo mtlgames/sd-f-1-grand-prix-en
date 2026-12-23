@@ -14,3 +14,8 @@ One line each: the skill file it belongs in, then the fact.
 - `references/pipeline.md` Extract: never `assert a == b` on whole ROMs or blocks in pytest: on a mismatch it spends minutes describing the difference. Compare a list of differing offsets.
 - `references/pipeline.md` Extract: a round trip also passes with wrong letters (two table entries swapped or overwriting each other): read a sample of every file by eye.
 - `references/translation.md` Review: a fresh reviewer always finds new Minor style notes, some undoing the round before (`c026`, `c296`); rule early that only Critical or Important changes a line, or the story pass never ends.
+- `references/emulator-qa.md` Tour: a sheet can pass although the thing its scene exists for came after the last shot (`shop_bye`: the bubble shows at frame 480, the tour stopped at 440). Look for that one thing on each new scene's sheet.
+- `references/emulator-qa.md` Agent playtest: a race warped to by scene had no human driver, so the finish cheat did nothing there; try a cheat from the game's own menus first.
+- `scripts/play.py`: the first call of a session takes no presses (`unrecognized arguments`); start it, then press.
+- `references/emulator-qa.md` Agent playtest: headless Mesen has no player 2; a Lua hook after the game's joypad read can move presses made with Select held to the second pad (`tools/debug/cheat.lua`, `PAD2`).
+- `assets/release.py`: one command per step; what `boxes.py` reads must be made by a step of its own before it (`widths` here).

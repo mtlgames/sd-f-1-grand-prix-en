@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done 2026-12-24. v1.0 is built and checked, not published.
+- **Phase:** 9. Release: done 2026-12-24. v1.0 is published: https://github.com/mtlgames/sd-f-1-grand-prix-en/releases/tag/v1.0 (D10).
 - **Done:**
   - Phase 0: `rom.sha1`, instructions, decisions D1-D9, glossary rulings, `tools/check.py` + pre-commit hook, MesenCE qa-3 and asar 1.91.
   - Phase 1: `docs/re/` (start at its README) has the encoding, the commentary VM, all text ranges and pointer tables, the LZ format, the
@@ -37,7 +37,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the save files. Most races were ended with `tools/debug/cheat.lua`. Five faults found and fixed, the rest ruled: `docs/bugs.md`. The whole tour ran
     again on the final build. That build differs from the one played last only in where the word "The" is stored (last fix in `docs/bugs.md`);
     the hand-driven race and the losing paths were played one build earlier still, before the first four fixes.
-- **Next:** publishing is the owner's step (Waiting on the user, below). After that, bug reports from players.
+- **Next:** bug reports from players (GitHub issues). `tools/clean.py --yes` ran after the release: do the Setup in `AGENTS.md` again (emulator, asar, key map), then build;
+  the scene states in `work/states/` and the gate records are still there, `work/qa/cover` needs a new tour.
   - After a change: rebuild, `tools/tour.py` (25 minutes), `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png"`, `todo --out-dir`, `vqa.py ... --jp
     work/qa/tour_jp`, `check`. Sheets that look the same keep their `ok`. Settled non-bugs: `docs/visual-qa-brief.md`. Reviewers pass garbage that the
     original shows too, so look at a new set-up yourself.
@@ -66,4 +67,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Dump hash against No-Intro.
   - Who uses commentary scripts 317 and 319, and which kana set the fragments get from their caller (names are shown as katakana, 65/66 as hiragana).
   - Free WRAM is a guess; which screens use the four driver-name readers is not checked; the shop question in `12D997` looks unused (`docs/re/graphics.md` row 10).
-- **Waiting on the user:** publish v1.0 (upload `release/SD_F-1_Grand_Prix_EN_v1.0.zip` to a GitHub release and make the repository public) when you want to.
+- **Human QA:** the owner played v1.0 on 2026-12-24 (about two minutes, `humanqa.py`), no reports. Save: `work/saves/human-20261224.srm`.
+- **Waiting on the user:** nothing.

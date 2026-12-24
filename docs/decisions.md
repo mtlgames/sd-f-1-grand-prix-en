@@ -16,4 +16,5 @@ D1-D9 come from the owner's standing answers for harness runs (2026-12-23).
 | D6 | 2026-12-23 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-23 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
 | D8 | 2026-12-23 | Review agent | claude, codex, opencode, antigravity | `claude:claude-opus-5-6:high`, run with the skill's `review_agent.py` (the harness names it). |
-| D9 | 2026-12-23 | Publishing | - | Agents never run `gh release create` or change the repo's visibility; a run ends at a built and verified release zip. |
+| D9 | 2026-12-23 | Publishing | - | Agents never run `gh release create` or change the repo's visibility; a run ends at a built and verified release zip. For v1.0 replaced by D10. |
+| D10 | 2026-12-24 | Publish v1.0 | - | The owner played the build, had no reports, and told the agent to publish: GitHub release v1.0, repository public. Later releases still need the owner's word each time. |

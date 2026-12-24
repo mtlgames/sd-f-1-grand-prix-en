@@ -68,4 +68,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Who uses commentary scripts 317 and 319, and which kana set the fragments get from their caller (names are shown as katakana, 65/66 as hiragana).
   - Free WRAM is a guess; which screens use the four driver-name readers is not checked; the shop question in `12D997` looks unused (`docs/re/graphics.md` row 10).
 - **Human QA:** the owner played v1.0 on 2026-12-24 (about two minutes, `humanqa.py`), no reports. Save: `work/saves/human-20261224.srm`.
+- **Project page:** 4 shots in `docs/screenshots/`, taken 2026-12-24 from the v1.0 ROM in normal play from boot (no warp), cropped to the 256x224 picture.
 - **Waiting on the user:** nothing.
